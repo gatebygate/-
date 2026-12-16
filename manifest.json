@@ -1,0 +1,13 @@
+{
+  "name": "灵芝老师 · Ôn tập tiếng Trung",
+  "short_name": "灵芝老师",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FCE6BF",
+  "theme_color": "#FCE6BF",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
