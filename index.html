@@ -76,6 +76,7 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .dst td.k,.dst th.k{text-align:right;font-variant-numeric:tabular-nums}
 .dst .sm{color:var(--mute);font-size:13px;margin-left:6px}
 .dst td.i{color:var(--mute);width:1%}
+.sendst{font-size:14px;margin-top:8px;color:var(--mute)}.sendst .sok{color:var(--ok);font-weight:600}.sendst .serr{color:var(--pri);font-weight:600}.sendst .lnk{padding:4px 0}
 .lnk{border:0;background:none;padding:10px 0;color:var(--mute);font-size:14px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:560px){.dst th,.dst td{padding:10px 8px}.dst .sm{display:block;margin:0}.dst .i,.dst .b{display:none}.dst td.n{min-width:96px}}
 .foot .zh{color:var(--pri)}
@@ -385,7 +386,7 @@ const LESSONS=[
 
 /* ---------- Chữ giao diện: VN / EN / 中文 ---------- */
 const T={
-vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng.',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh · {a} lượt nộp · điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
+vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng, hoặc Apps Script chưa có thuộc tính MA_XEM.',send_ing:'Đang gửi kết quả…',send_ok:'✓ Đã gửi kết quả',send_err:'Chưa gửi được kết quả.',send_retry:'Gửi lại',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh · {a} lượt nộp · điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
 hero_l1:'Ôn bài mỗi ngày',hero_p:'Học xong buổi nào, vào đây ôn ngay buổi đó: từ vựng có hình, ngữ pháp có câu mẫu, bài tập có lời giải chi tiết.',cta_levels:'Chọn trình độ',cta_review:'Vào ôn tập',nm_ph:'Họ và tên',nm_need:'Điền họ tên để vào ôn tập nhé.',
 st_levels:'Trình độ HSK',st_words:'Từ vựng bài mới nhất',st_ex:'Câu bài tập có lời giải',st_gram:'Điểm ngữ pháp mỗi bài',
 choose_a:'Chọn',choose_b:'trình độ',all_levels:'Xem tất cả trình độ →',sx_prev:'Trình độ trước',sx_next:'Trình độ sau',steps_a:'Mỗi bài,',steps_b:'ba chặng',
@@ -411,7 +412,7 @@ seg_audio:'Đoạn nghe {a}–{b}',ans_at:'câu có đáp án: {t}',sec_note:'Gi
 pick_is:'“{p}” là nghĩa của {w} ({py}).',you_chose:'Bạn chọn {w} ({py}): {m}.',ev_note:'Phần tô vàng trong đoạn văn là chỗ cho ra đáp án.',ctx_same:'Đoạn văn giống câu trên (bấm để xem)',
 spk_m:'Nam',spk_f:'Nữ',spk_q:'Hỏi',
 rev_none_yet:'Nộp bài xong, các câu bạn làm sai sẽ được gom vào đây để ôn lại.',rev_none:'Lần nộp gần nhất bạn không sai câu trắc nghiệm nào.',rev_sub:'Các câu sai ở lần nộp gần nhất. Chọn lại đáp án: chọn đúng thì câu đó được tính là đã nắm, kèm lời giải.',got_n:'Đã nắm {d}/{n} câu',rev_reset:'Ôn lại từ đầu',loading_lesson:'Đang tải bài học…',load_err:'Không tải được bài học. Kiểm tra mạng rồi tải lại trang.'},
-en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code.',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students · {a} submissions · average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
+en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code, or MA_XEM is not set in Apps Script yet.',send_ing:'Sending your result…',send_ok:'✓ Result sent',send_err:'Could not send your result.',send_retry:'Send again',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students · {a} submissions · average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
 hero_l1:'Review every day',hero_p:'Finished a class? Review it right here: illustrated vocabulary, grammar with example sentences, and exercises with detailed explanations.',cta_levels:'Choose a level',cta_review:'Exercise',nm_ph:'Full name',nm_need:'Enter your full name to start.',
 st_levels:'HSK levels',st_words:'Words in the latest lesson',st_ex:'Exercises with explanations',st_gram:'Grammar points per lesson',
 choose_a:'Choose a',choose_b:'level',all_levels:'All levels →',sx_prev:'Previous levels',sx_next:'Next levels',steps_a:'Each lesson,',steps_b:'three steps',
@@ -437,7 +438,7 @@ seg_audio:'Audio {a}–{b}',ans_at:'answer at {t}',sec_note:'Times refer to the 
 pick_is:'“{p}” is the meaning of {w} ({py}).',you_chose:'You chose {w} ({py}): {m}.',ev_note:'The highlighted part of the passage gives the answer.',ctx_same:'Same passage as above (tap to show)',
 spk_m:'Man',spk_f:'Woman',spk_q:'Q',
 rev_none_yet:'After you submit, the questions you got wrong are collected here for review.',rev_none:'No multiple-choice mistakes in your last submission.',rev_sub:'Mistakes from your last submission. Pick the answer again: a correct pick marks it as learned and shows the explanation.',got_n:'Learned {d}/{n}',rev_reset:'Start again',loading_lesson:'Loading lesson…',load_err:'Could not load the lesson. Check your connection and reload.'},
-zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对。',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生 · 交卷 {a} 次 · 平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
+zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对，或者 Apps Script 里还没有设置 MA_XEM。',send_ing:'正在提交成绩…',send_ok:'✓ 成绩已提交',send_err:'成绩没有提交成功。',send_retry:'重新提交',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生 · 交卷 {a} 次 · 平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
 hero_l1:'每天复习',hero_p:'上完课，马上来这里复习：带图片的生词、带例句的语法，还有详细解析的练习。',cta_levels:'选择等级',cta_review:'开始复习',nm_ph:'姓名',nm_need:'请先填写姓名再开始复习。',
 st_levels:'HSK 等级',st_words:'最新一课生词',st_ex:'道练习题（含解析）',st_gram:'每课语法点',
 choose_a:'选择',choose_b:'等级',all_levels:'查看全部等级 →',sx_prev:'上一个',sx_next:'下一个',steps_a:'每一课，',steps_b:'三个步骤',
@@ -711,10 +712,12 @@ function bindReview(el){el.querySelector('#rvf').onclick=e=>{const b=e.target.cl
 let CFG={};const cfgP=fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{CFG=j||{}}).catch(()=>{});
 function setAdmin(){document.body.classList.toggle('is-admin',!!LS.get('adm',''))}
 setAdmin();
-function postResult(meta,res){cfgP.then(()=>{const u=String(CFG.ketQuaUrl||'').trim(),name=String(LS.get('name','')||'').trim().replace(/\s+/g,' ');
-  if(!/^https:\/\//.test(u)||name.length<2)return;
+function postResult(meta,res,cb){cfgP.then(()=>{const u=String(CFG.ketQuaUrl||'').trim(),name=String(LS.get('name','')||'').trim().replace(/\s+/g,' ');
+  if(!/^https:\/\//.test(u)||name.length<2){res.sent='';cb&&cb();return}
+  res.sent='sending';cb&&cb();
   const body=JSON.stringify({type:'result',lesson:meta.id,title:levelById(meta.level).name+' · Bài '+meta.n+' · '+meta.zh,name,correct:res.correct,total:res.total,score:res.score,mins:res.minutes});
-  try{fetch(u,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body}).catch(()=>{})}catch(e){}})}
+  fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body}).then(r=>r.json()).then(j=>{res.sent=j&&j.ok?'ok':'err'}).catch(()=>{res.sent='err'}).then(()=>{cb&&cb()})})}
+const sendStHTML=r=>!r||!r.sent?'':r.sent==='sending'?esc(t('send_ing')):r.sent==='ok'?`<span class="sok">${esc(t('send_ok'))}</span>`:`<span class="serr">${esc(t('send_err'))}</span> <button class="lnk" type="button" id="sendRe">${esc(t('send_retry'))}</button>`;
 const DS={rows:null,f:LS.get('dsf',''),s:LS.get('dss','name')};
 function listHTML(){return `<section class="sec"><div class="crumb">${backBtn()}</div>
 <div class="ph"><h1>${esc(t('ds_a'))} <span class="it">${esc(t('ds_b'))}</span></h1></div><div id="dsBody" style="margin-top:18px"></div></section>`}
@@ -1000,12 +1003,14 @@ Reply ONLY with JSON in this exact shape:
     const per={1:[0,0],2:[0,0],3:[0,0],4:[0,0]};let correct=0,total=0;const wrong=[];
     Q.qs.forEach(q=>{if(q.wr)return;total++;per[q.part][1]++;if(Q.picks[q.i]===q.ans){correct++;per[q.part][0]++}else wrong.push(Object.assign({},q,{pick:Q.picks[q.i]??null}))});
     const score=Math.round(correct/total*100)/10,minutes=Q.startedAt?Math.max(1,Math.round((Date.now()-Q.startedAt)/60000)):1;
-    Q.submitted=true;Q.res={correct,total,score,minutes,per,at:Date.now()};save();postResult(meta,Q.res);
+    Q.submitted=true;Q.res={correct,total,score,minutes,per,at:Date.now()};save();sendNow();
     R={qs:wrong,done:[]};S.set('review',R);renderReview();
     $('#qnav').hidden=true;paint(true);
     [1,2,3,4,5].forEach(p=>{SCR['L:'+o.id+':quiz:'+p]=null});o.QP=1;S.set('qpage',1);$$('#pages .pg').forEach(d=>{d.hidden=d.dataset.pg!=='1'});upd();
     scrollTo(0,$('#lbar').offsetTop);
   }
+  function sendSt(){const el=$('#sendSt');if(!el)return;el.innerHTML=sendStHTML(Q.res);const b=$('#sendRe');if(b)b.onclick=sendNow}
+  function sendNow(){if(!Q.res)return;postResult(meta,Q.res,()=>{save();sendSt()})}
   function paint(fx){
     Q.qs.forEach(q=>{const box=$('#q'+q.i);if(!box)return;const ex=box.querySelector('.exp');
       if(q.wr){box.querySelector('.wri').readOnly=true;ex.hidden=false;ex.className='exp okx';ex.innerHTML=`<b>${esc(t('sample'))}</b> <span class="zs">${esc(q.ex)}</span>`;return}
@@ -1013,7 +1018,7 @@ Reply ONLY with JSON in this exact shape:
       box.querySelectorAll('.opt').forEach(b=>{b.classList.remove('sel');if(b.dataset.o===q.ans)b.classList.add('right');else if(b.dataset.o===pick)b.classList.add('wrong')});
       if(!ok){ex.hidden=false;ex.className='exp';ex.innerHTML=expWrong(q,pick);if(q.ev)box.querySelector('.cx').innerHTML=ctxHTML(q,true)}});
     const r=Q.res,nw=r.total-r.correct;
-    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(' · ')}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
+    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(' · ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
     const g=$('#goWrong');if(g)g.onclick=()=>{SCR[o.skey()]=scrollY;showTab('wrong')};
     if(fx&&!RM.matches){const rc=$('#result .res');animIn(rc);const big=$('#result .big');const tgt=r.score,t0=performance.now(),D=1100;
       const tick=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);big.firstChild.nodeValue=(tgt*e).toFixed(1);if(k<1)requestAnimationFrame(tick);else if(tgt>=8)confetti()};
