@@ -77,6 +77,25 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .dst .sm{color:var(--mute);font-size:13px;margin-left:6px}
 .dst td.i{color:var(--mute);width:1%}
 .sendst{font-size:14px;margin-top:8px;color:var(--mute)}.sendst .sok{color:var(--ok);font-weight:600}.sendst .serr{color:var(--pri);font-weight:600}.sendst .lnk{padding:4px 0}
+.dsmode{margin-bottom:6px}.dsmode button{font-size:17px}
+.wrq{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.wrq button{border:0;border-radius:var(--r1);background:var(--card);min-height:44px;padding:6px 14px;font-weight:600;color:var(--mute)}
+.wrq button.on{background:var(--ink);color:var(--page)}.wrq button small{font-weight:400;margin-left:6px;color:var(--pri)}.wrq button.on small{color:#fff}
+.wrc{background:var(--card);border-radius:var(--r2);padding:14px 16px;margin-bottom:10px}
+.wrc.hit{box-shadow:inset 0 0 0 2px var(--pri)}
+.wrc .who{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}.wrc .who b{color:var(--ink);font-size:15px}
+.wrc .tx{font:20px/1.5 var(--zs);margin:6px 0 10px}
+.wrc .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.wrc .sc{display:flex;gap:6px}
+.wrc .sc button{min-width:46px;min-height:44px;border:0;border-radius:var(--r1);background:var(--page);font-weight:600;font-variant-numeric:tabular-nums}
+.wrc .sc button.on{background:var(--pri);color:#fff}
+.wrc input.note{flex:1 1 200px;min-width:0;min-height:44px;border:0;border-radius:var(--r1);background:var(--page);padding:0 12px;font:inherit;font-size:15px}
+.wrc input.note:focus{outline:2px solid var(--pri)}
+.wrc .stt{font-size:13px;color:var(--mute);min-width:70px}.wrc .stt.err{color:var(--pri)}
+.dst td.c{cursor:pointer}.dst td.c:hover{background:var(--page)}
+.wrb{margin:0 0 22px;padding:20px 22px}.wrb h3{margin:0;font-size:19px}.wrb .mute{font-size:14px;margin:4px 0 12px}
+.wrb .dstw{background:var(--page)}.dst tr.me td{background:var(--mark)}
+.pubrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 14px;font-size:14px;color:var(--mute)}
 .lnk{border:0;background:none;padding:10px 0;color:var(--mute);font-size:14px;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:560px){.dst th,.dst td{padding:10px 8px}.dst .sm{display:block;margin:0}.dst .i,.dst .b{display:none}.dst td.n{min-width:96px}}
 .foot .zh{color:var(--pri)}
@@ -386,7 +405,7 @@ const LESSONS=[
 
 /* ---------- Chữ giao diện: VN / EN / 中文 ---------- */
 const T={
-vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng, hoặc Apps Script chưa có thuộc tính MA_XEM.',send_ing:'Đang gửi kết quả…',send_ok:'✓ Đã gửi kết quả',send_err:'Chưa gửi được kết quả.',send_retry:'Gửi lại',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh · {a} lượt nộp · điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
+vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_m_mc:'Trắc nghiệm',ds_m_wr:'Viết câu',wr_sum:'{p} học sinh · đã chấm {g}/{a} câu',wr_pub_on:'Học sinh đang xem được bảng điểm bài này.',wr_pub_off:'Học sinh chưa xem được bảng điểm bài này.',wr_pub_btn:'Công bố bảng điểm',wr_unpub_btn:'Ẩn bảng điểm',wr_v_grade:'Chấm từng câu',wr_v_table:'Bảng tổng hợp',wr_none:'Chưa có câu viết nào cho bài này.',wr_note_ph:'Ghi chú (không bắt buộc)',wr_saving:'Đang lưu…',wr_saved:'Đã lưu',wr_save_err:'Chưa lưu được, thử lại.',wr_un:'{n} chưa chấm',wr_board_h:'Bảng điểm viết câu (thang 10)',wr_board_note:'Cô đã chấm phần viết câu, mỗi câu tối đa 2 điểm. Ô trống là câu cô chưa chấm, dấu – là câu không viết.',wr_c_stt:'STT',wr_c_name:'Họ và tên',wr_c_total:'Tổng',wr_you:'bạn',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng, hoặc Apps Script chưa có thuộc tính MA_XEM.',send_ing:'Đang gửi kết quả…',send_ok:'✓ Đã gửi kết quả',send_err:'Chưa gửi được kết quả.',send_retry:'Gửi lại',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh · {a} lượt nộp · điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
 hero_l1:'Ôn bài mỗi ngày',hero_p:'Học xong buổi nào, vào đây ôn ngay buổi đó: từ vựng có hình, ngữ pháp có câu mẫu, bài tập có lời giải chi tiết.',cta_levels:'Chọn trình độ',cta_review:'Vào ôn tập',nm_ph:'Họ và tên',nm_need:'Điền họ tên để vào ôn tập nhé.',
 st_levels:'Trình độ HSK',st_words:'Từ vựng bài mới nhất',st_ex:'Câu bài tập có lời giải',st_gram:'Điểm ngữ pháp mỗi bài',
 choose_a:'Chọn',choose_b:'trình độ',all_levels:'Xem tất cả trình độ →',sx_prev:'Trình độ trước',sx_next:'Trình độ sau',steps_a:'Mỗi bài,',steps_b:'ba chặng',
@@ -403,7 +422,7 @@ tab_vocab:'Từ vựng',tab_gram:'Ngữ pháp',tab_quiz:'Bài tập',tab_wrong:'
 vocab_hint:'Bấm vào thẻ để xem nghĩa, bấm loa để nghe.',all_words:'Tất cả {n} từ',n_w:'{n} từ',one_by_one:'Xem từng từ',close:'Đóng',prev:'Trước',next:'Sau',listen:'Nghe',p_hint:'Bấm để xem nghĩa · phím ← → để chuyển',
 gram_hint:'{n} điểm ngữ pháp của bài. Bấm loa để nghe câu mẫu.',quiz_hint:'{n} câu chia thành {p} phần. Làm xong bấm Nộp bài để xem điểm, đáp án và giải thích câu sai.',
 p1:'Nghĩa của từ',p1d:'Chọn nghĩa đúng của từ',p2:'Kết hợp từ',p2d:'Chọn từ đúng điền vào chỗ trống, ôn cả các điểm ngữ pháp',p3:'Nghe hiểu',p3d:'Bấm Nghe ở từng câu để nghe đúng đoạn của câu đó',p4:'Đọc hiểu',p4d:'Điền từ và đọc đoạn văn chọn đáp án',p5:'Viết câu',p5d:'Nhìn tranh, tự đặt câu. Phần này không tính điểm',
-q_meaning:'Từ này có nghĩa là gì?',full_audio:'Nghe cả bài:',bank_box:'Chọn từ điền vào chỗ trống:',wr_box:'Nhìn tranh, tự đặt một câu có dùng từ cho sẵn. Phần này không tính vào điểm; nộp bài xong sẽ có câu mẫu để so.',wr_ph:'Gõ câu có từ {w}…',wr_warn:'Câu chưa có từ “{w}”.',
+q_meaning:'Từ này có nghĩa là gì?',full_audio:'Nghe cả bài:',bank_box:'Chọn từ điền vào chỗ trống:',wr_box:'Nhìn tranh, tự đặt một câu có dùng từ cho sẵn. Phần này không tính vào điểm trắc nghiệm: câu của bạn được gửi cho cô chấm riêng (mỗi câu tối đa 2 điểm). Nộp bài xong sẽ có câu mẫu để so.',wr_ph:'Gõ câu có từ {w}…',wr_warn:'Câu chưa có từ “{w}”.',
 submit:'Nộp bài',redo:'Làm lại',redo_all:'Làm lại bài',next_part:'Phần tiếp →',prev_part:'← Phần trước',part_of:'Phần {a}/{b}',progress:'{d}/{n} câu',correct_of:'Đúng {c}/{t}',done_of:'{d}/{n} câu',right_of:'Đúng {c}/{n}',
 left_msg:'Bạn còn {n} câu chưa làm. Câu bỏ trống không có điểm.',submit_anyway:'Nộp luôn',keep_going:'Làm tiếp',redo_msg:'Làm lại bài từ đầu? Câu trả lời hiện tại sẽ bị xoá, mục Câu sai vẫn giữ.',cancel:'Thôi',
 your_score:'Điểm của bạn',res_line:'Đúng {c}/{t} câu trắc nghiệm · làm trong {m} phút',review_n:'Ôn {n} câu sai',res_note:'Kéo xuống để xem lại từng câu: viền xanh là đúng, viền đỏ là sai, có đáp án và lời giải.',
@@ -412,7 +431,7 @@ seg_audio:'Đoạn nghe {a}–{b}',ans_at:'câu có đáp án: {t}',sec_note:'Gi
 pick_is:'“{p}” là nghĩa của {w} ({py}).',you_chose:'Bạn chọn {w} ({py}): {m}.',ev_note:'Phần tô vàng trong đoạn văn là chỗ cho ra đáp án.',ctx_same:'Đoạn văn giống câu trên (bấm để xem)',
 spk_m:'Nam',spk_f:'Nữ',spk_q:'Hỏi',
 rev_none_yet:'Nộp bài xong, các câu bạn làm sai sẽ được gom vào đây để ôn lại.',rev_none:'Lần nộp gần nhất bạn không sai câu trắc nghiệm nào.',rev_sub:'Các câu sai ở lần nộp gần nhất. Chọn lại đáp án: chọn đúng thì câu đó được tính là đã nắm, kèm lời giải.',got_n:'Đã nắm {d}/{n} câu',rev_reset:'Ôn lại từ đầu',loading_lesson:'Đang tải bài học…',load_err:'Không tải được bài học. Kiểm tra mạng rồi tải lại trang.'},
-en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code, or MA_XEM is not set in Apps Script yet.',send_ing:'Sending your result…',send_ok:'✓ Result sent',send_err:'Could not send your result.',send_retry:'Send again',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students · {a} submissions · average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
+en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_m_mc:'Multiple choice',ds_m_wr:'Writing',wr_sum:'{p} students · graded {g}/{a} sentences',wr_pub_on:'Students can see the score table for this lesson.',wr_pub_off:'Students cannot see the score table for this lesson yet.',wr_pub_btn:'Publish scores',wr_unpub_btn:'Hide scores',wr_v_grade:'Grade sentences',wr_v_table:'Score table',wr_none:'No sentences for this lesson yet.',wr_note_ph:'Note (optional)',wr_saving:'Saving…',wr_saved:'Saved',wr_save_err:'Not saved, try again.',wr_un:'{n} ungraded',wr_board_h:'Writing scores (out of 10)',wr_board_note:'The teacher has graded the writing part, up to 2 points per sentence. An empty cell is not graded yet; – means no sentence.',wr_c_stt:'No.',wr_c_name:'Name',wr_c_total:'Total',wr_you:'you',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code, or MA_XEM is not set in Apps Script yet.',send_ing:'Sending your result…',send_ok:'✓ Result sent',send_err:'Could not send your result.',send_retry:'Send again',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students · {a} submissions · average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
 hero_l1:'Review every day',hero_p:'Finished a class? Review it right here: illustrated vocabulary, grammar with example sentences, and exercises with detailed explanations.',cta_levels:'Choose a level',cta_review:'Exercise',nm_ph:'Full name',nm_need:'Enter your full name to start.',
 st_levels:'HSK levels',st_words:'Words in the latest lesson',st_ex:'Exercises with explanations',st_gram:'Grammar points per lesson',
 choose_a:'Choose a',choose_b:'level',all_levels:'All levels →',sx_prev:'Previous levels',sx_next:'Next levels',steps_a:'Each lesson,',steps_b:'three steps',
@@ -429,7 +448,7 @@ tab_vocab:'Vocabulary',tab_gram:'Grammar',tab_quiz:'Exercises',tab_wrong:'Mistak
 vocab_hint:'Tap a card to see its meaning, tap the speaker to listen.',all_words:'All {n} words',n_w:'{n} words',one_by_one:'One by one',close:'Close',prev:'Prev',next:'Next',listen:'Listen',p_hint:'Tap to see the meaning · ← → to move',
 gram_hint:'{n} grammar points in this lesson. Tap the speaker to hear the examples.',quiz_hint:'{n} questions in {p} parts. When you finish, tap Submit to see your score, the answers and explanations.',
 p1:'Word meaning',p1d:'Choose the correct meaning',p2:'Word usage',p2d:'Fill in the blank; covers the grammar points too',p3:'Listening',p3d:'Tap Listen on each question to hear its part of the recording',p4:'Reading',p4d:'Fill in words and answer questions on passages',p5:'Writing',p5d:'Write a sentence for each picture. Not scored',
-q_meaning:'What does this word mean?',full_audio:'Full recording:',bank_box:'Choose a word for each blank:',wr_box:'Look at the picture and write a sentence using the given word. Not scored; after submitting you will see a sample sentence.',wr_ph:'Type a sentence with {w}…',wr_warn:'Your sentence does not contain “{w}”.',
+q_meaning:'What does this word mean?',full_audio:'Full recording:',bank_box:'Choose a word for each blank:',wr_box:'Look at the picture and write a sentence using the given word. This part is not in the multiple-choice score: your sentences are sent to the teacher, who grades them separately (up to 2 points each). After submitting you will see a sample sentence.',wr_ph:'Type a sentence with {w}…',wr_warn:'Your sentence does not contain “{w}”.',
 submit:'Submit',redo:'Retry',redo_all:'Start over',next_part:'Next part →',prev_part:'← Previous part',part_of:'Part {a}/{b}',progress:'{d}/{n} done',correct_of:'{c}/{t} correct',done_of:'{d}/{n} done',right_of:'{c}/{n} correct',
 left_msg:'You have {n} unanswered questions. Blank answers score zero.',submit_anyway:'Submit anyway',keep_going:'Keep going',redo_msg:'Start over? Your current answers will be cleared; your mistakes list stays.',cancel:'Cancel',
 your_score:'Your score',res_line:'{c}/{t} multiple-choice correct · {m} min',review_n:'Review {n} mistakes',res_note:'Scroll down to go through each question: green border is correct, red is wrong, with the answer and explanation.',
@@ -438,7 +457,7 @@ seg_audio:'Audio {a}–{b}',ans_at:'answer at {t}',sec_note:'Times refer to the 
 pick_is:'“{p}” is the meaning of {w} ({py}).',you_chose:'You chose {w} ({py}): {m}.',ev_note:'The highlighted part of the passage gives the answer.',ctx_same:'Same passage as above (tap to show)',
 spk_m:'Man',spk_f:'Woman',spk_q:'Q',
 rev_none_yet:'After you submit, the questions you got wrong are collected here for review.',rev_none:'No multiple-choice mistakes in your last submission.',rev_sub:'Mistakes from your last submission. Pick the answer again: a correct pick marks it as learned and shows the explanation.',got_n:'Learned {d}/{n}',rev_reset:'Start again',loading_lesson:'Loading lesson…',load_err:'Could not load the lesson. Check your connection and reload.'},
-zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对，或者 Apps Script 里还没有设置 MA_XEM。',send_ing:'正在提交成绩…',send_ok:'✓ 成绩已提交',send_err:'成绩没有提交成功。',send_retry:'重新提交',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生 · 交卷 {a} 次 · 平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
+zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_m_mc:'选择题',ds_m_wr:'写句子',wr_sum:'{p} 名学生 · 已批改 {g}/{a} 句',wr_pub_on:'学生现在可以看到这一课的分数表。',wr_pub_off:'学生还看不到这一课的分数表。',wr_pub_btn:'公布分数',wr_unpub_btn:'隐藏分数',wr_v_grade:'逐句批改',wr_v_table:'分数总表',wr_none:'这一课还没有学生写的句子。',wr_note_ph:'备注（可不填）',wr_saving:'正在保存…',wr_saved:'已保存',wr_save_err:'没保存成功，请再试一次。',wr_un:'{n} 句未批改',wr_board_h:'写句子分数表（满分 10）',wr_board_note:'老师已批改写句子部分，每句最多 2 分。空格表示还没批改，– 表示没写。',wr_c_stt:'序号',wr_c_name:'姓名',wr_c_total:'总分',wr_you:'你',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对，或者 Apps Script 里还没有设置 MA_XEM。',send_ing:'正在提交成绩…',send_ok:'✓ 成绩已提交',send_err:'成绩没有提交成功。',send_retry:'重新提交',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生 · 交卷 {a} 次 · 平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
 hero_l1:'每天复习',hero_p:'上完课，马上来这里复习：带图片的生词、带例句的语法，还有详细解析的练习。',cta_levels:'选择等级',cta_review:'开始复习',nm_ph:'姓名',nm_need:'请先填写姓名再开始复习。',
 st_levels:'HSK 等级',st_words:'最新一课生词',st_ex:'道练习题（含解析）',st_gram:'每课语法点',
 choose_a:'选择',choose_b:'等级',all_levels:'查看全部等级 →',sx_prev:'上一个',sx_next:'下一个',steps_a:'每一课，',steps_b:'三个步骤',
@@ -455,7 +474,7 @@ tab_vocab:'生词',tab_gram:'语法',tab_quiz:'练习',tab_wrong:'错题',
 vocab_hint:'点击卡片看意思，点喇叭听发音。',all_words:'全部 {n} 个词',n_w:'{n} 个词',one_by_one:'逐个学习',close:'关闭',prev:'上一个',next:'下一个',listen:'听',p_hint:'点击看意思 · ← → 切换',
 gram_hint:'本课 {n} 个语法点，点喇叭听例句。',quiz_hint:'共 {n} 道题，分 {p} 部分。做完点“交卷”看分数、答案和错题解析。',
 p1:'词义',p1d:'选出正确的意思',p2:'词语搭配',p2d:'选词填空，同时复习语法点',p3:'听力',p3d:'点每题的“听”，只播放这一题的录音',p4:'阅读',p4d:'选词填空和阅读理解',p5:'写句子',p5d:'看图写句子，不计分',
-q_meaning:'这个词是什么意思？',full_audio:'全部录音：',bank_box:'选词填空：',wr_box:'看图，用所给的词写一个句子。不计分，交卷后可以看例句。',wr_ph:'用“{w}”写一个句子…',wr_warn:'句子里还没有“{w}”。',
+q_meaning:'这个词是什么意思？',full_audio:'全部录音：',bank_box:'选词填空：',wr_box:'看图，用所给的词写一个句子。这部分不算在选择题分数里：你的句子会交给老师单独批改（每句最多 2 分）。交卷后可以看例句。',wr_ph:'用“{w}”写一个句子…',wr_warn:'句子里还没有“{w}”。',
 submit:'交卷',redo:'重做',redo_all:'重新做',next_part:'下一部分 →',prev_part:'← 上一部分',part_of:'第 {a}/{b} 部分',progress:'已做 {d}/{n}',correct_of:'答对 {c}/{t}',done_of:'已做 {d}/{n}',right_of:'答对 {c}/{n}',
 left_msg:'还有 {n} 道题没做，空题不得分。',submit_anyway:'直接交卷',keep_going:'继续做',redo_msg:'重新做吗？当前答案会被清除，错题记录保留。',cancel:'取消',
 your_score:'你的分数',res_line:'选择题答对 {c}/{t} · 用时 {m} 分钟',review_n:'复习 {n} 道错题',res_note:'往下看每一题：绿色边框是对的，红色是错的，附答案和解析。',
@@ -712,13 +731,13 @@ function bindReview(el){el.querySelector('#rvf').onclick=e=>{const b=e.target.cl
 let CFG={};const cfgP=fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{CFG=j||{}}).catch(()=>{});
 function setAdmin(){document.body.classList.toggle('is-admin',!!LS.get('adm',''))}
 setAdmin();
-function postResult(meta,res,cb){cfgP.then(()=>{const u=String(CFG.ketQuaUrl||'').trim(),name=String(LS.get('name','')||'').trim().replace(/\s+/g,' ');
+function postResult(meta,res,cb,wr){cfgP.then(()=>{const u=String(CFG.ketQuaUrl||'').trim(),name=String(LS.get('name','')||'').trim().replace(/\s+/g,' ');
   if(!/^https:\/\//.test(u)||name.length<2){res.sent='';cb&&cb();return}
   res.sent='sending';cb&&cb();
-  const body=JSON.stringify({type:'result',lesson:meta.id,title:levelById(meta.level).name+' · Bài '+meta.n+' · '+meta.zh,name,correct:res.correct,total:res.total,score:res.score,mins:res.minutes});
+  const body=JSON.stringify({type:'result',lesson:meta.id,title:levelById(meta.level).name+' · Bài '+meta.n+' · '+meta.zh,name,correct:res.correct,total:res.total,score:res.score,mins:res.minutes,wr:wr||[]});
   fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body}).then(r=>r.json()).then(j=>{res.sent=j&&j.ok?'ok':'err'}).catch(()=>{res.sent='err'}).then(()=>{cb&&cb()})})}
 const sendStHTML=r=>!r||!r.sent?'':r.sent==='sending'?esc(t('send_ing')):r.sent==='ok'?`<span class="sok">${esc(t('send_ok'))}</span>`:`<span class="serr">${esc(t('send_err'))}</span> <button class="lnk" type="button" id="sendRe">${esc(t('send_retry'))}</button>`;
-const DS={rows:null,f:LS.get('dsf',''),s:LS.get('dss','name')};
+const DS={rows:null,wr:[],pub:[],f:LS.get('dsf',''),s:LS.get('dss','name'),m:LS.get('dsm','mc'),wv:LS.get('dsw','grade'),q:null,hit:null};
 function listHTML(){return `<section class="sec"><div class="crumb">${backBtn()}</div>
 <div class="ph"><h1>${esc(t('ds_a'))} <span class="it">${esc(t('ds_b'))}</span></h1></div><div id="dsBody" style="margin-top:18px"></div></section>`}
 const keyForm=msg=>`<form class="dskey" id="dsKey"><label for="dsk">${esc(t('ds_key_l'))}</label><div class="cta"><input class="nm2" id="dsk" type="password" autocomplete="current-password" maxlength="80" placeholder="${esc(t('ds_key_ph'))}" required><button class="btn" type="submit">${esc(t('ds_key_btn'))}</button></div>${msg?`<p class="nmh">${esc(msg)}</p>`:''}<p class="mute">${esc(t('ds_key_note'))}</p></form>`;
@@ -731,13 +750,14 @@ async function loadList(el,force){const box=el.querySelector('#dsBody');if(!box)
   box.innerHTML=`<p class="mute">${esc(t('ds_loading'))}</p>`;
   try{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'list',key})});const j=await r.json();
     if(!j||!j.ok){if(j&&j.err==='key'){LS.set('adm','');setAdmin();box.innerHTML=keyForm(t('ds_bad'));return}throw new Error('x')}
-    DS.rows=Array.isArray(j.rows)?j.rows:[];setAdmin();drawList(box)}
+    DS.rows=Array.isArray(j.rows)?j.rows:[];DS.wr=Array.isArray(j.wr)?j.wr:[];DS.pub=Array.isArray(j.pub)?j.pub:[];setAdmin();drawList(box)}
   catch(e){box.innerHTML=`<p class="mute">${esc(t('ds_err'))}</p><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button>`}}
 const nkey=s=>String(s||'').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');
 const sc10=x=>{const v=Math.round((+x||0)*10)/10;return String(v)};
 const when=s=>{const d=new Date(s);if(isNaN(d))return '';const p=n=>String(n).padStart(2,'0');return p(d.getDate())+'/'+p(d.getMonth()+1)+' '+p(d.getHours())+':'+p(d.getMinutes())};
 function drawList(box){const rows=DS.rows||[];
   const f=lessonById(DS.f)?DS.f:latestL().id;
+  if(DS.m==='wr'){drawWr(box,f);return}
   const mine=rows.filter(r=>r.lesson===f);
   const G=new Map();mine.forEach(r=>{const k=nkey(r.name);if(!k)return;const g=G.get(k)||{list:[]};g.list.push(r);G.set(k,g)});
   const ppl=[...G.values()].map(g=>{g.list.sort((a,b)=>String(a.t).localeCompare(String(b.t)));const last=g.list[g.list.length-1];
@@ -749,13 +769,74 @@ function drawList(box){const rows=DS.rows||[];
   const tabs=LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
   const sorts=['name','recent','score'].map(k=>`<button type="button" data-s="${k}"${(DS.s||'name')===k?' class="on"':''}>${esc(t('ds_s_'+k))}</button>`).join('');
   const body=ppl.length?`<div class="dstw"><table class="dst"><thead><tr><th class="i">#</th><th>${esc(t('ds_c_name'))}</th><th class="k">${esc(t('ds_c_last'))}</th><th class="k b">${esc(t('ds_c_best'))}</th><th class="k">${esc(t('ds_c_n'))}</th><th>${esc(t('ds_c_at'))}</th></tr></thead><tbody>${ppl.map((p,i)=>`<tr title="${esc(p.list.map(r=>when(r.t)+'  '+sc10(r.s)+'/10 ('+r.c+'/'+r.n+')').join('\n'))}"><td class="i">${i+1}</td><td class="n">${esc(p.name)}</td><td class="k">${sc10(p.last.s)}<span class="sm">${esc(p.last.c+'/'+p.last.n)}</span></td><td class="k b">${sc10(p.best.s)}</td><td class="k">${p.list.length}</td><td>${esc(when(p.last.t))}</td></tr>`).join('')}</tbody></table></div>`:`<p class="mute" style="margin-top:12px">${esc(t('ds_empty'))}</p>`;
-  box.innerHTML=`<div class="filters" id="dsf" style="margin-top:0">${tabs}</div>
+  box.innerHTML=`${modeBar()}<div class="filters" id="dsf" style="margin-top:0">${tabs}</div>
 <div class="dstool"><span class="sum">${esc(t('ds_sum',{p:ppl.length,a:mine.length,s:sc10(avg)}))}</span><span class="dsort">${esc(t('ds_sort'))}: ${sorts}</span><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>
 ${body}<p><button class="lnk" type="button" data-ds="out">${esc(t('ds_out'))}</button></p>`}
+const modeBar=()=>`<div class="filters dsmode" style="margin-top:0">${['mc','wr'].map(k=>`<button type="button" data-m="${k}"${(DS.m||'mc')===k?' class="on"':''}>${esc(t('ds_m_'+k))}</button>`).join('')}</div>`;
+const lessonTabs=f=>LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
+const fmtS=x=>x==null||x===''?'':(LANG==='en'?String(x):String(x).replace('.',','));
+/* Viết câu: lấy câu gửi gần nhất của mỗi học sinh cho từng câu số */
+function wrModel(list,lesson){
+  const P=new Map(),cols=new Map();
+  list.filter(r=>r.lesson===lesson).forEach(r=>{const k=nkey(r.name);if(!k)return;cols.set(+r.n,r.w);
+    const p=P.get(k)||{name:String(r.name).trim(),f:r.t,s:{}};if(/\p{Lu}/u.test(String(r.name)))p.name=String(r.name).trim();p.s[+r.n]=r;P.set(k,p)});
+  const C=[...cols.entries()].sort((a,b)=>a[0]-b[0]).map(([n,w])=>({n,w}));
+  const ppl=[...P.values()].sort((a,b)=>String(a.f).localeCompare(String(b.f)));
+  return {C,ppl}}
+function drawWr(box,f){
+  const {C,ppl}=wrModel(DS.wr||[],f);
+  const all=ppl.flatMap(p=>Object.values(p.s)),g=all.filter(r=>r.s!=null).length,pub=(DS.pub||[]).includes(f);
+  const head=`${modeBar()}<div class="filters" id="dsf" style="margin-top:0">${lessonTabs(f)}</div>`;
+  if(!C.length){box.innerHTML=head+`<p class="mute" style="margin-top:14px">${esc(t('wr_none'))}</p>`;return}
+  const views=['grade','table'].map(k=>`<button type="button" data-wv="${k}"${(DS.wv||'grade')===k?' class="on"':''}>${esc(t('wr_v_'+k))}</button>`).join('');
+  const tool=`<div class="dstool"><span class="sum">${esc(t('wr_sum',{p:ppl.length,g,a:all.length}))}</span><span class="dsort">${views}</span><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>
+<div class="pubrow"><span>${esc(t(pub?'wr_pub_on':'wr_pub_off'))}</span><button class="btn${pub?' ghost':''}" type="button" data-pub="${pub?0:1}">${esc(t(pub?'wr_unpub_btn':'wr_pub_btn'))}</button></div>`;
+  let body='';
+  if((DS.wv||'grade')==='table'){
+    body=`<div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${C.map(c=>`<th class="k">${c.n} · <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${ppl.map((p,i)=>{let tot=0;
+      const cells=C.map(c=>{const r=p.s[c.n];if(!r)return `<td class="k">–</td>`;if(r.s!=null)tot+=+r.s;return `<td class="k c" data-go="${c.n}" data-id="${esc(r.id)}" title="${esc(r.tx)}">${r.s==null?'<span class="sm">?</span>':fmtS(r.s)}</td>`}).join('');
+      return `<tr><td class="i">${i+1}</td><td class="n">${esc(p.name)}</td>${cells}<td class="k"><b>${fmtS(Math.round(tot*10)/10)}</b></td></tr>`}).join('')}</tbody></table></div>`;
+  }else{
+    const q=C.some(c=>c.n===DS.q)?DS.q:C[0].n;DS.q=q;
+    const chips=C.map(c=>{const un=ppl.filter(p=>p.s[c.n]&&p.s[c.n].s==null).length;return `<button type="button" data-wq="${c.n}"${c.n===q?' class="on"':''}>${c.n} · <span class="zs">${esc(c.w)}</span>${un?`<small>${esc(t('wr_un',{n:un}))}</small>`:''}</button>`}).join('');
+    const items=ppl.filter(p=>p.s[q]).map(p=>({p,r:p.s[q]})).sort((a,b)=>(a.r.s==null?0:1)-(b.r.s==null?0:1));
+    body=`<div class="wrq">${chips}</div>`+items.map(({p,r})=>`<div class="wrc${DS.hit===r.id?' hit':''}" data-id="${esc(r.id)}" data-s="${r.s==null?'':r.s}"><div class="who"><b>${esc(p.name)}</b><span>${esc(when(r.t))}</span></div><div class="tx" lang="zh">${esc(r.tx)}</div>
+<div class="row"><div class="sc">${[0,0.5,1,1.5,2].map(v=>`<button type="button" data-sc="${v}"${r.s!=null&&+r.s===v?' class="on"':''}>${fmtS(v)}</button>`).join('')}</div><input class="note" type="text" maxlength="300" value="${esc(r.note||'')}" placeholder="${esc(t('wr_note_ph'))}"><span class="stt" aria-live="polite"></span></div></div>`).join('');
+  }
+  box.innerHTML=head+tool+body+`<p><button class="lnk" type="button" data-ds="out">${esc(t('ds_out'))}</button></p>`}
+async function dsCall(payload){const u=String(CFG.ketQuaUrl||'').trim();const r=await fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({key:LS.get('adm','')},payload))});return r.json()}
+async function gradeWr(el,id,s,note){const r=(DS.wr||[]).find(x=>x.id===id);if(!r)return;
+  const c=el.querySelector(`.wrc[data-id="${CSS.escape(id)}"]`),st=c&&c.querySelector('.stt');
+  const ns=s===null?r.s:(s===''?null:s),nn=note===null?(r.note||''):note;
+  if(c&&s!==null){c.dataset.s=ns==null?'':ns;c.querySelectorAll('.sc button').forEach(b=>b.classList.toggle('on',ns!=null&&+b.dataset.sc===+ns))}
+  if(st){st.className='stt';st.textContent=t('wr_saving')}
+  try{const j=await dsCall({type:'grade',id,s:ns==null?'':ns,note:nn});if(!j||!j.ok)throw 0;r.s=ns;r.note=nn;if(st)st.textContent=t('wr_saved')}
+  catch(e){if(st){st.className='stt err';st.textContent=t('wr_save_err')}}}
+async function pubWr(el,on){const f=lessonById(DS.f)?DS.f:latestL().id;const box=el.querySelector('#dsBody');
+  try{const j=await dsCall({type:'publish',lesson:f,on});if(!j||!j.ok)throw 0;DS.pub=j.pub||[];drawList(box)}catch(e){alertBox(t('ds_err'))}}
+const alertBox=m=>{const p=document.createElement('p');p.className='nmh';p.textContent=m;const b=document.querySelector('#dsBody');if(b)b.prepend(p)};
+/* Bảng điểm viết câu trong trang bài (chỉ hiện khi đã công bố) */
+const BOARD={};
+function boardHTML(d){const me=nkey(LS.get('name',''));d.cols=d.cols.slice().sort((a,b)=>a.n-b.n);
+  return `<section class="wrb card"><h3>${esc(t('wr_board_h'))}</h3><p class="mute">${esc(t('wr_board_note'))}</p><div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${d.cols.map(c=>`<th class="k">${c.n} · <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${d.rows.slice().sort((a,b)=>String(a.f).localeCompare(String(b.f))).map((p,i)=>{let tot=0;
+    const cells=d.cols.map(c=>{if(!(c.n in p.s))return '<td class="k">–</td>';const v=p.s[c.n];if(v!=null)tot+=+v;return `<td class="k">${v==null?'':fmtS(v)}</td>`}).join('');
+    const mine=me&&nkey(p.name)===me;return `<tr${mine?' class="me"':''}><td class="i">${i+1}</td><td class="n">${esc(p.name)}${mine?` <span class="sm">(${esc(t('wr_you'))})</span>`:''}</td>${cells}<td class="k"><b>${fmtS(Math.round(tot*10)/10)}</b></td></tr>`}).join('')}</tbody></table></div></section>`}
+function loadBoard(meta,el){if(!el)return;const id=meta.id;
+  if(BOARD[id]){el.innerHTML=BOARD[id].pub?boardHTML(BOARD[id]):'';return}
+  cfgP.then(()=>{const u=String(CFG.ketQuaUrl||'').trim();if(!/^https:\/\//.test(u))return;
+    fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'board',lesson:id})}).then(r=>r.json()).then(j=>{if(!j||!j.ok)return;BOARD[id]=j;
+      if(j.pub&&Array.isArray(j.cols)&&Array.isArray(j.rows)&&j.rows.length)el.innerHTML=boardHTML(j);else{BOARD[id]={pub:false};el.innerHTML=''}}).catch(()=>{})})}
 function bindList(el){
   el.addEventListener('submit',e=>{const f=e.target.closest('#dsKey');if(!f)return;e.preventDefault();const v=(f.querySelector('#dsk').value||'').trim();if(!v)return;LS.set('adm',v);DS.rows=null;loadList(el,true)});
+  el.addEventListener('change',e=>{const i=e.target.closest('input.note');if(!i)return;const c=i.closest('.wrc');gradeWr(el,c.dataset.id,null,i.value)});
+  el.addEventListener('click',e=>{const td=e.target.closest('td[data-go]');if(td){DS.q=+td.dataset.go;DS.hit=td.dataset.id||null;DS.wv='grade';LS.set('dsw','grade');drawList(el.querySelector('#dsBody'));const h=el.querySelector('.wrc.hit');if(h)h.scrollIntoView({block:'center'})}});
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const box=el.querySelector('#dsBody');
-    if(b.dataset.f){DS.f=b.dataset.f;LS.set('dsf',DS.f);drawList(box)}
+    if(b.dataset.m){DS.m=b.dataset.m;LS.set('dsm',DS.m);drawList(box)}
+    else if(b.dataset.wv){DS.wv=b.dataset.wv;LS.set('dsw',DS.wv);DS.hit=null;drawList(box)}
+    else if(b.dataset.wq){DS.q=+b.dataset.wq;DS.hit=null;drawList(box)}
+    else if(b.dataset.sc!=null){const c=b.closest('.wrc');gradeWr(el,c.dataset.id,+b.dataset.sc===+(c.dataset.s===''?-1:c.dataset.s)?'':+b.dataset.sc,null)}
+    else if(b.dataset.pub!=null){pubWr(el,b.dataset.pub==='1')}
+    else if(b.dataset.f){DS.f=b.dataset.f;LS.set('dsf',DS.f);DS.q=null;drawList(box)}
     else if(b.dataset.s){DS.s=b.dataset.s;LS.set('dss',DS.s);drawList(box)}
     else if(b.dataset.ds==='reload'){loadList(el,true)}
     else if(b.dataset.ds==='out'){LS.set('adm','');DS.rows=null;setAdmin();loadList(el)}})}
@@ -856,7 +937,7 @@ function makeLesson(meta,D){
 <div class="lhead"><div><h1>${esc(meta.zh)}</h1><p>${levelById(meta.level).name} · ${esc(t('lesson_n',{n:meta.n}))} · ${esc(lvi(meta))}</p></div><button class="sw" id="pyTog" aria-pressed="true" aria-label="Pinyin" title="Pinyin"><i></i><span>Pinyin</span></button></div>
 <section class="lsec" id="vVocab" hidden><div class="chips" id="chips"></div><div class="vtools"><span class="mute" id="vCount"></span><button class="btn ghost" id="btnPres">${esc(t('one_by_one'))}</button></div><div class="cards" id="cards"></div></section>
 <section class="lsec" id="vGram" hidden><div id="gram"></div></section>
-<section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="pages"></div><div class="pnav"><button class="btn ghost" id="pgPrev"></button><span class="mute" id="pgInfo"></span><button class="btn" id="pgNext"></button></div></section>
+<section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="wrBoard"></div><div id="pages"></div><div class="pnav"><button class="btn ghost" id="pgPrev"></button><span class="mute" id="pgInfo"></span><button class="btn" id="pgNext"></button></div></section>
 <section class="lsec" id="vWrong" hidden><p class="mute" style="margin:6px 0 0" id="revSub"></p><div id="revTop"></div><div id="rev"></div></section>
 </div>`;
     $('#pX').textContent=t('close');$('#pPrev').textContent=t('prev');$('#pNext').textContent=t('next');$('#pSay').innerHTML=ICON+' '+esc(t('listen'));$('#pSpk').setAttribute('aria-label',t('listen'));$('#pHint').textContent=t('p_hint');
@@ -960,6 +1041,7 @@ Reply ONLY with JSON in this exact shape:
     $('#pages').innerHTML=[1,2,3,4,5].map(p=>`<div class="pg" data-pg="${p}"${p===o.QP?'':' hidden'}>${pages[p]}</div>`).join('');
     qs.forEach(q=>{if(!q.wr&&Q.picks[q.i]!=null)$$(`#q${q.i} .opt`).forEach(b=>b.classList.toggle('sel',b.dataset.o===Q.picks[q.i]))});
     if(Q.submitted)paint();else $('#result').innerHTML='';
+    loadBoard(meta,$('#wrBoard'));
     upd();
   }
   function steps(){
@@ -1010,7 +1092,8 @@ Reply ONLY with JSON in this exact shape:
     scrollTo(0,$('#lbar').offsetTop);
   }
   function sendSt(){const el=$('#sendSt');if(!el)return;el.innerHTML=sendStHTML(Q.res);const b=$('#sendRe');if(b)b.onclick=sendNow}
-  function sendNow(){if(!Q.res)return;postResult(meta,Q.res,()=>{save();sendSt()})}
+  function wrList(){return Q.qs.filter(q=>q.wr).map(q=>({n:+String(q.img||'').replace(/\D/g,'')||q.i+1,w:q.zh,t:String(Q.picks[q.i]||'').trim()}))}
+  function sendNow(){if(!Q.res)return;postResult(meta,Q.res,()=>{save();sendSt()},wrList())}
   function paint(fx){
     Q.qs.forEach(q=>{const box=$('#q'+q.i);if(!box)return;const ex=box.querySelector('.exp');
       if(q.wr){box.querySelector('.wri').readOnly=true;ex.hidden=false;ex.className='exp okx';ex.innerHTML=`<b>${esc(t('sample'))}</b> <span class="zs">${esc(q.ex)}</span>`;return}
