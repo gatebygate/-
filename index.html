@@ -447,9 +447,10 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 </div></div>
 </div>
 <script>
-/* Màn mở đầu: chỉ chạy lần đầu mở trang trong phiên, bỏ qua khi máy bật giảm chuyển động; bấm hoặc Esc để bỏ qua */
+/* Màn mở đầu: chạy mỗi lần mở hoặc tải lại trang chủ (tải lại giữa lúc làm bài thì không chạy); bỏ qua khi máy bật giảm chuyển động; bấm hoặc Esc để bỏ qua */
 (function(){var m=document.getElementById('mo'),show=false;
-try{show=!sessionStorage.getItem('hz:mo')&&!matchMedia('(prefers-reduced-motion: reduce)').matches;if(show)sessionStorage.setItem('hz:mo','1')}catch(e){show=false}
+var home=/^#?(home)?$/.test(location.hash),seen=null;try{seen=sessionStorage.getItem('hz:mo');sessionStorage.setItem('hz:mo','1')}catch(e){}
+show=(home||!seen)&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!show){m.parentNode.removeChild(m);return}
 m.hidden=false;
 function esc(e){if(e.key==='Escape')het()}
