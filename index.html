@@ -360,9 +360,68 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 #pres .nav2{display:flex;gap:8px;justify-content:center;padding:12px 16px max(20px,env(safe-area-inset-bottom))}
 #dlg{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(520px,calc(100% - 24px));z-index:40;padding:18px;box-shadow:0 12px 40px rgb(0 0 0/.18)}
 #dlg p{margin:0 0 14px}#dlg .acts{display:flex;gap:8px;flex-wrap:wrap}
+
+/* ---------- Màn mở đầu: con dấu nhảy, đóng dấu 灵芝老师 (mỗi phiên một lần, bấm để bỏ qua) ---------- */
+.mo{position:fixed;top:0;right:0;bottom:0;left:0;z-index:300;background:var(--page);overflow:hidden;cursor:pointer;animation:mo-ra 4.4s linear forwards;transition:opacity .3s}
+.mo.het{opacity:0}
+.mo-s{position:absolute;left:50%;top:50%;width:0;height:0}
+.mo-k{position:absolute;left:0;top:-104px;width:0;height:0;animation:mo-phong .6s 3.75s ease-in forwards}
+.mo-chu{position:absolute;left:-220px;top:-64px;width:440px;height:128px;display:flex;font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:700;font-size:92px;line-height:128px;color:var(--ink);text-align:center}
+.mo-chu span{width:110px;animation:mo-dau .3s ease-out both}
+.mo-chu span:nth-child(1){animation-delay:.6s}.mo-chu span:nth-child(2){animation-delay:1.2s}.mo-chu span:nth-child(3){animation-delay:1.8s}.mo-chu span:nth-child(4){animation-delay:2.4s}
+.mo-v{position:absolute;top:-55px;width:110px;height:110px;box-sizing:border-box;border:3px solid var(--ink);border-radius:50%;animation:mo-vong .5s ease-out both}
+.mo-bong{position:absolute;left:-40px;top:60px;width:80px;height:14px;border-radius:50%;background:var(--ink);animation:mo-bong 3.3s linear both}
+.mo-dau{position:absolute;left:-42px;top:-54px;width:84px;height:108px;animation:mo-nhay 3.3s both}
+.mo-than{position:relative;width:84px;height:108px;transform-origin:50% 100%;animation:mo-bep 3.3s linear both}
+.mo-than i{position:absolute;display:block}
+.mo-num{left:22px;top:0;width:40px;height:36px;border-radius:50%;background:#A86B3C}
+.mo-sang{left:31px;top:7px;width:10px;height:7px;border-radius:50%;background:#D9A877}
+.mo-co{left:30px;top:30px;width:24px;height:12px;background:#8E5530}
+.mo-go{left:0;top:40px;width:84px;height:54px;border-radius:14px;background:#C98A50}
+.mo-mat{top:56px;width:9px;height:13px;border-radius:50%;background:var(--ink);animation:mo-chop .24s 3.4s both}
+.mo-de{left:4px;top:92px;width:76px;height:16px;border-radius:4px 4px 8px 8px;background:var(--ink)}
+.mo-gach{position:absolute;left:-220px;top:80px;width:440px;height:3px;border-radius:2px;background:var(--pri);animation:mo-ke .5s 3s cubic-bezier(.3,.7,.2,1) both}
+.mo-ten{position:absolute;left:-220px;top:98px;width:440px;box-sizing:border-box;padding-left:.5em;font:600 18px/1.3 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:.5em;text-align:center;color:var(--mute);animation:mo-hien .5s 3.15s ease-out both}
+@media (max-height:620px){.mo-s{transform:scale(.8)}}
+@media (max-width:560px){.mo-s{transform:scale(.68)}}
+@media (max-width:380px){.mo-s{transform:scale(.6)}}
+@media (max-height:480px){.mo-s{transform:scale(.6)}}
+@keyframes mo-ra{0%,86%{opacity:1}100%{opacity:0}}
+@keyframes mo-nhay{0%{transform:translate(-460px,-320px);animation-timing-function:ease-in}16.67%,21.21%{transform:translate(-165px,0);animation-timing-function:ease-out}27.88%{transform:translate(-110px,-150px);animation-timing-function:ease-in}34.85%,39.39%{transform:translate(-55px,0);animation-timing-function:ease-out}46.06%{transform:translate(0,-150px);animation-timing-function:ease-in}53.03%,57.58%{transform:translate(55px,0);animation-timing-function:ease-out}64.24%{transform:translate(110px,-150px);animation-timing-function:ease-in}71.21%,75.76%{transform:translate(165px,0);animation-timing-function:ease-out}83.33%{transform:translate(100px,-130px);animation-timing-function:ease-in}90.91%,100%{transform:translate(0,204px)}}
+@keyframes mo-bep{0%,33.94%,52.12%,70.3%,90%{transform:scale(.9,1.12)}16.67%,34.85%,53.03%,71.21%,90.91%{transform:scale(1.3,.7)}18.79%,36.97%,55.15%,73.33%,93.03%{transform:scale(.95,1.05)}21.21%,39.39%,57.58%,75.76%{transform:scale(1.1,.85)}23.64%,41.82%,60%,78.18%{transform:scale(.88,1.15)}28.79%,46.97%,65.15%,84.24%,100%{transform:scale(1,1)}96.36%{transform:scale(1.05,.95)}}
+@keyframes mo-bong{0%{transform:translate(-460px,0) scale(.3);opacity:0}16.67%,21.21%{transform:translate(-165px,0) scale(1);opacity:.22}27.88%{transform:translate(-110px,0) scale(.55);opacity:.1}34.85%,39.39%{transform:translate(-55px,0) scale(1);opacity:.22}46.06%{transform:translate(0,0) scale(.55);opacity:.1}53.03%,57.58%{transform:translate(55px,0) scale(1);opacity:.22}64.24%{transform:translate(110px,0) scale(.55);opacity:.1}71.21%,75.76%{transform:translate(165px,0) scale(1);opacity:.22}83.33%{transform:translate(100px,102px) scale(.45);opacity:.08}90.91%,100%{transform:translate(0,204px) scale(1);opacity:.22}}
+@keyframes mo-dau{from{opacity:0;transform:scale(1.35)}}
+@keyframes mo-vong{0%{opacity:0;transform:scale(.4)}2%{opacity:.75;transform:scale(.42)}100%{opacity:0;transform:scale(1.7)}}
+@keyframes mo-chop{0%,100%{transform:none}50%{transform:scaleY(.1)}}
+@keyframes mo-ke{from{transform:scaleX(0)}}
+@keyframes mo-hien{from{opacity:0;transform:translateY(8px)}}
+@keyframes mo-phong{to{transform:scale(1.05)}}
 </style>
 </head>
 <body>
+<div class="mo" id="mo" aria-hidden="true" hidden>
+<div class="mo-s"><div class="mo-k">
+<div class="mo-chu" lang="zh-CN"><span>灵</span><span>芝</span><span>老</span><span>师</span></div>
+<div class="mo-v" style="left:-220px;animation-delay:.55s"></div><div class="mo-v" style="left:-110px;animation-delay:1.15s"></div><div class="mo-v" style="left:0;animation-delay:1.75s"></div><div class="mo-v" style="left:110px;animation-delay:2.35s"></div>
+<div class="mo-bong"></div>
+<div class="mo-dau"><div class="mo-than"><i class="mo-num"></i><i class="mo-sang"></i><i class="mo-co"></i><i class="mo-go"></i><i class="mo-mat" style="left:25px"></i><i class="mo-mat" style="left:50px"></i><i class="mo-de"></i></div></div>
+<div class="mo-gach"></div><div class="mo-ten">LINGZHILAOSHI</div>
+</div></div>
+</div>
+<script>
+/* Màn mở đầu: chỉ chạy lần đầu mở trang trong phiên, bỏ qua khi máy bật giảm chuyển động; bấm hoặc Esc để bỏ qua */
+(function(){var m=document.getElementById('mo'),show=false;
+try{show=!sessionStorage.getItem('hz:mo')&&!matchMedia('(prefers-reduced-motion: reduce)').matches;if(show)sessionStorage.setItem('hz:mo','1')}catch(e){show=false}
+if(!show){m.parentNode.removeChild(m);return}
+m.hidden=false;
+function esc(e){if(e.key==='Escape')het()}
+function het(){if(!m.parentNode)return;document.removeEventListener('keydown',esc);m.classList.add('het');setTimeout(function(){if(m.parentNode)m.parentNode.removeChild(m)},320)}
+m.addEventListener('click',het);document.addEventListener('keydown',esc);
+m.addEventListener('animationend',function(e){if(e.target===m)het()});
+setTimeout(het,4700);
+})();
+</script>
+
 
 <div class="page">
 <div class="sheet">
