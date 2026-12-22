@@ -3,31 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FCE6BF">
+<meta name="theme-color" content="#F5F2ED">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="灵芝老师">
 <title>灵芝老师 · Ôn tập tiếng Trung</title>
-<meta name="claude:search" content="Trang web ôn tập tiếng Trung cho học viên sau buổi học, xếp theo trình độ HSK 1–4. Người học đăng nhập trong một ô nhỏ bằng họ tên, lớp và mật khẩu, chọn trình độ, mở bài học được đánh số để xem từ vựng có ảnh, ngữ pháp có câu mẫu, làm bài tập có bài nghe, nộp bài để xem điểm và lời giải, rồi ôn câu sai. Danh sách bài hiện tiến độ và điểm đã làm. Đổi ngôn ngữ VN, EN, 中文; nền vàng kem, nút đỏ, tranh ngôi đình ở trang chủ. Giống Duolingo hay Quizlet.">
+<meta name="claude:search" content="Trang web ôn tập tiếng Trung cho học viên sau buổi học, xếp theo trình độ HSK 1–4. Vào học ngay, không cần đăng nhập: chọn trình độ, mở bài học được đánh số để xem từ vựng có ảnh, ngữ pháp có câu mẫu, làm bài tập có bài nghe, nộp bài để xem điểm và lời giải, rồi ôn câu sai. Danh sách bài hiện tiến độ và điểm đã làm. Đổi ngôn ngữ VN, EN, 中文; nền giấy dó trắng ngà, chữ thư pháp in chìm, núi mực loang, nét cọ đỏ, tranh ngôi đình ở trang chủ. Giống Duolingo hay Quizlet.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
 <script>try{var l=localStorage.getItem('hz:lang');if(l)document.documentElement.lang=l==='zh'?'zh-CN':l}catch(e){}</script>
 <style>
-:root{color-scheme:light;--page:#FCE6BF;--card:#FFF4DF;--line:#E7C893;--ink:#2E2B28;--mute:#6E5F4C;--pri:#E5483B;--pri2:#C93A2E;--ok:#2F7A4C;--okbg:#E2EED3;--badbg:#F9D6C9;--mark:#F7C84D;--r1:8px;--r2:16px;--zh:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Noto Sans SC",sans-serif;--zs:var(--zh);--brush:"Ma Shan Zheng","Noto Sans SC",serif}
+:root{color-scheme:light;--page:#F5F2ED;--card:#FCFAF6;--sand:#EDE7DC;--line:#D9D0C2;--ink:#2E3A3D;--hd:#2E3A3D;--mute:#5F6866;--pri:#A72126;--gold:#2E3A3D;--goldl:#F5F2ED;--btn:#2E3A3D;--btnh:#465457;--onbtn:#F5F2ED;--field:#FFFDF9;--chim:#EBE5DA;--ok:#37664A;--okbg:#DEE7DA;--bad:#A72126;--badbg:#F2DDD6;--mark:#ECDDB6;--grain:url(img/giay.webp);--r1:3px;--r2:3px;
+--vi:"EB Garamond","Noto Serif SC","Songti SC",Georgia,serif;--ui:"Nunito Sans","Noto Serif SC","Songti SC",system-ui,sans-serif;--zh:"Noto Serif SC","Songti SC","STSong","SimSun",serif;--zs:var(--zh);--brush:"Ma Shan Zheng","Noto Serif SC","Kaiti SC",serif}
 html{scrollbar-gutter:stable}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;font-synthesis:none}
+body{margin:0;background:var(--page) var(--grain) 0 0/640px;color:var(--ink);font:16px/1.6 var(--ui);-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;font-synthesis:none}
 button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
 a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .btn:active,.sxb:active,.say:active,.spk:active{transform:scale(.96)}
 :focus-visible{outline:2px solid var(--pri);outline-offset:2px}
 [hidden]{display:none!important}
-.zh{font-family:var(--zh)}.zs{font-family:var(--zs)}.it{color:var(--pri)}.mute{color:var(--mute)}
+.zh{font-family:var(--zh)}.zs{font-family:var(--zs)}.it{color:var(--gold)}.mute{color:var(--mute)}
 .no-py .py{display:none!important}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:var(--r1);background:var(--pri);color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
-.btn:hover{background:var(--pri2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:var(--r1);background:var(--btn);color:var(--onbtn);font-weight:600;font-size:15px;white-space:nowrap}
+.btn:hover{background:var(--btnh)}
 .btn.ghost{background:var(--card);color:var(--ink)}.btn.ghost:hover{background:var(--line)}
 .card .btn.ghost,.lsr .btn.ghost{background:var(--page)}.card .btn.ghost:hover,.lsr .btn.ghost:hover{background:var(--line)}
 .card{background:var(--card);border-radius:var(--r2)}
@@ -43,16 +44,16 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .logo .zh{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:700;color:var(--ink);font-size:26px;line-height:1;letter-spacing:.06em}
 .nav{display:flex;gap:26px;margin-left:auto;font-size:16px;font-weight:400}
 .nav a{min-height:44px;display:flex;align-items:center;color:var(--ink);position:relative}
-.nav a:hover,.nav a.on{color:var(--pri)}
-.nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--pri)}
+.nav a:hover{color:var(--pri)}.nav a.on{color:var(--ink)}
+.nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--ink)}
 .ctl{display:flex;align-items:center}
 .lang{display:flex;gap:2px}
 .lang button{border:0;background:none;min-height:44px;padding:0 8px;font-size:15px;font-weight:400;color:var(--ink);opacity:.6}
-.lang button:hover{opacity:1}.lang button.on{color:var(--pri);opacity:1}
+.lang button:hover{opacity:1}.lang button.on{color:var(--ink);font-weight:600;opacity:1}
 @media(max-width:760px){.top{padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));gap:0 12px;flex-wrap:nowrap}.nav{gap:18px;font-size:15px}.nav a[data-r=home]{display:none}
   .ctl{position:relative;width:52px;height:44px;flex:none}.lang{position:absolute;top:0;right:0;flex-direction:column;gap:0;border-radius:var(--r1);z-index:5}
   .lang button{display:none;padding:0 12px;font-size:14px;min-width:52px;justify-content:center}.lang button.on{display:flex;align-items:center}.lang button.on::after{content:"▾";font-size:10px;margin-left:4px}
-  .lang.open{background:var(--card);box-shadow:0 8px 24px rgb(46 43 40/.18)}.lang.open button{display:flex;align-items:center;opacity:1}.lang.open button.on::after{content:""}}
+  .lang.open{background:var(--card);box-shadow:0 8px 24px rgb(16 20 17/.18)}.lang.open button{display:flex;align-items:center;opacity:1}.lang.open button.on::after{content:""}}
 @media(max-width:480px){.logo .zh{font-size:22px;letter-spacing:.03em}}
 .app{min-height:70vh}
 .foot{margin-top:88px;padding:28px 32px calc(36px + env(safe-area-inset-bottom));text-align:center;color:var(--mute);font-size:14px}
@@ -77,11 +78,11 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .dst td.k,.dst th.k{text-align:right;font-variant-numeric:tabular-nums}
 .dst .sm{color:var(--mute);font-size:13px;margin-left:6px}
 .dst td.i{color:var(--mute);width:1%}
-.sendst{font-size:14px;margin-top:8px;color:var(--mute)}.sendst .sok{color:var(--ok);font-weight:600}.sendst .serr{color:var(--pri);font-weight:600}.sendst .lnk{padding:4px 0}
+.sendst{font-size:14px;margin-top:8px;color:var(--mute)}.sendst .sok{color:var(--ok);font-weight:600}.sendst .serr{color:var(--bad);font-weight:600}.sendst .lnk{padding:4px 0}
 .dsmode{margin-bottom:6px}.dsmode button{font-size:17px}
 .wrq{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
 .wrq button{border:0;border-radius:var(--r1);background:var(--card);min-height:44px;padding:6px 14px;font-weight:600;color:var(--mute)}
-.wrq button.on{background:var(--ink);color:var(--page)}.wrq button small{font-weight:400;margin-left:6px;color:var(--pri)}.wrq button.on small{color:#fff}
+.wrq button.on{background:var(--ink);color:var(--page)}.wrq button small{font-weight:400;margin-left:6px;color:var(--pri)}.wrq button.on small{color:var(--goldl)}
 .wrc{background:var(--card);border-radius:var(--r2);padding:14px 16px;margin-bottom:10px}
 .wrc.hit{box-shadow:inset 0 0 0 2px var(--pri)}
 .wrc .who{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}.wrc .who b{color:var(--ink);font-size:15px}
@@ -89,10 +90,10 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .wrc .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .wrc .sc{display:flex;gap:6px}
 .wrc .sc button{min-width:46px;min-height:44px;border:0;border-radius:var(--r1);background:var(--page);font-weight:600;font-variant-numeric:tabular-nums}
-.wrc .sc button.on{background:var(--pri);color:#fff}
+.wrc .sc button.on{background:var(--btn);color:var(--onbtn)}
 .wrc input.note{flex:1 1 200px;min-width:0;min-height:44px;border:0;border-radius:var(--r1);background:var(--page);padding:0 12px;font:inherit;font-size:15px}
 .wrc input.note:focus{outline:2px solid var(--pri)}
-.wrc .stt{font-size:13px;color:var(--mute);min-width:70px}.wrc .stt.err{color:var(--pri)}
+.wrc .stt{font-size:13px;color:var(--mute);min-width:70px}.wrc .stt.err{color:var(--bad)}
 .dst td.c{cursor:pointer}.dst td.c:hover{background:var(--page)}
 .wrb{margin:0 0 22px;padding:20px 22px}.wrb h3{margin:0;font-size:19px}.wrb .mute{font-size:14px;margin:4px 0 12px}
 .wrb .dstw{background:var(--page)}.dst tr.me td{background:var(--mark)}
@@ -107,7 +108,7 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .back{display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:44px;padding:0;border:0;background:none;font-weight:600;font-size:15px;color:var(--mute)}
 .back:hover{color:var(--ink)}
 .ph{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between;margin-top:8px}
-.ph h1,.h2{margin:0;font-weight:700;line-height:1.08}
+.ph h1,.h2{margin:0;color:var(--hd);font-weight:700;line-height:1.08}
 .ph h1{font-size:clamp(38px,6vw,64px)}.h2{font-size:clamp(30px,4.2vw,42px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .grid3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
@@ -118,23 +119,24 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .hero{position:relative;padding:0 32px;min-height:min(760px,calc(100vh - var(--hh,90px)))}
 .hart{position:absolute;right:0;top:calc(-1 * var(--hh,90px));width:57%;height:calc(100% + var(--hh,90px));pointer-events:none;z-index:0;overflow:hidden}
 .hart img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block}
+.hart.live img{opacity:0}.gio{position:absolute;z-index:0;pointer-events:none;display:block}
 .hrow{position:relative;z-index:1;display:flex;align-items:center;min-height:inherit;padding:40px 0 56px}
 .htx{width:min(46%,560px)}
 .hh{margin:0;font-weight:inherit}.hh>span{display:block}
-.l1{font-size:clamp(32px,4.2vw,54px);font-weight:700;color:var(--pri);line-height:1.1}
-.brush{font:400 clamp(104px,12.6vw,172px)/1 var(--brush);color:var(--ink);margin:10px 0 0 -.04em;white-space:nowrap}
+.l1{font-size:clamp(32px,4.2vw,54px);font-weight:700;color:var(--hd);line-height:1.1}
+.brush{font:400 clamp(104px,12.6vw,172px)/1 var(--brush);color:var(--gold);margin:10px 0 0 -.04em;white-space:nowrap}
 .htx p{margin:28px 0 0;font-size:18px;line-height:1.6;max-width:480px}
 .when{display:inline-block;margin-top:6px;padding:8px 0;font-size:clamp(17px,1.7vw,20px);color:var(--pri)}
 .when b{font-weight:700}.when:hover{text-decoration:underline;text-underline-offset:4px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
 .cta .btn{flex:0 0 auto}
-.nmh{margin:8px 0 0;font-size:14px;color:var(--pri)}
+.nmh{margin:8px 0 0;font-size:14px;color:var(--bad)}
 /* Ô đăng nhập nhỏ */
-#lgd{width:min(360px,calc(100vw - 32px));border:0;border-radius:var(--r2);padding:20px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgb(46 43 40/.28)}
-#lgd::backdrop{background:rgb(46 43 40/.38)}
+#lgd{width:min(360px,calc(100vw - 32px));border:0;border-radius:var(--r2);padding:20px;background:var(--card);color:var(--ink);box-shadow:0 16px 48px rgb(16 20 17/.28)}
+#lgd::backdrop{background:rgb(16 20 17/.38)}
 .lgh{display:flex;align-items:center;justify-content:space-between}.lgh b{font-size:20px}.lgh button{width:44px;height:44px;margin:-8px -10px -8px 0;border:0;background:none;font-size:18px;color:var(--mute)}
 .lgf{display:grid;gap:5px}.lgf label{font-weight:600;font-size:14px;margin-top:10px}
-.lgf .in{width:100%;min-height:46px;padding:0 12px;border:0;border-radius:var(--r1);background:#fff;color:var(--ink);font:inherit;font-size:16px;box-shadow:inset 0 0 0 1px var(--line);-webkit-appearance:none;appearance:none}
+.lgf .in{width:100%;min-height:46px;padding:0 12px;border:0;border-radius:var(--r1);background:var(--field);color:var(--ink);font:inherit;font-size:16px;box-shadow:inset 0 0 0 1px var(--line);-webkit-appearance:none;appearance:none}
 .lgf .in::placeholder{color:var(--mute);opacity:1}.lgf .in:focus{outline:0;box-shadow:inset 0 0 0 2px var(--pri)}
 .pwr{position:relative}.pwr .in{padding-right:60px}.pwr button{position:absolute;right:2px;top:1px;min-height:44px;min-width:52px;border:0;background:none;font-weight:600;font-size:14px;color:var(--mute)}
 .lgf .btn{min-height:46px;justify-content:center;margin-top:14px}.lgf .btn:disabled{opacity:.6;cursor:default}
@@ -148,12 +150,12 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 /* Tài khoản trên thanh đầu trang */
 .acc{position:relative;flex:none}.acc[hidden]{display:none}
 #accBtn{display:flex;align-items:center;gap:8px;min-height:44px;border:0;background:none;padding:0;color:var(--ink);font-size:16px;max-width:170px}
-.av{flex:none;width:34px;height:34px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
+.av{flex:none;width:34px;height:34px;border-radius:50%;background:var(--btn);color:var(--onbtn);display:grid;place-items:center;font-weight:700;font-size:15px}
 .an{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.accm{position:absolute;right:0;top:calc(100% + 4px);z-index:6;min-width:220px;max-width:280px;padding:16px;border-radius:var(--r2);background:var(--card);box-shadow:0 8px 24px rgb(46 43 40/.18)}
+.accm{position:absolute;right:0;top:calc(100% + 4px);z-index:6;min-width:220px;max-width:280px;padding:16px;border-radius:var(--r2);background:var(--card);box-shadow:0 8px 24px rgb(16 20 17/.18)}
 .accm[hidden]{display:none}.accm b{display:block;font-size:17px;overflow-wrap:anywhere}.accm span{display:block;color:var(--mute);font-size:15px;margin-top:2px;overflow-wrap:anywhere}.accm .lnk{display:block;margin:6px auto 0;padding:8px 0}.accm .btn{margin-top:14px;width:100%;justify-content:center;background:var(--page)}
 @media(max-width:760px){.an{display:none}}.nav a{white-space:nowrap}@media(max-width:400px){.top{gap:0 8px}.nav{gap:12px}}@media(max-width:375px){.logo .zh{font-size:20px;letter-spacing:0}.nav{gap:10px;font-size:14px}.ctl{width:46px}.lang button{min-width:46px;padding:0 6px}}
-.on-home .top{background:rgba(252,230,191,.78);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1)}
+.on-home .top{background:rgba(224,222,216,.82);-webkit-backdrop-filter:blur(14px) saturate(1.1);backdrop-filter:blur(14px) saturate(1.1)}
 @media (hover:hover) and (min-width:901px){
   .on-home .top{transition:background-color .25s ease,-webkit-backdrop-filter .25s ease,backdrop-filter .25s ease}
   .on-home .top:not(.stuck):not(:hover):not(:focus-within){background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
@@ -177,13 +179,18 @@ a,button,.fc,.opt,[data-say]{touch-action:manipulation;-webkit-tap-highlight-col
 .lvrow:focus-visible{outline:2px solid var(--pri);outline-offset:4px}
 .lv{display:flex;flex-direction:column;gap:4px;padding:22px;min-height:200px;position:relative}
 .lvrow .lv{flex:0 0 clamp(220px,calc((100% - 56px)/4.35),290px);scroll-snap-align:start}
-.lv .big{margin-top:auto;width:84px;height:84px;color:var(--mute)}.lv.open .big{color:var(--pri)}
+.lv .big{margin-top:auto;width:84px;height:84px;color:var(--mute)}.lv.open .big{color:var(--gold)}
 .gly{display:block;width:100%;height:100%;overflow:visible}
 .gly .sk{fill:none;stroke:currentColor;stroke-width:230;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.3 3;stroke-dashoffset:0}
 .drawing .gly .sk{animation:ink var(--dur) cubic-bezier(.35,0,.6,1) var(--del) both}
 @keyframes ink{from{stroke-dashoffset:1.3}to{stroke-dashoffset:0}}
-.lv:hover .big,.lvbig:hover .big{color:var(--pri)}a.lvbig.open:hover .big{color:#fff}
+.lv:hover .big,.lvbig:hover .big{color:var(--pri)}a.lvbig.open:hover .big{color:var(--onbtn)}
 .lv .big,.lvbig .big{transition:color .2s}
+/* Trình độ chưa có bài: khoá, không bấm được */
+.lk{width:20px;height:20px;flex:none}.lv .lk,.lvbig .lk{position:absolute;top:20px;right:20px;color:var(--mute)}
+.lock{cursor:default}.lv.lock .big,.lvbig.lock .big,.lv.lock:hover .big,.lvbig.lock:hover .big{color:var(--line)}.lock .nm{color:var(--mute)}
+.filters .lkb{display:inline-flex;align-items:center;gap:5px;cursor:default;color:var(--mute);opacity:.75}.filters .lkb .lk{width:14px;height:14px}
+@media(max-width:640px){a.lvbig.open{order:-1}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .lv .nm{font-size:22px;font-weight:700}
 a.lv:hover .nm{color:var(--pri)}
@@ -193,14 +200,14 @@ a.lv:hover .nm{color:var(--pri)}
 .lvbig .big{margin-top:auto;width:124px;height:124px;color:var(--mute)}
 .lvbig .nm{font-size:30px;font-weight:700;margin-top:8px}
 .lvbig .ft{font-size:14px;font-weight:600;color:var(--mute)}
-a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft,a.lvbig.open .st8{color:#fff}
+a.lvbig.open{background:var(--btn);color:var(--onbtn)}a.lvbig.open .big{color:var(--goldl)}a.lvbig.open .ft,a.lvbig.open .st8{color:var(--onbtn)}
 /* Danh sách bài của một trình độ */
 .lslist{display:grid;gap:12px}
 .lsr{display:grid;grid-template-columns:132px 1fr auto;align-items:center;gap:22px;padding:14px;background:var(--card);border-radius:var(--r2)}
 .lsr .th{width:132px;aspect-ratio:4/3;border-radius:var(--r1);overflow:hidden}
 .lsr .th img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.2)}
 .lsr .t{font:700 24px/1.3 var(--zh)}
-.lsr .lb{font:600 16px "Be Vietnam Pro",sans-serif;color:var(--pri);margin-right:10px;vertical-align:2px}
+.lsr .lb{font:600 16px var(--ui);color:var(--pri);margin-right:10px;vertical-align:2px}
 .lsr .sub{font-size:14px;color:var(--mute);margin-top:4px}
 .lsr .acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .unp{margin:18px 0 0;color:var(--mute);font-size:15px}
@@ -218,7 +225,7 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .chips{overflow-x:auto;scrollbar-width:none;margin:0 0 6px}
 .filters button,.chips button,.ltabs button{flex:none;border:0;background:none;min-height:44px;padding:0;font-weight:600;font-size:15px;color:var(--mute);position:relative}
 .filters button:hover,.chips button:hover,.ltabs button:hover,.filters button.on,.chips button.on,.ltabs button.on{color:var(--ink)}
-.filters button.on::after,.chips button.on::after,.ltabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--pri)}
+.filters button.on::after,.chips button.on::after,.ltabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:var(--ink)}
 
 /* Trang bài học */
 .lbar{position:sticky;top:var(--hh,0px);z-index:20;background:var(--page);border-bottom:1px solid var(--line)}
@@ -229,7 +236,7 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .sw{flex:none;display:flex;align-items:center;gap:8px;background:none;border:0;min-height:44px;padding:0;font-size:14px;color:var(--mute)}
 .sw i{width:36px;height:22px;border-radius:11px;background:var(--line);position:relative;transition:.2s}
 .sw i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
-.sw[aria-pressed=true] i{background:var(--pri)}.sw[aria-pressed=true] i::after{left:17px}
+.sw[aria-pressed=true] i{background:var(--btn)}.sw[aria-pressed=true] i::after{left:17px}
 .qrow{display:flex;align-items:center;gap:16px;height:52px}
 #qcount{background:none;border:0;min-height:44px;padding:0;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 #qcount::after{content:" ▾";color:var(--mute);font-size:12px}#qcount[aria-expanded=true]::after{content:" ▴"}
@@ -247,9 +254,9 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 #qnav{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;padding:0 0 14px}
 #qnav button{height:40px;border:0;border-radius:var(--r1);background:var(--card);font-size:13px;font-variant-numeric:tabular-nums;padding:0}
 #qnav .done{background:var(--ink);color:var(--page);font-weight:600}
-#qnav .ok{background:var(--okbg);color:var(--ok);font-weight:600}#qnav .bad{background:var(--badbg);color:var(--pri);font-weight:600}
+#qnav .ok{background:var(--okbg);color:var(--ok);font-weight:600}#qnav .bad{background:var(--badbg);color:var(--bad);font-weight:600}
 @media(max-width:560px){.lw{padding:0 16px}.lrow{gap:14px}.back .bt{display:none}.ltabs{gap:14px}.ltabs button{font-size:14px}}
-.lhead{padding:28px 0 2px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.lhead h1{margin:0;font:700 clamp(26px,4vw,36px)/1.25 var(--zh)}.lhead p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.lhead{padding:28px 0 2px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.lhead h1{margin:0;color:var(--gold);font:700 clamp(26px,4vw,36px)/1.25 var(--zh)}.lhead p{margin:6px 0 0;color:var(--mute);font-size:15px}
 .lsec{padding:14px 0 40px}
 .box{background:var(--card);border-radius:var(--r1);padding:14px 16px;margin:0 0 18px;font-size:15px}.box audio{width:100%;margin-top:10px}
 .say{width:40px;height:40px;flex:none;border:0;border-radius:var(--r1);background:none;color:var(--pri);display:grid;place-items:center;padding:0}
@@ -262,7 +269,7 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .fc .w{font:500 28px/1.25 var(--zs);padding:10px 8px 12px;text-align:center}
 /* Bài chưa có ảnh: thẻ chữ lớn */
 .fc.nt .ff{min-height:212px;display:grid;place-items:center}.fc.nt .w{font-size:38px;padding:44px 8px 24px}
-.tile{width:100%;height:100%;display:grid;place-items:center;background:var(--pri);color:#fff;font:700 52px/1 var(--zh)}.rv .img .tile{position:absolute;top:0;left:0;font-size:120px}
+.tile{width:100%;height:100%;display:grid;place-items:center;background:var(--btn);color:var(--goldl);font:700 52px/1 var(--zh)}.rv .img .tile{position:absolute;top:0;left:0;font-size:120px}
 #pBody img[hidden]{display:none}
 .fc .w2{font:500 28px/1.2 var(--zs)}.fc .fb .py{color:var(--pri);font-size:16px;font-weight:500}.fc .vi{font-size:15px;line-height:1.4}
 .fc .pos{font-size:13px;color:var(--mute);margin-top:4px}
@@ -283,24 +290,24 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .gp textarea.wri{width:100%;margin-top:8px;background:var(--page)}
 .tacts{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}.tacts .mute{font-size:13px}
 .tres{margin-top:12px;padding:14px 16px;border-radius:var(--r1);background:var(--page);font-size:15px}.tres:empty{display:none}
-.tres .tv{font-weight:700}.tres .tv.ok{color:var(--ok)}.tres .tv.bad{color:var(--pri)}
+.tres .tv{font-weight:700}.tres .tv.ok{color:var(--ok)}.tres .tv.bad{color:var(--bad)}
 .tres .lbl{display:block;margin-top:10px;font-size:13px;color:var(--mute)}.tres .z{font:400 19px/1.5 var(--zs)}.tres .py{color:var(--mute);font-size:14px}
 .tres p{margin:8px 0 0}
 /* Bài tập */
 .res{padding:24px;margin:8px 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 26px;align-items:center}
-.res .big{font-size:58px;line-height:1;font-weight:700;color:var(--pri);font-variant-numeric:tabular-nums}.res .big small{font-size:20px;color:var(--mute);font-weight:500}
+.res .big{font-size:58px;line-height:1;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums}.res .big small{font-size:20px;color:var(--mute);font-weight:500}
 .res .acts{grid-column:1/-1;margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
 @media(max-width:520px){.res{grid-template-columns:1fr}}
 .pgh{margin:10px 0 20px}.pgh h3{font-size:22px;margin:0}.pgh p{margin:4px 0 0;color:var(--mute);font-size:15px}
 .q{padding:6px 0 28px;margin:0;scroll-margin-top:calc(var(--hh,0px) + 120px)}
 .qh{display:flex;gap:12px;align-items:flex-start}
 .qn{flex:none;min-width:28px;font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:3px}
-.q.ok .qn{color:var(--ok)}.q.bad .qn{color:var(--pri)}
+.q.ok .qn{color:var(--ok)}.q.bad .qn{color:var(--bad)}
 .stem{flex:1;padding-top:2px}.stem .z{font:400 20px/1.6 var(--zs)}.stem .z.big{font-size:34px;font-weight:500;line-height:1.3}
 .stem .py{color:var(--mute);font-size:14px}.stem .ask{font-size:15px;margin-top:4px}
 .ctx{background:var(--card);border-radius:var(--r1);padding:12px 14px;margin:0 0 14px;font:400 17px/1.8 var(--zs)}
-.ctx .py{font:14px/1.5 "Be Vietnam Pro",sans-serif;color:var(--mute);margin-top:6px}
-details.ctx summary{font:500 15px "Be Vietnam Pro",sans-serif;cursor:pointer;color:var(--pri)}
+.ctx .py{font:14px/1.5 var(--ui);color:var(--mute);margin-top:6px}
+details.ctx summary{font:500 15px var(--ui);cursor:pointer;color:var(--pri)}
 mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .qimg{width:100%;max-width:340px;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r2);display:block;margin:0 0 14px}
 .b{display:inline-block;min-width:2.6em;border-bottom:2px solid var(--pri);margin:0 3px}
@@ -309,18 +316,18 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:48px;padding:12px 14px;border:0;border-radius:var(--r1);background:var(--card)}
 .opt:hover{background:var(--line)}
 .opt .l{flex:none;width:14px;color:var(--mute);font-weight:700;font-size:14px;margin-top:1px}
-.opt .v{font-size:16px}.opt .v.zs{font-size:18px;line-height:1.4}.opt .py{display:block;font:13px/1.4 "Be Vietnam Pro",sans-serif;color:var(--mute)}
+.opt .v{font-size:16px}.opt .v.zs{font-size:18px;line-height:1.4}.opt .py{display:block;font:13px/1.4 var(--ui);color:var(--mute)}
 .opt.sel{background:var(--ink);color:var(--page)}.opt.sel .l,.opt.sel .py{color:var(--page)}
 .opt.right{background:var(--okbg)}.opt.right .l{color:var(--ok)}
-.opt.wrong{background:var(--badbg)}.opt.wrong .l{color:var(--pri)}
+.opt.wrong{background:var(--badbg)}.opt.wrong .l{color:var(--bad)}
 .locked .opt{cursor:default}.locked .opt:not(.right):not(.wrong):hover{background:var(--card)}
 .aud{margin-top:10px;min-height:40px;padding:0 14px;border:0;border-radius:var(--r1);background:var(--card);color:var(--pri);font-size:14px;font-weight:600}
-.aud.on{background:var(--pri);color:#fff}.aud.sm{margin:4px 0 0;min-height:32px;padding:0 10px;font-size:13px}
+.aud.on{background:var(--btn);color:var(--onbtn)}.aud.sm{margin:4px 0 0;min-height:32px;padding:0 10px;font-size:13px}
 .exp{margin-top:14px;padding:14px 16px;border-radius:var(--r1);font-size:15px;background:var(--badbg)}
 .exp.okx{background:var(--okbg)}
 .exp p{margin:8px 0 0}.exp .tr{font-family:var(--zs)}
 .eh{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
-.tg{font-size:15px;font-weight:700;color:var(--pri)}.tg.ok{color:var(--ok)}
+.tg{font-size:15px;font-weight:700;color:var(--bad)}.tg.ok{color:var(--ok)}
 .exp .btn{margin-top:10px;min-height:40px}
 .lis{margin-top:12px;background:var(--card);border-radius:var(--r1);padding:10px 12px}.lis .lh{font-size:14px;margin-bottom:6px}
 .ln{display:grid;grid-template-columns:44px 44px minmax(0,1fr);gap:4px 6px;padding:6px;border-radius:var(--r1);font-size:15px}
@@ -337,7 +344,7 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 .q.qw textarea.wri{grid-row:2;width:100%;height:calc(100% - 12px);min-height:96px;resize:none}.q.qw .warn{grid-row:3}.q.qw .exp{grid-row:4}
 @media(max-width:640px){.q.qw{grid-template-columns:minmax(0,46%) minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:14px}
 .q.qw .qimg{grid-row:1}.q.qw .qh{align-self:center}.q.qw .wri,.q.qw .warn,.q.qw .exp{grid-column:1/-1}.q.qw textarea.wri{height:auto;min-height:84px}}
-.warn{color:var(--pri);font-size:13px;margin-top:4px}
+.warn{color:var(--bad);font-size:13px;margin-top:4px}
 @media(max-width:560px){.opts{grid-template-columns:1fr}.opts.o6{grid-template-columns:repeat(2,minmax(0,1fr))}.opts,.q .exp,.q textarea.wri,.q .warn{margin-left:0}textarea.wri{width:100%}}
 .rt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:8px 0 22px;padding:14px 16px}
 .rt .meter{flex:1 1 140px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.rt .meter span{display:block;height:100%;background:var(--ok)}
@@ -354,10 +361,10 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 .res.viewin .big{animation:vin .5s ease both}
 #fx{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;pointer-events:none}
 @media (hover:none){
-  .fc:hover{transform:none}.btn:hover{background:var(--pri)}.btn.ghost:hover{background:var(--card)}.card .btn.ghost:hover,.lsr .btn.ghost:hover{background:var(--page)}
+  .fc:hover{transform:none}.btn:hover{background:var(--btn)}.btn.ghost:hover{background:var(--card)}.card .btn.ghost:hover,.lsr .btn.ghost:hover{background:var(--page)}
   .opt:not(.sel):not(.right):not(.wrong):hover{background:var(--card)}.say:hover{background:none}.sxb:hover:not(:disabled){background:none}
-  .lv:hover .big,.lvbig:hover .big{color:var(--mute)}.lv.open:hover .big{color:var(--pri)}a.lvbig.open:hover .big{color:#fff}a.lv:hover .nm{color:inherit}
-  .nav a:hover{color:var(--ink)}.nav a.on:hover{color:var(--pri)}
+  .lv:hover .big,.lvbig:hover .big{color:var(--mute)}.lv.open:hover .big{color:var(--pri)}a.lvbig.open:hover .big{color:var(--onbtn)}a.lv:hover .nm{color:inherit}
+  .nav a:hover{color:var(--ink)}.nav a.on:hover{color:var(--ink)}
   .on-home .top{background:var(--page);-webkit-backdrop-filter:none;backdrop-filter:none}
 }
 @media (max-width:560px){#qnav button{height:44px}}
@@ -392,7 +399,7 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 #pZh{font:500 clamp(48px,12vw,92px)/1.1 var(--zs)}
 .pzr{display:flex;align-items:center;gap:16px}
 #pres .pspk{position:static;width:48px;height:48px;flex:none}
-#pres .pspk:hover{background:var(--pri);color:#fff}
+#pres .pspk:hover{background:var(--btn);color:var(--onbtn)}
 #pres .pspk svg{width:24px;height:24px}
 #pMean{min-height:4.6em;visibility:hidden}#pres.open #pMean{visibility:visible}#pMean .py{color:var(--pri);font-size:20px;font-weight:500}
 #pres .nav2{display:flex;gap:8px;justify-content:center;padding:12px 16px max(20px,env(safe-area-inset-bottom))}
@@ -404,7 +411,7 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 .mo.het{opacity:0}
 .mo-s{position:absolute;left:50%;top:50%;width:0;height:0}
 .mo-k{position:absolute;left:0;top:-104px;width:0;height:0;animation:mo-phong .6s 3.75s ease-in forwards}
-.mo-chu{position:absolute;left:-220px;top:-64px;width:440px;height:128px;display:flex;font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:700;font-size:92px;line-height:128px;color:var(--ink);text-align:center}
+.mo-chu{position:absolute;left:-220px;top:-64px;width:440px;height:128px;display:flex;font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:700;font-size:92px;line-height:128px;color:var(--gold);text-align:center}
 .mo-chu span{width:110px;animation:mo-dau .3s ease-out both}
 .mo-chu span:nth-child(1){animation-delay:.6s}.mo-chu span:nth-child(2){animation-delay:1.2s}.mo-chu span:nth-child(3){animation-delay:1.8s}.mo-chu span:nth-child(4){animation-delay:2.4s}
 .mo-v{position:absolute;top:-55px;width:110px;height:110px;box-sizing:border-box;border:3px solid var(--ink);border-radius:50%;animation:mo-vong .5s ease-out both}
@@ -419,7 +426,7 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 .mo-mat{top:56px;width:9px;height:13px;border-radius:50%;background:var(--ink);animation:mo-chop .24s 3.4s both}
 .mo-de{left:4px;top:92px;width:76px;height:16px;border-radius:4px 4px 8px 8px;background:var(--ink)}
 .mo-gach{position:absolute;left:-220px;top:80px;width:440px;height:3px;border-radius:2px;background:var(--pri);animation:mo-ke .5s 3s cubic-bezier(.3,.7,.2,1) both}
-.mo-ten{position:absolute;left:-220px;top:98px;width:440px;box-sizing:border-box;padding-left:.5em;font:600 18px/1.3 "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:.5em;text-align:center;color:var(--mute);animation:mo-hien .5s 3.15s ease-out both}
+.mo-ten{position:absolute;left:-220px;top:98px;width:440px;box-sizing:border-box;padding-left:.5em;font:600 18px/1.3 var(--ui);letter-spacing:.5em;text-align:center;color:var(--mute);animation:mo-hien .5s 3.15s ease-out both}
 @media (max-height:620px){.mo-s{transform:scale(.8)}}
 @media (max-width:560px){.mo-s{transform:scale(.68)}}
 @media (max-width:380px){.mo-s{transform:scale(.6)}}
@@ -434,6 +441,87 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 @keyframes mo-ke{from{transform:scaleX(0)}}
 @keyframes mo-hien{from{opacity:0;transform:translateY(8px)}}
 @keyframes mo-phong{to{transform:scale(1.05)}}
+/* Hạt giấy trên các thanh và màn phủ, cùng nền với trang */
+.top,.lbar,#pres,.mo{background-image:var(--grain);background-size:640px}.on-home .top{background-image:none}
+/* Màn hình thấp: phần mái nằm sau menu mờ dần như sương để chữ menu luôn đọc rõ */
+@media (min-width:901px){.hart{-webkit-mask-image:linear-gradient(rgba(0,0,0,.16) 66px,#000 112px);mask-image:linear-gradient(rgba(0,0,0,.16) 66px,#000 112px)}}
+
+/* ================= Giao diện giấy dó, mực tàu =================
+   Giấy #F5F2ED · mực #2E3A3D · son #A72126 · chữ chìm #EBE5DA. Nét cọ (net, co), viền xơ (mep), dấu triện (an) là mặt nạ, đổi màu bằng background */
+.page{position:relative;isolation:isolate;overflow:clip}.sheet{position:relative;overflow:visible}
+.page::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:clamp(40px,4.4vw,64px);height:clamp(190px,24vw,400px);background:url(img/chan.webp) 50% 100%/max(100%,1000px) auto no-repeat;opacity:.8;pointer-events:none}
+.on-home .page::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:min(850px,100vh);background:url(img/nui.webp) 100% 100%/auto min(80%,660px) no-repeat;opacity:.85;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 12%,#000 58%);mask-image:linear-gradient(90deg,transparent 12%,#000 58%)}
+.chim{position:absolute;z-index:-2;top:-.12em;left:max(-.12em,calc(50% - 700px));font:400 clamp(300px,42vw,620px)/1 var(--brush);color:var(--chim);white-space:nowrap;pointer-events:none;user-select:none}
+body:not(.on-home) .chim{left:auto;right:max(-.1em,calc(50% - 690px));top:.02em;font-size:clamp(260px,34vw,480px)}
+.foot{margin-top:120px;padding-top:clamp(120px,14vw,210px);color:var(--ink);font-size:15px}.foot .zh{font:400 24px/1 var(--brush);color:var(--pri);vertical-align:-3px;margin-right:4px}
+/* chữ */
+.it{color:inherit}
+.ph h1,.h2{font-family:var(--vi);font-weight:400;letter-spacing:-.012em;line-height:1.05}.ph h1{font-size:clamp(44px,6.4vw,76px)}.h2{font-size:clamp(36px,4.4vw,50px)}
+.l1{font:italic 400 clamp(38px,4.6vw,62px)/1.1 var(--vi)}
+.brush{font-size:clamp(112px,13vw,180px);margin:4px 0 0 -.03em;line-height:.98;letter-spacing:-.07em;white-space:nowrap}
+.htx p{font-size:18px;color:var(--ink);max-width:450px;margin-top:22px;text-wrap:balance}
+.brush::after{content:"";display:block;width:148px;height:11px;margin:16px 0 0 .03em;background:var(--pri);-webkit-mask:url(img/net.webp) 0 0/100% 100%;mask:url(img/net.webp) 0 0/100% 100%}
+.when{color:var(--ink);font-size:17px;margin-top:10px}.when .zs{font-size:18px;color:var(--pri)}.when:hover{text-decoration:none}.when:hover b{text-decoration:underline;text-underline-offset:4px}
+/* thanh trên: giấy tan dần xuống nội dung */
+.top,.on-home .top{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.top::before{content:"";position:absolute;z-index:-1;inset:0 -100vmax -26px;background:linear-gradient(var(--page) 66%,rgba(245,242,237,0));pointer-events:none}
+.on-home .top:not(.stuck):not(:hover):not(:focus-within)::before{background:linear-gradient(rgba(245,242,237,.85) 30%,rgba(245,242,237,0))}
+.top.stuck::after{opacity:0}.on-lesson .top::before{bottom:0;background:var(--page)}
+.logo .zh{font:400 32px/1 var(--brush);letter-spacing:.02em}.nav{font-size:17px}
+.nav a.on::after,.filters button.on::after,.chips button.on::after,.ltabs button.on::after{height:7px;bottom:3px;left:-3px;right:-6px;background:var(--pri);-webkit-mask:url(img/net.webp) 0 0/100% 100%;mask:url(img/net.webp) 0 0/100% 100%}
+/* nút */
+.btn{font-weight:700}.btn.ghost,.card .btn.ghost,.lsr .btn.ghost{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}.btn.ghost:hover,.card .btn.ghost:hover,.lsr .btn.ghost:hover{background:var(--sand)}
+.cta .btn:not(.ghost),.rv .btn:not(.ghost){position:relative;isolation:isolate;background:none;min-height:56px;padding:0 40px 0 30px;font-size:17px;margin-left:-6px}
+.cta .btn:not(.ghost)::before,.rv .btn:not(.ghost)::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--pri);-webkit-mask:url(img/co.webp) 0 0/100% 100%;mask:url(img/co.webp) 0 0/100% 100%;transition:background .15s}
+.cta .btn:not(.ghost):hover::before,.rv .btn:not(.ghost):hover::before{background:#841A1E}
+.cta .btn.ghost,.rv .btn.ghost{min-height:56px;box-shadow:none;padding:0 14px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:6px}.cta .btn.ghost:hover,.rv .btn.ghost:hover{background:none;text-decoration-color:var(--pri)}
+/* trình độ: chữ thư pháp đứng thẳng trên giấy, không đóng khung */
+.lv,.lvbig{background:none;border-radius:0}.lv{padding:14px 10px 10px 0;min-height:210px}.lvrow{gap:10px}.lv .big{width:112px;height:112px;margin:10px 0 0 -8px}
+.lv .nm,.lvbig .nm{font:400 28px/1.2 var(--vi)}.lvbig .nm{font-size:36px}
+.st8{font-weight:400;font-size:15px}.st8.on{color:var(--pri);font-weight:700}
+.lv.open .big,a.lvbig.open .big,.lv:hover .big,.lvbig:hover .big{color:var(--ink)}a.lv.open:hover .big,a.lvbig.open:hover .big{color:var(--pri)}a.lv:hover .nm{color:inherit}
+.lv.lock .big,.lvbig.lock .big,.lv.lock:hover .big,.lvbig.lock:hover .big{color:#D8CFC1}
+.lv.open .nm,a.lvbig.open .nm{position:relative;width:max-content}.lv.open .nm::after,a.lvbig.open .nm::after{content:"";position:absolute;left:0;bottom:-10px;width:78px;height:8px;background:var(--pri);-webkit-mask:url(img/net.webp) 0 0/100% 100%;mask:url(img/net.webp) 0 0/100% 100%}
+a.lvbig.open{background:none;color:var(--ink)}a.lvbig.open .ft{color:var(--pri);margin-top:8px}.lvbig .ft{font-weight:400;font-size:15px}
+.grid3{gap:34px 20px}.lvbig{padding:0;min-height:0}.lvbig .big{width:150px;height:150px;margin:0 0 6px -10px}.lv .lk{top:15px;left:0;right:auto}.lv.lock .st8{padding-left:24px}.lvbig .lk{top:12px;left:158px;right:auto}
+/* danh sách bài: hàng kẻ mảnh, ảnh viền xơ như giấy xé */
+.lslist{gap:0;border-top:1px solid var(--line)}.lsr{background:none;border-radius:0;border-bottom:1px solid var(--line);padding:18px 0;gap:26px}
+.lsr .th,.rv .img,.qimg,#pBody img{-webkit-mask:url(img/mep.webp) 0 0/100% 100%;mask:url(img/mep.webp) 0 0/100% 100%;border-radius:0}
+.lsr .t{font:700 25px/1.35 var(--zh)}.lsr .lb{font:400 22px/1 var(--vi);color:var(--ink);vertical-align:0;margin-right:12px}.lsr .sub .nv{display:block;color:var(--ink);font-size:16px}.lsr .prog{font-weight:400}
+.lsr .acts{gap:6px 24px}.lsr .acts .btn,.lsr .acts .btn.ghost{background:none;box-shadow:none;padding:0;color:var(--pri);font-size:16px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px}.lsr .acts .btn.ghost{color:var(--ink);font-weight:400}.lsr .acts .btn:hover,.lsr .acts .btn.ghost:hover{background:none;text-decoration-color:currentColor}
+.rv{background:none;border-radius:0;margin:0;padding:34px 0;border-bottom:1px solid var(--line);gap:0 40px}.rv .tx{background:none;padding:4px 0}.rv .img{flex:1 1 300px;min-height:250px}
+.rv .img img{transform:scale(1.34)}.rv .tx>.zh:first-child{font-size:34px!important}
+/* bài chưa có ảnh: chữ trong dấu triện */
+.tile,.rv .img .tile{background:none;color:var(--page);font:400 58px/1 var(--brush);position:relative;isolation:isolate}.lsr .th:has(.tile),.rv .img:has(.tile){-webkit-mask:none;mask:none}
+.tile::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:88px;height:88px;transform:translate(-50%,-50%);background:var(--pri);-webkit-mask:url(img/an.webp) 0 0/100% 100%;mask:url(img/an.webp) 0 0/100% 100%}
+.rv .img .tile{position:absolute;font-size:132px}.rv .img .tile::before{width:204px;height:204px}
+.av{border-radius:3px;background:var(--pri);font-family:var(--ui)}
+/* trang bài học */
+.lhead h1{font:700 clamp(28px,4.2vw,44px)/1.3 var(--zh);color:var(--ink)}.lhead p{font-size:16px}
+.lbar{border-bottom:0;background:none}.lbar::before{content:"";position:absolute;z-index:-1;inset:-1px -100vmax 0;background:var(--page);border-bottom:1px solid var(--line);pointer-events:none}
+.ff,.fb{background:var(--card);outline:1px solid var(--line);outline-offset:-1px}.ff img{border-radius:0}.spk{background:rgba(252,250,246,.82)}.fc:hover{transform:none}.fc:hover .ff{outline-color:var(--ink)}
+.fc .w,.fc .w2,.stem .z,.stem .z.big,#pZh{font-weight:500}.fc .fb .py,#pMean .py{color:var(--pri)}
+.gp{background:none;border-radius:0;border-top:1px solid var(--line);padding:30px 0;margin:0}.gp:first-child{border-top:0;padding-top:8px}
+.gp h3{font:400 28px/1.25 var(--vi)}.gp h3 .n{color:var(--ink);font-weight:400}.gp h3 .n::after{content:"."}
+.fm{background:var(--sand)}.gp textarea.wri,.tres{background:var(--card)}
+.pgh h3{font:400 30px/1.2 var(--vi)}.exp .mute,.exp .tr.mute{color:#525B59}
+.opt,.box,.ctx,.tpb,textarea.wri,.aud,.lis,#qnav button,.acform textarea,.wrq button,.wrc input.note,.wrc .sc button{box-shadow:inset 0 0 0 1px var(--line)}.opt.sel,.wrq button.on,.wrc .sc button.on,#qnav .done,.aud.on{box-shadow:none}
+.opt:hover{background:var(--sand)}.stem .z{font-size:21px}.say{color:var(--ink)}.aud{color:var(--ink)}.b{border-bottom-color:var(--ink)}
+.opt.right{box-shadow:inset 0 0 0 1px #A9C2AE}.opt.wrong{box-shadow:inset 0 0 0 1px #DDAFA6}
+.seg .sb,.seg.on .sb{border-radius:0;height:4px}.seg.on .sb{height:8px}.seg .sb i{background:var(--ink)}.rt .meter,.rt .meter span{border-radius:0}
+.res,.rt{background:none;border-radius:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}.res .big{font:400 86px/.9 var(--vi)}.res .big small{font:400 26px var(--vi)}
+.tpb .ar{display:none}@media(max-width:700px){.tpb .ar{display:inline}}
+/* danh sách của cô */
+.dstw,.wrb,.wrb .dstw{background:none;border-radius:0}.wrb{padding:20px 0;border-top:1px solid var(--line)}.dst th{font-weight:400;color:var(--mute)}.wrc{background:none;border-radius:0;border-bottom:1px solid var(--line);margin:0;padding:18px 0}.wrc .sc button,.wrc input.note{background:var(--card)}.wrc .sc button.on{background:var(--ink)}
+/* hộp nổi */
+#lgd,#dlg,.accm,.lang.open{background:var(--card);box-shadow:0 0 0 1px var(--line),0 18px 50px rgb(46 58 61/.2)}#lgd{padding:26px}#lgd::backdrop{background:rgb(46 58 61/.42)}
+.lgh b{font:400 32px/1.1 var(--vi)}.lgf label{font-weight:700}
+/* màn mở đầu: bốn chữ là dấu son đóng xuống giấy */
+.mo-chu{font-family:var(--brush);font-weight:400;font-size:112px;color:var(--pri)}.mo-gach{height:14px;top:78px;background:var(--ink);border-radius:0;-webkit-mask:url(img/net.webp) 0 0/100% 100%;mask:url(img/net.webp) 0 0/100% 100%}.mo-ten{font:italic 400 28px/1.2 var(--vi);letter-spacing:0;padding-left:0;color:var(--ink)}
+@media(max-width:900px){.on-home .page::before{-webkit-mask-image:none;mask-image:none;height:calc(108px + min(122vw,700px));background-size:auto 62%;background-position:100% 92%}}
+@media(max-width:760px){.logo .zh{font-size:27px}.nav{font-size:16px}.lsr .acts{gap:6px 28px}.lsr .t{font-size:23px}body:not(.on-home) .chim{font-size:250px;right:-34px;top:36px}.chim{font-size:330px;top:300px;left:-50px}.on-home .chim{top:calc(60px + min(122vw,700px))}}
+@media(max-width:640px){.lvrow .lv{flex-basis:46%}.grid3{grid-template-columns:1fr 1fr;gap:30px 12px}.lvbig .big{width:118px;height:118px}.lvbig .lk{left:120px}.rv{padding:26px 0}.rv .img{min-height:220px}.gp h3{font-size:25px}}
+@media(max-width:400px){.nav{font-size:15px}}
 </style>
 </head>
 <body>
@@ -443,7 +531,7 @@ textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 <div class="mo-v" style="left:-220px;animation-delay:.55s"></div><div class="mo-v" style="left:-110px;animation-delay:1.15s"></div><div class="mo-v" style="left:0;animation-delay:1.75s"></div><div class="mo-v" style="left:110px;animation-delay:2.35s"></div>
 <div class="mo-bong"></div>
 <div class="mo-dau"><div class="mo-than"><i class="mo-num"></i><i class="mo-sang"></i><i class="mo-co"></i><i class="mo-go"></i><i class="mo-mat" style="left:25px"></i><i class="mo-mat" style="left:50px"></i><i class="mo-de"></i></div></div>
-<div class="mo-gach"></div><div class="mo-ten">LINGZHILAOSHI</div>
+<div class="mo-gach"></div><div class="mo-ten">Língzhī lǎoshī</div>
 </div></div>
 </div>
 <script>
@@ -462,7 +550,7 @@ setTimeout(het,4700);
 </script>
 
 
-<div class="page">
+<div class="page"><div class="chim" id="chim" lang="zh-CN" aria-hidden="true">灵芝</div>
 <div class="sheet">
 <header class="top">
 <a href="#home" class="logo" aria-label="灵芝老师 · Trang chủ"><span class="zh" lang="zh-CN">灵芝老师</span></a>
@@ -504,48 +592,48 @@ const LESSONS=[
   {id:'hsk4-1',level:'hsk4',n:1,zh:'我们来中国学习了',short:'我们来中国学习了',vi:'Chúng tôi đã đến Trung Quốc học tập',en:'We’ve come to study in China',dir:'lessons/hsk4-1/',tile:'学',say:1,words:40,grammar:4,ex:32,parts:[8,24]},
   {id:'hsk4-2',level:'hsk4',n:2,zh:'租到了合适的房子',short:'租到了合适的房子',vi:'Đã thuê được căn nhà phù hợp',en:'We found the right place to rent',dir:'lessons/hsk4-2/',tile:'租',say:1,words:38,grammar:4,ex:32,parts:[8,24]},
   {id:'hsk4-3',level:'hsk4',n:3,zh:'手机扫一下',short:'手机扫一下',vi:'Quét mã bằng điện thoại',en:'Just scan it with your phone',dir:'lessons/hsk4-3/',tile:'扫',say:1,words:23,grammar:3,ex:38,parts:[8,16,0,14]},
-  {id:'hsk4-4',level:'hsk4',n:4,zh:'很高兴能帮到你',short:'很高兴能帮到你',vi:'Rất vui vì giúp được bạn',en:'Glad I could help',dir:'lessons/hsk4-4/',cover:'huxiang',cover2:'goumai',cover3:'chengke',say:1,words:36,grammar:4,ex:48,parts:[8,12,16,12]},
-  {id:'hsk4-5',level:'hsk4',n:5,zh:'“不怕辣”和“怕不辣”',short:'不怕辣和怕不辣',vi:'Không sợ cay và sợ không cay',en:'Not afraid of spicy food vs. afraid it isn’t spicy',dir:'lessons/hsk4-5/',cover:'laziji',cover2:'shuizhuyu',cover3:'jucan',say:1,words:41,grammar:3,ex:51,parts:[8,12,16,10,5]},
-  {id:'hsk4-6',level:'hsk4',n:6,zh:'我陪你去看病',short:'我陪你去看病',vi:'Mình sẽ đưa bạn đi khám bệnh',en:'I’ll go to the doctor with you',dir:'lessons/hsk4-6/',cover:'kesou',cover2:'guahao',cover3:'dazhen',say:1,words:36,grammar:4,ex:56,parts:[8,13,16,14,5]},
-  {id:'hsk4-7',level:'hsk4',n:7,zh:'在工作中学习',short:'在工作中学习',vi:'Học hỏi trong công việc',en:'Learning on the job',dir:'lessons/hsk4-7/',cover:'jilei',cover2:'shengyi',cover3:'tan',say:1,words:37,grammar:4,ex:56,parts:[8,13,16,14,5]}
+  {id:'hsk4-4',level:'hsk4',n:4,zh:'很高兴能帮到你',short:'很高兴能帮到你',vi:'Rất vui vì giúp được bạn',en:'Glad I could help',dir:'lessons/hsk4-4/',wm:'帮',cover:'huxiang',cover2:'goumai',cover3:'chengke',say:1,words:36,grammar:4,ex:48,parts:[8,12,16,12]},
+  {id:'hsk4-5',level:'hsk4',n:5,zh:'“不怕辣”和“怕不辣”',short:'不怕辣和怕不辣',vi:'Không sợ cay và sợ không cay',en:'Not afraid of spicy food vs. afraid it isn’t spicy',dir:'lessons/hsk4-5/',wm:'辣',cover:'laziji',cover2:'shuizhuyu',cover3:'jucan',say:1,words:41,grammar:3,ex:51,parts:[8,12,16,10,5]},
+  {id:'hsk4-6',level:'hsk4',n:6,zh:'我陪你去看病',short:'我陪你去看病',vi:'Mình sẽ đưa bạn đi khám bệnh',en:'I’ll go to the doctor with you',dir:'lessons/hsk4-6/',wm:'陪',cover:'kesou',cover2:'guahao',cover3:'dazhen',say:1,words:36,grammar:4,ex:56,parts:[8,13,16,14,5]},
+  {id:'hsk4-7',level:'hsk4',n:7,zh:'在工作中学习',short:'在工作中学习',vi:'Học hỏi trong công việc',en:'Learning on the job',dir:'lessons/hsk4-7/',wm:'习',cover:'jilei',cover2:'shengyi',cover3:'tan',say:1,words:37,grammar:4,ex:56,parts:[8,13,16,14,5]}
 ];
 
 /* ---------- Chữ giao diện: VN / EN / 中文 ---------- */
 const T={
-vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_m_mc:'Trắc nghiệm',ds_m_wr:'Viết câu',wr_sum:'{p} học sinh · đã chấm {g}/{a} câu',wr_pub_on:'Học sinh đang xem được bảng điểm bài này.',wr_pub_off:'Học sinh chưa xem được bảng điểm bài này.',wr_pub_btn:'Công bố bảng điểm',wr_unpub_btn:'Ẩn bảng điểm',wr_v_grade:'Chấm từng câu',wr_v_table:'Bảng tổng hợp',wr_none:'Chưa có câu viết nào cho bài này.',wr_note_ph:'Ghi chú (không bắt buộc)',wr_saving:'Đang lưu…',wr_saved:'Đã lưu',wr_save_err:'Chưa lưu được, thử lại.',wr_un:'{n} chưa chấm',wr_board_h:'Bảng điểm viết câu (thang 10)',wr_board_note:'Cô đã chấm phần viết câu, mỗi câu tối đa 2 điểm. Ô trống là câu cô chưa chấm, dấu – là câu không viết.',wr_c_stt:'STT',wr_c_name:'Họ và tên',wr_c_total:'Tổng',wr_you:'bạn',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng, hoặc Apps Script chưa có thuộc tính MA_XEM.',send_ing:'Đang gửi kết quả…',send_ok:'✓ Đã gửi kết quả',send_err:'Chưa gửi được kết quả.',send_retry:'Gửi lại',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh · {a} lượt nộp · điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
+vi:{nav_home:'Trang chủ',nav_levels:'Trình độ',nav_review:'Ôn tập',nav_list:'Danh sách',ds_m_mc:'Trắc nghiệm',ds_m_wr:'Viết câu',wr_sum:'{p} học sinh, đã chấm {g}/{a} câu',wr_pub_on:'Học sinh đang xem được bảng điểm bài này.',wr_pub_off:'Học sinh chưa xem được bảng điểm bài này.',wr_pub_btn:'Công bố bảng điểm',wr_unpub_btn:'Ẩn bảng điểm',wr_v_grade:'Chấm từng câu',wr_v_table:'Bảng tổng hợp',wr_none:'Chưa có câu viết nào cho bài này.',wr_note_ph:'Ghi chú (không bắt buộc)',wr_saving:'Đang lưu…',wr_saved:'Đã lưu',wr_save_err:'Chưa lưu được, thử lại.',wr_un:'{n} chưa chấm',wr_board_h:'Bảng điểm viết câu (thang 10)',wr_board_note:'Cô đã chấm phần viết câu, mỗi câu tối đa 2 điểm. Ô trống là câu cô chưa chấm, dấu – là câu không viết.',wr_c_stt:'STT',wr_c_name:'Họ và tên',wr_c_total:'Tổng',wr_you:'bạn',ds_a:'Danh sách',ds_b:'làm bài',ds_need:'Chưa kết nối Google Sheet nên chưa có danh sách. Làm theo mục D trong HUONG-DAN.txt rồi dán link vào file config.json.',ds_key_l:'Nhập mã xem',ds_key_ph:'Mã xem',ds_key_btn:'Xem',ds_key_note:'Trang này chỉ dành cho người có mã xem. Mã được nhớ trên máy này cho lần sau.',ds_bad:'Mã xem không đúng, hoặc Apps Script chưa có thuộc tính MA_XEM.',send_ing:'Đang gửi kết quả…',send_ok:'✓ Đã gửi kết quả',send_err:'Chưa gửi được kết quả.',send_retry:'Gửi lại',ds_loading:'Đang tải danh sách…',ds_err:'Không tải được danh sách. Kiểm tra mạng rồi thử lại.',ds_reload:'Tải lại',ds_out:'Quên mã xem trên máy này',ds_sum:'{p} học sinh, {a} lượt nộp, điểm trung bình {s}/10',ds_sort:'Sắp theo',ds_s_name:'Tên',ds_s_recent:'Mới nhất',ds_s_score:'Điểm',ds_c_name:'Họ tên',ds_c_last:'Lần cuối',ds_c_best:'Cao nhất',ds_c_n:'Số lần',ds_c_at:'Nộp lúc',ds_empty:'Chưa có ai nộp bài này.',back:'Quay lại',langlab:'Ngôn ngữ',
 hero_l1:'Ôn bài mỗi ngày',hero_p:'Học xong buổi nào, vào đây ôn ngay buổi đó: từ vựng có hình, ngữ pháp có câu mẫu, bài tập có lời giải chi tiết.',cta_levels:'Chọn trình độ',cta_review:'Vào ôn tập',
 st_levels:'Trình độ HSK',st_words:'Từ vựng bài mới nhất',st_ex:'Câu bài tập có lời giải',st_gram:'Điểm ngữ pháp mỗi bài',
-choose_a:'Chọn',choose_b:'trình độ',all_levels:'Xem tất cả trình độ →',sx_prev:'Trình độ trước',sx_next:'Trình độ sau',steps_a:'Mỗi bài,',steps_b:'ba chặng',
+choose_a:'Chọn',choose_b:'trình độ',all_levels:'Xem tất cả trình độ',sx_prev:'Trình độ trước',sx_next:'Trình độ sau',steps_a:'Mỗi bài,',steps_b:'ba chặng',
 s1:'Từ vựng',s1d:'Thẻ từ có ảnh, lật xem nghĩa, bấm loa nghe phát âm.',s2:'Ngữ pháp',s2d:'Công thức ngắn gọn, câu mẫu có pinyin và nghĩa.',s3:'Ôn tập',s3d:'Bài tập chia phần, nộp bài có điểm, đáp án và lời giải câu sai.',
-latest:'Bài mới nhất',lg_t:'Đăng nhập',lg_n:'Họ và tên',lg_c:'Lớp',lg_cp:'VD: HSK4',lg_pw:'Mật khẩu',lg_show:'Hiện',lg_hide:'Ẩn',lg_wait:'Đang kiểm tra…',lg_sv:'•••••••• (đã lưu)',lg_e1:'Điền họ và tên nhé.',lg_e2:'Điền lớp nhé.',lg_e3:'Điền mật khẩu nhé.',e_none:'Tên hoặc lớp chưa đúng.',e_wrong:'Sai mật khẩu. Nếu quên thì hỏi cô nhé.',e_lock:'Sai quá nhiều lần. Đợi 10 phút rồi thử lại nhé.',e_auth:'Mật khẩu đã đổi, nhập lại nhé.',e_net:'Chưa kết nối được, thử lại nhé.',lg_demo:'Bản xem thử, dùng: Học Sinh Mẫu · HSK4 · 123456',acc_del:'Đăng xuất và xoá khỏi máy này',ac_sum:'{n} tài khoản',ac_reg:'Tạo lúc',ac_last:'Đăng nhập gần nhất',ac_add:'Thêm tài khoản',ac_h:'Mỗi dòng một học sinh: Họ tên, Lớp, Mật khẩu. Có thể chép thẳng 3 cột từ Google Sheet. Tên và lớp đã có thì đổi sang mật khẩu mới.',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'Lưu',ac_pw:'Đổi mật khẩu',ac_rm:'Xoá',ac_ask:'Xoá tài khoản {n}? Điểm đã nộp vẫn còn trong danh sách.',ac_none:'Chưa có tài khoản nào.',ac_ok:'Đã thêm {a}, đổi mật khẩu {c}.',ac_bad:'Dòng {l} chưa đúng: cần đủ họ tên, lớp và mật khẩu từ 4 ký tự.',send_auth:'Tài khoản đã hết phiên. Đăng xuất rồi đăng nhập lại để gửi nhé.',ds_m_acc:'Tài khoản',acc_c:'Lớp {c}',acc_out:'Đăng xuất',acc_l:'Tài khoản',ds_c_cls:'Lớp',ds_no_cls:'Chưa ghi lớp',pr_new:'Chưa làm',pr_again:'Chưa làm lại',pr_doing:'Đang làm {d}/{n} câu',pr_done:'Đã làm, {s} điểm',pr_left:'còn {n} câu sai',pr_clear:'không còn câu sai',pr_go:'Làm tiếp',pr_see:'Xem kết quả',n_words:'{n} từ vựng',n_gram:'{n} ngữ pháp',n_ex:'{n} câu bài tập',view_lesson:'Xem bài học',review_now:'Ôn tập ngay',
+latest:'Bài mới nhất',lg_t:'Đăng nhập',lg_n:'Họ và tên',lg_c:'Lớp',lg_cp:'VD: HSK4',lg_pw:'Mật khẩu',lg_show:'Hiện',lg_hide:'Ẩn',lg_wait:'Đang kiểm tra…',lg_sv:'•••••••• (đã lưu)',lg_e1:'Điền họ và tên nhé.',lg_e2:'Điền lớp nhé.',lg_e3:'Điền mật khẩu nhé.',e_none:'Tên hoặc lớp chưa đúng.',e_wrong:'Sai mật khẩu. Nếu quên thì hỏi cô nhé.',e_lock:'Sai quá nhiều lần. Đợi 10 phút rồi thử lại nhé.',e_auth:'Mật khẩu đã đổi, nhập lại nhé.',e_net:'Chưa kết nối được, thử lại nhé.',lg_demo:'Bản xem thử, dùng: Học Sinh Mẫu, HSK4, 123456',acc_del:'Đăng xuất và xoá khỏi máy này',ac_sum:'{n} tài khoản',ac_reg:'Tạo lúc',ac_last:'Đăng nhập gần nhất',ac_add:'Thêm tài khoản',ac_h:'Mỗi dòng một học sinh: Họ tên, Lớp, Mật khẩu. Có thể chép thẳng 3 cột từ Google Sheet. Tên và lớp đã có thì đổi sang mật khẩu mới.',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'Lưu',ac_pw:'Đổi mật khẩu',ac_rm:'Xoá',ac_ask:'Xoá tài khoản {n}? Điểm đã nộp vẫn còn trong danh sách.',ac_none:'Chưa có tài khoản nào.',ac_ok:'Đã thêm {a}, đổi mật khẩu {c}.',ac_bad:'Dòng {l} chưa đúng: cần đủ họ tên, lớp và mật khẩu từ 4 ký tự.',send_auth:'Tài khoản đã hết phiên. Đăng xuất rồi đăng nhập lại để gửi nhé.',ds_m_acc:'Tài khoản',acc_c:'Lớp {c}',acc_out:'Đăng xuất',acc_l:'Tài khoản',ds_c_cls:'Lớp',ds_no_cls:'Chưa ghi lớp',pr_new:'Chưa làm',pr_again:'Chưa làm lại',pr_doing:'Đang làm {d}/{n} câu',pr_done:'Đã làm, {s} điểm',pr_left:'còn {n} câu sai',pr_clear:'không còn câu sai',pr_go:'Làm tiếp',pr_see:'Xem kết quả',n_words:'{n} từ vựng',n_gram:'{n} ngữ pháp',n_ex:'{n} câu bài tập',view_lesson:'Xem bài học',review_now:'Ôn tập ngay',
 foot:'Trang ôn tập của lớp tiếng Trung',
-soon:'Sắp có',learning:'Đang học',no_lessons:'Chưa có bài',n_posted:'{n} bài đã đăng',new_n:'{n} bài mới',
+soon:'Sắp có',lk_t:'Đang khóa vì chưa có bài. Có bài sẽ tự mở.',learning:'Đang học',no_lessons:'Chưa có bài',n_posted:'{n} bài đã đăng',new_n:'{n} bài mới',
 levels_p:'Bấm vào một trình độ để xem danh sách bài giảng đã được đánh số. Chọn bài bất kỳ để học lại hoặc làm bài ôn tập.',
 level_b:'các bài học',level_p:'Chọn một bài để xem bài giảng hoặc làm bài ôn tập. Bài nào học xong trên lớp sẽ được đăng lên đây.',
 lesson_n:'Bài {n}',try_h:'Tự đặt câu',try_ph:'Viết một câu tiếng Trung có dùng ngữ pháp này…',try_btn:'Kiểm tra',try_wait:'Đang chấm…',try_ok:'Đúng ngữ pháp',try_bad:'Chưa đúng',try_miss:'Chưa dùng ngữ pháp này',try_fix:'Câu đã sửa',try_need:'Hãy viết câu bằng chữ Hán.',try_err:'Chưa chấm được, thử lại sau nhé.',try_note:'Do AI chấm, có thể sai. Chưa chắc thì hỏi lại cô nhé.',unposted:'Chưa đăng: bài {r}',tap_hint:'bấm thẻ để lật',new_tag:'Mới',not_posted:'Chưa đăng',btn_lecture:'Bài giảng',btn_review:'Ôn tập',
 rv_a:'Ôn tập',rv_b:'sau buổi học',rv_p:'Chọn bài đã học trên lớp để ôn. Nộp bài xong sẽ có điểm, đáp án và lời giải cho câu sai.',all:'Tất cả',
 parts_line:'Bài tập {n} câu, chia {p} phần',part_n:'Phần {n}',q_n:'{n} câu',start_review:'Bắt đầu ôn tập',view_vocab:'Xem lại từ vựng',upcoming:'Các bài sắp có',after_class:'Đăng sau buổi học',none_level:'Trình độ này chưa có bài ôn tập.',
 tab_vocab:'Từ vựng',tab_gram:'Ngữ pháp',tab_quiz:'Bài tập',tab_wrong:'Câu sai',
-vocab_hint:'Bấm vào thẻ để xem nghĩa, bấm loa để nghe.',all_words:'Tất cả {n} từ',n_w:'{n} từ',one_by_one:'Xem từng từ',close:'Đóng',prev:'Trước',next:'Sau',listen:'Nghe',p_hint:'Bấm để xem nghĩa · phím ← → để chuyển',
+vocab_hint:'Bấm vào thẻ để xem nghĩa, bấm loa để nghe.',all_words:'Tất cả {n} từ',n_w:'{n} từ',one_by_one:'Xem từng từ',close:'Đóng',prev:'Trước',next:'Sau',listen:'Nghe',p_hint:'Bấm để xem nghĩa, phím ← → để chuyển',
 gram_hint:'{n} điểm ngữ pháp của bài. Bấm loa để nghe câu mẫu.',quiz_hint:'{n} câu chia thành {p} phần. Làm xong bấm Nộp bài để xem điểm, đáp án và giải thích câu sai.',
 p1:'Nghĩa của từ',p1d:'Chọn nghĩa đúng của từ',p2:'Kết hợp từ',p2d:'Chọn từ đúng điền vào chỗ trống, ôn cả các điểm ngữ pháp',p3:'Nghe hiểu',p3d:'Bấm Nghe ở từng câu để nghe đúng đoạn của câu đó',p4:'Đọc hiểu',p4d:'Điền từ và đọc đoạn văn chọn đáp án',p5:'Viết câu',p5d:'Nhìn tranh, tự đặt câu. Phần này không tính điểm',
-q_meaning:'Từ này có nghĩa là gì?',full_audio:'Nghe cả bài:',bank_box:'Chọn từ điền vào chỗ trống:',wr_box:'Nhìn tranh, tự đặt một câu có dùng từ cho sẵn. Phần này không tính vào điểm trắc nghiệm: câu của bạn được gửi cho cô chấm riêng (mỗi câu tối đa 2 điểm). Nộp bài xong sẽ có câu mẫu để so.',wr_ph:'Gõ câu có từ {w}…',wr_warn:'Câu chưa có từ “{w}”.',
+q_meaning:'Từ này có nghĩa là gì?',full_audio:'Nghe cả bài:',bank_box:'Chọn từ điền vào chỗ trống:',wr_box0:'Nhìn tranh, tự đặt một câu có dùng từ cho sẵn. Phần này không tính điểm. Nộp bài xong sẽ có câu mẫu để so.',wr_box:'Nhìn tranh, tự đặt một câu có dùng từ cho sẵn. Phần này không tính vào điểm trắc nghiệm: câu của bạn được gửi cho cô chấm riêng (mỗi câu tối đa 2 điểm). Nộp bài xong sẽ có câu mẫu để so.',wr_ph:'Gõ câu có từ {w}…',wr_warn:'Câu chưa có từ “{w}”.',
 submit:'Nộp bài',redo:'Làm lại',redo_all:'Làm lại bài',next_part:'Phần tiếp →',prev_part:'← Phần trước',part_of:'Phần {a}/{b}',progress:'{d}/{n} câu',correct_of:'Đúng {c}/{t}',done_of:'{d}/{n} câu',right_of:'Đúng {c}/{n}',
 left_msg:'Bạn còn {n} câu chưa làm. Câu bỏ trống không có điểm.',submit_anyway:'Nộp luôn',keep_going:'Làm tiếp',redo_msg:'Làm lại bài từ đầu? Câu trả lời hiện tại sẽ bị xoá, mục Câu sai vẫn giữ.',cancel:'Thôi',
-your_score:'Điểm của bạn',res_line:'Đúng {c}/{t} câu trắc nghiệm · làm trong {m} phút',review_n:'Ôn {n} câu sai',res_note:'Kéo xuống để xem lại từng câu: viền xanh là đúng, viền đỏ là sai, có đáp án và lời giải.',
+your_score:'Điểm của bạn',res_line:'Đúng {c}/{t} câu trắc nghiệm, làm trong {m} phút',review_n:'Ôn {n} câu sai',res_note:'Kéo xuống để xem lại từng câu: viền xanh là đúng, viền đỏ là sai, có đáp án và lời giải.',
 wrong:'Sai',blank:'Bỏ trống',answer:'Đáp án đúng:',answer2:'Đáp án:',sample:'Câu mẫu:',got:'Đã nắm',not_yet:'Chưa đúng',try_again:'Thử lại nhé.',reveal:'Xem đáp án và lời giải',reveal_note:'Chọn lại đáp án đúng để đánh dấu đã nắm.',
 seg_audio:'Đoạn nghe {a}–{b}',ans_at:'câu có đáp án: {t}',sec_note:'Giây tính theo file “Nghe cả bài” ở đầu phần Nghe hiểu.',play_line:'▶ Nghe câu này',play:'▶ Nghe',playing:'❚❚ Đang phát',loading:'Đang tải…',aud_err:'Lỗi tải âm thanh, bấm lại',
 pick_is:'“{p}” là nghĩa của {w} ({py}).',you_chose:'Bạn chọn {w} ({py}): {m}.',ev_note:'Phần tô vàng trong đoạn văn là chỗ cho ra đáp án.',ctx_same:'Đoạn văn giống câu trên (bấm để xem)',
 spk_m:'Nam',spk_f:'Nữ',spk_q:'Hỏi',
 rev_none_yet:'Nộp bài xong, các câu bạn làm sai sẽ được gom vào đây để ôn lại.',rev_none:'Lần nộp gần nhất bạn không sai câu trắc nghiệm nào.',rev_sub:'Các câu sai ở lần nộp gần nhất. Chọn lại đáp án: chọn đúng thì câu đó được tính là đã nắm, kèm lời giải.',got_n:'Đã nắm {d}/{n} câu',rev_reset:'Ôn lại từ đầu',loading_lesson:'Đang tải bài học…',load_err:'Không tải được bài học. Kiểm tra mạng rồi tải lại trang.'},
-en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_m_mc:'Multiple choice',ds_m_wr:'Writing',wr_sum:'{p} students · graded {g}/{a} sentences',wr_pub_on:'Students can see the score table for this lesson.',wr_pub_off:'Students cannot see the score table for this lesson yet.',wr_pub_btn:'Publish scores',wr_unpub_btn:'Hide scores',wr_v_grade:'Grade sentences',wr_v_table:'Score table',wr_none:'No sentences for this lesson yet.',wr_note_ph:'Note (optional)',wr_saving:'Saving…',wr_saved:'Saved',wr_save_err:'Not saved, try again.',wr_un:'{n} ungraded',wr_board_h:'Writing scores (out of 10)',wr_board_note:'The teacher has graded the writing part, up to 2 points per sentence. An empty cell is not graded yet; – means no sentence.',wr_c_stt:'No.',wr_c_name:'Name',wr_c_total:'Total',wr_you:'you',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code, or MA_XEM is not set in Apps Script yet.',send_ing:'Sending your result…',send_ok:'✓ Result sent',send_err:'Could not send your result.',send_retry:'Send again',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students · {a} submissions · average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
+en:{nav_home:'Home',nav_levels:'Levels',nav_review:'Exercises',nav_list:'Results',ds_m_mc:'Multiple choice',ds_m_wr:'Writing',wr_sum:'{p} students, graded {g}/{a} sentences',wr_pub_on:'Students can see the score table for this lesson.',wr_pub_off:'Students cannot see the score table for this lesson yet.',wr_pub_btn:'Publish scores',wr_unpub_btn:'Hide scores',wr_v_grade:'Grade sentences',wr_v_table:'Score table',wr_none:'No sentences for this lesson yet.',wr_note_ph:'Note (optional)',wr_saving:'Saving…',wr_saved:'Saved',wr_save_err:'Not saved, try again.',wr_un:'{n} ungraded',wr_board_h:'Writing scores (out of 10)',wr_board_note:'The teacher has graded the writing part, up to 2 points per sentence. An empty cell is not graded yet; – means no sentence.',wr_c_stt:'No.',wr_c_name:'Name',wr_c_total:'Total',wr_you:'you',ds_a:'Student',ds_b:'results',ds_need:'Not connected to a Google Sheet yet, so there is no list. Follow section D of HUONG-DAN.txt, then paste the link into config.json.',ds_key_l:'Enter the access code',ds_key_ph:'Access code',ds_key_btn:'View',ds_key_note:'Only people with the access code can open this page. The code is remembered on this device.',ds_bad:'Wrong access code, or MA_XEM is not set in Apps Script yet.',send_ing:'Sending your result…',send_ok:'✓ Result sent',send_err:'Could not send your result.',send_retry:'Send again',ds_loading:'Loading the list…',ds_err:'Could not load the list. Check your connection and try again.',ds_reload:'Reload',ds_out:'Forget the code on this device',ds_sum:'{p} students, {a} submissions, average {s}/10',ds_sort:'Sort by',ds_s_name:'Name',ds_s_recent:'Latest',ds_s_score:'Score',ds_c_name:'Name',ds_c_last:'Latest',ds_c_best:'Best',ds_c_n:'Attempts',ds_c_at:'Submitted',ds_empty:'Nobody has submitted this lesson yet.',back:'Back',langlab:'Language',
 hero_l1:'Review every day',hero_p:'Finished a class? Review it right here: illustrated vocabulary, grammar with example sentences, and exercises with detailed explanations.',cta_levels:'Choose a level',cta_review:'Exercise',
 st_levels:'HSK levels',st_words:'Words in the latest lesson',st_ex:'Exercises with explanations',st_gram:'Grammar points per lesson',
-choose_a:'Choose a',choose_b:'level',all_levels:'All levels →',sx_prev:'Previous levels',sx_next:'Next levels',steps_a:'Each lesson,',steps_b:'three steps',
+choose_a:'Choose a',choose_b:'level',all_levels:'All levels',sx_prev:'Previous levels',sx_next:'Next levels',steps_a:'Each lesson,',steps_b:'three steps',
 s1:'Vocabulary',s1d:'Picture flashcards: flip for the meaning, tap the speaker to hear it.',s2:'Grammar',s2d:'Short patterns with example sentences, pinyin and meaning.',s3:'Review',s3d:'Exercises in parts. Submit to get your score, the answers and explanations.',
-latest:'Latest lesson',lg_t:'Sign in',lg_n:'Full name',lg_c:'Class',lg_cp:'e.g. HSK4',lg_pw:'Password',lg_show:'Show',lg_hide:'Hide',lg_wait:'Checking…',lg_sv:'•••••••• (saved)',lg_e1:'Enter your full name.',lg_e2:'Enter your class.',lg_e3:'Enter your password.',e_none:'The name or class is not right.',e_wrong:'Wrong password. Ask your teacher if you forgot it.',e_lock:'Too many attempts. Wait 10 minutes and try again.',e_auth:'The password has changed. Please enter it again.',e_net:'Could not connect. Please try again.',lg_demo:'Preview, use: Học Sinh Mẫu · HSK4 · 123456',acc_del:'Sign out and remove from this device',ac_sum:'{n} accounts',ac_reg:'Created',ac_last:'Last sign-in',ac_add:'Add accounts',ac_h:'One student per line: Full name, Class, Password. You can paste 3 columns from Google Sheets. An existing name and class gets the new password.',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'Save',ac_pw:'Change password',ac_rm:'Delete',ac_ask:'Delete the account of {n}? Submitted scores stay in the list.',ac_none:'No accounts yet.',ac_ok:'Added {a}, changed {c} passwords.',ac_bad:'Line {l} is not right: it needs a full name, a class and a password of 4 or more characters.',send_auth:'Your session has expired. Sign out and sign in again to send it.',ds_m_acc:'Accounts',acc_c:'Class {c}',acc_out:'Sign out',acc_l:'Account',ds_c_cls:'Class',ds_no_cls:'No class',pr_new:'Not started',pr_again:'Not redone yet',pr_doing:'In progress, {d}/{n} answered',pr_done:'Done, score {s}',pr_left:'{n} mistakes left',pr_clear:'no mistakes left',pr_go:'Continue',pr_see:'See result',n_words:'{n} words',n_gram:'{n} grammar points',n_ex:'{n} exercises',view_lesson:'View lesson',review_now:'Review now',
+latest:'Latest lesson',lg_t:'Sign in',lg_n:'Full name',lg_c:'Class',lg_cp:'e.g. HSK4',lg_pw:'Password',lg_show:'Show',lg_hide:'Hide',lg_wait:'Checking…',lg_sv:'•••••••• (saved)',lg_e1:'Enter your full name.',lg_e2:'Enter your class.',lg_e3:'Enter your password.',e_none:'The name or class is not right.',e_wrong:'Wrong password. Ask your teacher if you forgot it.',e_lock:'Too many attempts. Wait 10 minutes and try again.',e_auth:'The password has changed. Please enter it again.',e_net:'Could not connect. Please try again.',lg_demo:'Preview, use: Học Sinh Mẫu, HSK4, 123456',acc_del:'Sign out and remove from this device',ac_sum:'{n} accounts',ac_reg:'Created',ac_last:'Last sign-in',ac_add:'Add accounts',ac_h:'One student per line: Full name, Class, Password. You can paste 3 columns from Google Sheets. An existing name and class gets the new password.',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'Save',ac_pw:'Change password',ac_rm:'Delete',ac_ask:'Delete the account of {n}? Submitted scores stay in the list.',ac_none:'No accounts yet.',ac_ok:'Added {a}, changed {c} passwords.',ac_bad:'Line {l} is not right: it needs a full name, a class and a password of 4 or more characters.',send_auth:'Your session has expired. Sign out and sign in again to send it.',ds_m_acc:'Accounts',acc_c:'Class {c}',acc_out:'Sign out',acc_l:'Account',ds_c_cls:'Class',ds_no_cls:'No class',pr_new:'Not started',pr_again:'Not redone yet',pr_doing:'In progress, {d}/{n} answered',pr_done:'Done, score {s}',pr_left:'{n} mistakes left',pr_clear:'no mistakes left',pr_go:'Continue',pr_see:'See result',n_words:'{n} words',n_gram:'{n} grammar points',n_ex:'{n} exercises',view_lesson:'View lesson',review_now:'Review now',
 foot:'Review site for our Chinese class',
-soon:'Coming soon',learning:'In progress',no_lessons:'No lessons yet',n_posted:'{n} lesson(s) posted',new_n:'{n} new',
+soon:'Coming soon',lk_t:'Locked: no lessons yet. It opens by itself once a lesson is posted.',learning:'In progress',no_lessons:'No lessons yet',n_posted:'{n} lesson(s) posted',new_n:'{n} new',
 levels_p:'Pick a level to see its numbered lessons, then open any lesson to study it again or do the review.',
 level_b:'lessons',level_p:'Open a lesson to study or review it. Lessons appear here after they are taught in class.',
 lesson_n:'Lesson {n}',try_h:'Make your own sentence',try_ph:'Write a Chinese sentence using this grammar…',try_btn:'Check',try_wait:'Checking…',try_ok:'Correct',try_bad:'Not quite',try_miss:'Grammar point not used',try_fix:'Corrected',try_need:'Please write in Chinese characters.',try_err:'Couldn’t check right now. Try again later.',try_note:'Checked by AI, which can make mistakes. Ask your teacher if unsure.',unposted:'Not posted yet: lessons {r}',tap_hint:'tap a card to flip',new_tag:'New',not_posted:'Not posted yet',btn_lecture:'Lesson',btn_review:'Exercise',
@@ -555,23 +643,23 @@ tab_vocab:'Vocabulary',tab_gram:'Grammar',tab_quiz:'Exercises',tab_wrong:'Mistak
 vocab_hint:'Tap a card to see its meaning, tap the speaker to listen.',all_words:'All {n} words',n_w:'{n} words',one_by_one:'One by one',close:'Close',prev:'Prev',next:'Next',listen:'Listen',p_hint:'Tap to see the meaning · ← → to move',
 gram_hint:'{n} grammar points in this lesson. Tap the speaker to hear the examples.',quiz_hint:'{n} questions in {p} parts. When you finish, tap Submit to see your score, the answers and explanations.',
 p1:'Word meaning',p1d:'Choose the correct meaning',p2:'Word usage',p2d:'Fill in the blank; covers the grammar points too',p3:'Listening',p3d:'Tap Listen on each question to hear its part of the recording',p4:'Reading',p4d:'Fill in words and answer questions on passages',p5:'Writing',p5d:'Write a sentence for each picture. Not scored',
-q_meaning:'What does this word mean?',full_audio:'Full recording:',bank_box:'Choose a word for each blank:',wr_box:'Look at the picture and write a sentence using the given word. This part is not in the multiple-choice score: your sentences are sent to the teacher, who grades them separately (up to 2 points each). After submitting you will see a sample sentence.',wr_ph:'Type a sentence with {w}…',wr_warn:'Your sentence does not contain “{w}”.',
+q_meaning:'What does this word mean?',full_audio:'Full recording:',bank_box:'Choose a word for each blank:',wr_box0:'Look at the picture and write a sentence using the given word. This part is not scored. After submitting you will see a sample sentence.',wr_box:'Look at the picture and write a sentence using the given word. This part is not in the multiple-choice score: your sentences are sent to the teacher, who grades them separately (up to 2 points each). After submitting you will see a sample sentence.',wr_ph:'Type a sentence with {w}…',wr_warn:'Your sentence does not contain “{w}”.',
 submit:'Submit',redo:'Retry',redo_all:'Start over',next_part:'Next part →',prev_part:'← Previous part',part_of:'Part {a}/{b}',progress:'{d}/{n} done',correct_of:'{c}/{t} correct',done_of:'{d}/{n} done',right_of:'{c}/{n} correct',
 left_msg:'You have {n} unanswered questions. Blank answers score zero.',submit_anyway:'Submit anyway',keep_going:'Keep going',redo_msg:'Start over? Your current answers will be cleared; your mistakes list stays.',cancel:'Cancel',
-your_score:'Your score',res_line:'{c}/{t} multiple-choice correct · {m} min',review_n:'Review {n} mistakes',res_note:'Scroll down to go through each question: green border is correct, red is wrong, with the answer and explanation.',
+your_score:'Your score',res_line:'{c}/{t} multiple-choice correct, {m} min',review_n:'Review {n} mistakes',res_note:'Scroll down to go through each question: green border is correct, red is wrong, with the answer and explanation.',
 wrong:'Wrong',blank:'Blank',answer:'Answer:',answer2:'Answer:',sample:'Sample:',got:'Got it',not_yet:'Not yet',try_again:'Try again.',reveal:'Show answer and explanation',reveal_note:'Pick the correct answer to mark it as learned.',
 seg_audio:'Audio {a}–{b}',ans_at:'answer at {t}',sec_note:'Times refer to the full recording at the top of the Listening part.',play_line:'▶ Play this line',play:'▶ Listen',playing:'❚❚ Playing',loading:'Loading…',aud_err:'Audio failed, tap again',
 pick_is:'“{p}” is the meaning of {w} ({py}).',you_chose:'You chose {w} ({py}): {m}.',ev_note:'The highlighted part of the passage gives the answer.',ctx_same:'Same passage as above (tap to show)',
 spk_m:'Man',spk_f:'Woman',spk_q:'Q',
 rev_none_yet:'After you submit, the questions you got wrong are collected here for review.',rev_none:'No multiple-choice mistakes in your last submission.',rev_sub:'Mistakes from your last submission. Pick the answer again: a correct pick marks it as learned and shows the explanation.',got_n:'Learned {d}/{n}',rev_reset:'Start again',loading_lesson:'Loading lesson…',load_err:'Could not load the lesson. Check your connection and reload.'},
-zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_m_mc:'选择题',ds_m_wr:'写句子',wr_sum:'{p} 名学生 · 已批改 {g}/{a} 句',wr_pub_on:'学生现在可以看到这一课的分数表。',wr_pub_off:'学生还看不到这一课的分数表。',wr_pub_btn:'公布分数',wr_unpub_btn:'隐藏分数',wr_v_grade:'逐句批改',wr_v_table:'分数总表',wr_none:'这一课还没有学生写的句子。',wr_note_ph:'备注（可不填）',wr_saving:'正在保存…',wr_saved:'已保存',wr_save_err:'没保存成功，请再试一次。',wr_un:'{n} 句未批改',wr_board_h:'写句子分数表（满分 10）',wr_board_note:'老师已批改写句子部分，每句最多 2 分。空格表示还没批改，– 表示没写。',wr_c_stt:'序号',wr_c_name:'姓名',wr_c_total:'总分',wr_you:'你',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对，或者 Apps Script 里还没有设置 MA_XEM。',send_ing:'正在提交成绩…',send_ok:'✓ 成绩已提交',send_err:'成绩没有提交成功。',send_retry:'重新提交',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生 · 交卷 {a} 次 · 平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
+zh:{nav_home:'首页',nav_levels:'等级',nav_review:'复习',nav_list:'成绩',ds_m_mc:'选择题',ds_m_wr:'写句子',wr_sum:'{p} 名学生，已批改 {g}/{a} 句',wr_pub_on:'学生现在可以看到这一课的分数表。',wr_pub_off:'学生还看不到这一课的分数表。',wr_pub_btn:'公布分数',wr_unpub_btn:'隐藏分数',wr_v_grade:'逐句批改',wr_v_table:'分数总表',wr_none:'这一课还没有学生写的句子。',wr_note_ph:'备注（可不填）',wr_saving:'正在保存…',wr_saved:'已保存',wr_save_err:'没保存成功，请再试一次。',wr_un:'{n} 句未批改',wr_board_h:'写句子分数表（满分 10）',wr_board_note:'老师已批改写句子部分，每句最多 2 分。空格表示还没批改，– 表示没写。',wr_c_stt:'序号',wr_c_name:'姓名',wr_c_total:'总分',wr_you:'你',ds_a:'学生',ds_b:'成绩',ds_need:'还没有连接 Google 表格，所以没有名单。按照 HUONG-DAN.txt 的 D 部分设置，再把链接填进 config.json。',ds_key_l:'输入查看码',ds_key_ph:'查看码',ds_key_btn:'查看',ds_key_note:'只有知道查看码的人才能打开这个页面。查看码会保存在这台设备上。',ds_bad:'查看码不对，或者 Apps Script 里还没有设置 MA_XEM。',send_ing:'正在提交成绩…',send_ok:'✓ 成绩已提交',send_err:'成绩没有提交成功。',send_retry:'重新提交',ds_loading:'正在加载名单…',ds_err:'名单加载失败，请检查网络后重试。',ds_reload:'刷新',ds_out:'在这台设备上退出',ds_sum:'{p} 名学生，交卷 {a} 次，平均 {s}/10 分',ds_sort:'排序',ds_s_name:'姓名',ds_s_recent:'最新',ds_s_score:'分数',ds_c_name:'姓名',ds_c_last:'最近一次',ds_c_best:'最高',ds_c_n:'次数',ds_c_at:'交卷时间',ds_empty:'还没有人交这一课的作业。',back:'返回',langlab:'语言',
 hero_l1:'每天复习',hero_p:'上完课，马上来这里复习：带图片的生词、带例句的语法，还有详细解析的练习。',cta_levels:'选择等级',cta_review:'开始复习',
 st_levels:'HSK 等级',st_words:'最新一课生词',st_ex:'道练习题（含解析）',st_gram:'每课语法点',
-choose_a:'选择',choose_b:'等级',all_levels:'查看全部等级 →',sx_prev:'上一个',sx_next:'下一个',steps_a:'每一课，',steps_b:'三个步骤',
+choose_a:'选择',choose_b:'等级',all_levels:'查看全部等级',sx_prev:'上一个',sx_next:'下一个',steps_a:'每一课，',steps_b:'三个步骤',
 s1:'生词',s1d:'图片卡片：翻开看意思，点喇叭听发音。',s2:'语法',s2d:'简明句型，例句带拼音和翻译。',s3:'练习',s3d:'分部分练习，交卷后看分数、答案和错题解析。',
-latest:'最新课程',lg_t:'登录',lg_n:'姓名',lg_c:'班级',lg_cp:'例如：HSK4',lg_pw:'密码',lg_show:'显示',lg_hide:'隐藏',lg_wait:'正在检查…',lg_sv:'••••••••（已保存）',lg_e1:'请填写姓名。',lg_e2:'请填写班级。',lg_e3:'请填写密码。',e_none:'姓名或班级不对。',e_wrong:'密码不对。忘记了请问老师。',e_lock:'错误次数太多，请 10 分钟后再试。',e_auth:'密码已更改，请重新输入。',e_net:'连接失败，请再试一次。',lg_demo:'预览版请用：Học Sinh Mẫu · HSK4 · 123456',acc_del:'退出并从这台设备删除',ac_sum:'{n} 个账号',ac_reg:'创建时间',ac_last:'最近登录',ac_add:'添加账号',ac_h:'每行一名学生：姓名, 班级, 密码。可以直接从 Google 表格粘贴三列。姓名和班级已存在时会改成新密码。',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'保存',ac_pw:'改密码',ac_rm:'删除',ac_ask:'要删除 {n} 的账号吗？已提交的成绩会保留。',ac_none:'还没有账号。',ac_ok:'添加了 {a} 个，修改了 {c} 个密码。',ac_bad:'第 {l} 行不对：需要姓名、班级和至少 4 个字符的密码。',send_auth:'登录已过期，请退出后重新登录再提交。',ds_m_acc:'账号',acc_c:'班级：{c}',acc_out:'退出登录',acc_l:'账号',ds_c_cls:'班级',ds_no_cls:'未填班级',pr_new:'还没做',pr_again:'还没重做',pr_doing:'已做 {d}/{n} 题',pr_done:'已完成，{s} 分',pr_left:'还有 {n} 道错题',pr_clear:'没有错题了',pr_go:'继续做',pr_see:'看结果',n_words:'{n} 个生词',n_gram:'{n} 个语法点',n_ex:'{n} 道练习题',view_lesson:'查看课程',review_now:'马上复习',
+latest:'最新课程',lg_t:'登录',lg_n:'姓名',lg_c:'班级',lg_cp:'例如：HSK4',lg_pw:'密码',lg_show:'显示',lg_hide:'隐藏',lg_wait:'正在检查…',lg_sv:'••••••••（已保存）',lg_e1:'请填写姓名。',lg_e2:'请填写班级。',lg_e3:'请填写密码。',e_none:'姓名或班级不对。',e_wrong:'密码不对。忘记了请问老师。',e_lock:'错误次数太多，请 10 分钟后再试。',e_auth:'密码已更改，请重新输入。',e_net:'连接失败，请再试一次。',lg_demo:'预览版请用：Học Sinh Mẫu, HSK4, 123456',acc_del:'退出并从这台设备删除',ac_sum:'{n} 个账号',ac_reg:'创建时间',ac_last:'最近登录',ac_add:'添加账号',ac_h:'每行一名学生：姓名, 班级, 密码。可以直接从 Google 表格粘贴三列。姓名和班级已存在时会改成新密码。',ac_ph:'Nguyễn Văn An, HSK4, 123456',ac_btn:'保存',ac_pw:'改密码',ac_rm:'删除',ac_ask:'要删除 {n} 的账号吗？已提交的成绩会保留。',ac_none:'还没有账号。',ac_ok:'添加了 {a} 个，修改了 {c} 个密码。',ac_bad:'第 {l} 行不对：需要姓名、班级和至少 4 个字符的密码。',send_auth:'登录已过期，请退出后重新登录再提交。',ds_m_acc:'账号',acc_c:'班级：{c}',acc_out:'退出登录',acc_l:'账号',ds_c_cls:'班级',ds_no_cls:'未填班级',pr_new:'还没做',pr_again:'还没重做',pr_doing:'已做 {d}/{n} 题',pr_done:'已完成，{s} 分',pr_left:'还有 {n} 道错题',pr_clear:'没有错题了',pr_go:'继续做',pr_see:'看结果',n_words:'{n} 个生词',n_gram:'{n} 个语法点',n_ex:'{n} 道练习题',view_lesson:'查看课程',review_now:'马上复习',
 foot:'中文班复习网站',
-soon:'即将推出',learning:'正在学习',no_lessons:'暂无课程',n_posted:'已发布 {n} 课',new_n:'新增 {n} 课',
+soon:'即将推出',lk_t:'暂无课程，已锁定。有课后会自动开放。',learning:'正在学习',no_lessons:'暂无课程',n_posted:'已发布 {n} 课',new_n:'新增 {n} 课',
 levels_p:'点击一个等级，查看按顺序编号的课程，选择任意一课学习或复习。',
 level_b:'课程列表',level_p:'选择一课学习或复习。课堂上学完的课会发布在这里。',
 lesson_n:'第{n}课',try_h:'自己造句',try_ph:'用这个语法写一个句子…',try_btn:'检查',try_wait:'正在检查…',try_ok:'正确',try_bad:'有错误',try_miss:'没有用到这个语法',try_fix:'修改后',try_need:'请用汉字写句子。',try_err:'暂时无法检查，请稍后再试。',try_note:'由AI批改，可能有误，不确定时请问老师。',unposted:'尚未发布：第 {r} 课',tap_hint:'点卡片翻面',new_tag:'新',not_posted:'未发布',btn_lecture:'课文',btn_review:'复习',
@@ -581,10 +669,10 @@ tab_vocab:'生词',tab_gram:'语法',tab_quiz:'练习',tab_wrong:'错题',
 vocab_hint:'点击卡片看意思，点喇叭听发音。',all_words:'全部 {n} 个词',n_w:'{n} 个词',one_by_one:'逐个学习',close:'关闭',prev:'上一个',next:'下一个',listen:'听',p_hint:'点击看意思 · ← → 切换',
 gram_hint:'本课 {n} 个语法点，点喇叭听例句。',quiz_hint:'共 {n} 道题，分 {p} 部分。做完点“交卷”看分数、答案和错题解析。',
 p1:'词义',p1d:'选出正确的意思',p2:'词语搭配',p2d:'选词填空，同时复习语法点',p3:'听力',p3d:'点每题的“听”，只播放这一题的录音',p4:'阅读',p4d:'选词填空和阅读理解',p5:'写句子',p5d:'看图写句子，不计分',
-q_meaning:'这个词是什么意思？',full_audio:'全部录音：',bank_box:'选词填空：',wr_box:'看图，用所给的词写一个句子。这部分不算在选择题分数里：你的句子会交给老师单独批改（每句最多 2 分）。交卷后可以看例句。',wr_ph:'用“{w}”写一个句子…',wr_warn:'句子里还没有“{w}”。',
+q_meaning:'这个词是什么意思？',full_audio:'全部录音：',bank_box:'选词填空：',wr_box0:'看图，用所给的词写一个句子。这部分不算分。交卷后可以看例句。',wr_box:'看图，用所给的词写一个句子。这部分不算在选择题分数里：你的句子会交给老师单独批改（每句最多 2 分）。交卷后可以看例句。',wr_ph:'用“{w}”写一个句子…',wr_warn:'句子里还没有“{w}”。',
 submit:'交卷',redo:'重做',redo_all:'重新做',next_part:'下一部分 →',prev_part:'← 上一部分',part_of:'第 {a}/{b} 部分',progress:'已做 {d}/{n}',correct_of:'答对 {c}/{t}',done_of:'已做 {d}/{n}',right_of:'答对 {c}/{n}',
 left_msg:'还有 {n} 道题没做，空题不得分。',submit_anyway:'直接交卷',keep_going:'继续做',redo_msg:'重新做吗？当前答案会被清除，错题记录保留。',cancel:'取消',
-your_score:'你的分数',res_line:'选择题答对 {c}/{t} · 用时 {m} 分钟',review_n:'复习 {n} 道错题',res_note:'往下看每一题：绿色边框是对的，红色是错的，附答案和解析。',
+your_score:'你的分数',res_line:'选择题答对 {c}/{t}，用时 {m} 分钟',review_n:'复习 {n} 道错题',res_note:'往下看每一题：绿色边框是对的，红色是错的，附答案和解析。',
 wrong:'错',blank:'未作答',answer:'正确答案：',answer2:'答案：',sample:'例句：',got:'已掌握',not_yet:'还不对',try_again:'再试一次。',reveal:'看答案和解析',reveal_note:'选出正确答案后标记为已掌握。',
 seg_audio:'录音 {a}–{b}',ans_at:'答案在 {t}',sec_note:'时间按听力部分开头的“全部录音”计算。',play_line:'▶ 听这句',play:'▶ 听',playing:'❚❚ 播放中',loading:'加载中…',aud_err:'录音加载失败，请再点一次',
 pick_is:'“{p}”是 {w}（{py}）的意思。',you_chose:'你选了 {w}（{py}）：{m}。',ev_note:'文中标黄的部分就是答案依据。',ctx_same:'与上题相同的短文（点击查看）',
@@ -593,10 +681,13 @@ rev_none_yet:'交卷后，做错的题会收集在这里，方便复习。',rev_
 };
 /* Tài khoản = họ tên + lớp. Bài làm của mỗi tài khoản nằm ở khoá riêng 'hz:u/<tài khoản>/<mã bài>:…' */
 const akey=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
+/* Đăng nhập đang TẠM TẮT, ai vào cũng dùng được. Bật lại: đổi false thành true.
+   Khi tắt: điểm chỉ hiện và lưu trên máy của học sinh, không gửi về trang Danh sách */
+const CAN_LOGIN=false;
 let ACC=null;const uidOf=a=>akey(a.n)+'|'+akey(a.c).replace(/ /g,'');
 const uk=k=>ACC&&/^hsk\d-\d+:/.test(k)?'u/'+uidOf(ACC)+'/'+k:k;
 const LS={get(k,d){try{const v=localStorage.getItem('hz:'+uk(k));return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('hz:'+uk(k),JSON.stringify(v))}catch(e){}}};
-{const a=LS.get('acc',null);if(a&&a.n&&a.c&&a.k)ACC={n:String(a.n),c:String(a.c),k:String(a.k)}}
+{const a=LS.get('acc',null);if(CAN_LOGIN&&a&&a.n&&a.c&&a.k)ACC={n:String(a.n),c:String(a.c),k:String(a.k)}}
 const accTag=()=>ACC?ACC.n+' ('+ACC.c+')':'';
 let LANG=LS.get('lang','vi');if(!T[LANG])LANG='vi';
 const t=(k,v)=>{let s=(T[LANG][k]??T.vi[k]??k);if(v)for(const x in v)s=s.split('{'+x+'}').join(v[x]);return s};
@@ -629,6 +720,9 @@ const lvi=l=>LANG==='en'&&l.en?l.en:l.vi;
 const lessonById=id=>LESSONS.find(l=>l.id===id);
 const levelById=id=>LEVELS.find(l=>l.id===id);
 const lvLessons=id=>LESSONS.filter(l=>l.level===id).sort((a,b)=>a.n-b.n);
+/* Trình độ chỉ mở khi đã có bài. Không cần bật tay: thêm bài của trình độ nào vào LESSONS thì trình độ đó tự mở khoá */
+const lvOpen=id=>LESSONS.some(l=>l.level===id);
+const LOCK='<svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 const latestL=()=>LESSONS[LESSONS.length-1];
 
 /* ---------- Ngôn ngữ ---------- */
@@ -656,6 +750,7 @@ function goBack(){STACK.pop();const p=STACK.pop();location.hash=p||parentOf(pars
 document.addEventListener('click',e=>{const b=e.target.closest('[data-back]');if(b){e.preventDefault();goBack()}});
 function route(){
   let r=parse(location.hash);
+  if(r.v==='level'&&!lvOpen(r.id)){history.replaceState(null,'','#levels');r=parse('#levels')} /* trình độ đang khoá */
   if(!ACC&&needAcc(r)){const w=location.hash;history.replaceState(null,'','#home');r=parse('#home');const op=()=>{if(ACC||$('#lgd').open)return;if(document.getElementById('mo'))setTimeout(op,120);else openLogin(w)};setTimeout(op,60)} /* đợi màn mở đầu chạy xong */
   if(cur&&cur!==location.hash.replace(/^#/,''))saveScroll();
   const h=location.hash||'#home';if(STACK[STACK.length-1]!==h)STACK.push(h);
@@ -675,8 +770,108 @@ function viewEl(key,build){let v=VIEWS[key];if(v&&v.lang===LANG){v.fresh=false;r
 function dropView(key){if(VIEWS[key]){VIEWS[key].el.remove();delete VIEWS[key]}}
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
 function animIn(el,cls){if(!el||RM.matches)return;el.classList.remove(cls||'viewin');void el.offsetWidth;el.classList.add(cls||'viewin')}
+/* ---------- Gió ở trang chủ: cành cây lay, đèn lồng đung đưa, cánh hoa bay quanh chùa ----------
+   Vẽ bằng WebGL2 đè đúng lên ảnh ngôi đình. Máy không hỗ trợ, bật giảm chuyển động hoặc tiết kiệm dữ liệu thì giữ ảnh tĩnh. */
+const GIO=(()=>{
+  const IW=1400,IH=1738,NEN=[245/255,242/255,237/255];
+  /* vùng [x0,y0,x1,y1] trên ảnh, gốc cành, tầm với, biên độ, 1 = treo (đèn lồng), pha */
+  const V=[[[108,0,250,652],[179,-420],1,.026,1,0],[[28,1128,278,1268],[84,1268],215,13,0,.4],[[165,1368,398,1502],[226,1472],185,10,0,2.1],[[955,1462,1306,1684],[1246,1672],310,15,0,3.6],[[1036,858,1400,1202],[1424,1112],400,24,0,5.1]];
+  /* chỗ cánh hoa rời cành */
+  const HOA=[[1280,988],[1318,1024],[1230,900],[1200,1046],[1298,1080],[1300,1125],[1104,976],[1060,1520],[1200,1560],[150,1165],[250,1420]];
+  const MAU=[[.85,.2,.17],[.89,.34,.29],[.95,.66,.62],[.78,.15,.13],[.97,.79,.75]];
+  let cv,gl,pI,pM,pH,bQ,bM,bH,nM=[],tH,tN,tC,state=0,view=null,run=false,raf=0,T=0,last=0,up=0,G=.4,geo=null,hoa=[],ql=1,acc=0,cnt=0,io,ro,seen=true;
+  const ok=()=>!RM.matches&&!(navigator.connection&&navigator.connection.saveData)&&'WebGL2RenderingContext' in window;
+  const HD='#version 300 es\nprecision highp float;\n';
+  const FADE='uniform vec4 uF;uniform vec2 uC;float mo(){float y=uC.x-gl_FragCoord.y/uC.y;return uF.w<.5?1.:mix(uF.z,1.,clamp((y-uF.x)/(uF.y-uF.x),0.,1.));}\n';
+  const POS='uniform vec4 uX;uniform vec2 uS;vec4 px(vec2 p){vec2 q=(p*uX.x+uX.yz)/uS*2.-1.;return vec4(q.x,-q.y,0.,1.);}\n';
+  const prog=(v,f)=>{const p=gl.createProgram();for(const [t,s] of [[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(t);gl.shaderSource(o,HD+s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));gl.attachShader(p,o)}
+    gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a]=gl.getUniformLocation(p,a)}return {p,u}};
+  const load=src=>new Promise((r,j)=>{const i=new Image();i.decoding='async';i.onload=()=>r(i);i.onerror=j;i.src=src});
+  const tex=(im,pre)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,!!pre);gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);
+    for(const [k,v] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t};
+  function setup(){
+    const smp='uniform sampler2D uH,uN,uM;in vec2 v;out vec4 o;\n';
+    pI=prog('in vec2 a;out vec2 v;'+POS+'void main(){v=a/vec2(1400.,1738.);gl_Position=px(a);}',FADE+smp+'void main(){float m=texture(uM,v).b;o=(texture(uH,v,-.6)*(1.-m)+texture(uN,v)*m)*mo();}');
+    pM=prog('in vec2 a;out vec2 v;uniform vec4 uB;uniform vec4 uW;'+POS+`void main(){v=a/vec2(1400.,1738.);float t=uW.x,g=uW.y,f=uW.z;vec2 p=a,q=a-uB.xy;
+if(uW.w>.5){float s=sin(t*1.25+f),n=uB.w*(s*(.35+.65*g)+g*.55)+uB.w*1.6*smoothstep(585.,650.,a.y)*sin(t*1.25+f-1.1)*g;p=uB.xy+mat2(cos(n),sin(n),-sin(n),cos(n))*q;}
+else{float r=length(q)/uB.z,w=pow(r,1.45),s=sin(t*1.5+f-r*1.7)*.6+sin(t*2.6+f*1.7-r*2.6)*.26;
+p+=vec2(-(g*.85+s*(.3+.7*g)),s*.42*(.3+.7*g)+g*.14)*uB.w*w+vec2(sin(t*7.1+a.x*.1+a.y*.06),cos(t*6.3+a.y*.12+a.x*.05))*1.1*g*w;}
+gl_Position=px(p);}`,FADE+smp+`void main(){vec4 h=texture(uH,v,-.6),m=texture(uM,v);o=mix(h,vec4(h.rgb+vec3(${NEN.map(x=>x.toFixed(4))})*(1.-h.a),1.),m.g)*m.r*mo();}`);
+    pH=prog('in vec2 a;in vec2 b;in vec4 c;out vec2 v;out vec4 k;uniform vec2 uS;void main(){v=b;k=c;vec2 q=a/uS*2.-1.;gl_Position=vec4(q.x,-q.y,0.,1.);}',FADE+`in vec2 v;in vec4 k;out vec4 o;void main(){float y=v.y,x=v.x,w=sqrt(max(0.,1.-y*y))*(.6+.27*y),d=abs(x)-w,n=y-(1.-.3*(1.-smoothstep(0.,.34,abs(x))));
+float e=max(d,n),aa=max(fwidth(e),.001),al=1.-smoothstep(-aa,aa*.6,e);if(al<.004)discard;vec3 c=k.rgb*(.8+.2*smoothstep(-1.,.7,y))-.09*exp(-x*x*90.)*(1.-y*.6);float A=al*k.a*mo();o=vec4(c*A,A);}`);
+    const buf=(d,t)=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,t||gl.STATIC_DRAW);return b};
+    bQ=buf(new Float32Array([0,0,IW,0,0,IH,IW,IH]));
+    const g=[];nM=V.map(([b])=>{const s=g.length/2,N=Math.ceil((b[2]-b[0])/14),K=Math.ceil((b[3]-b[1])/14),X=i=>b[0]+(b[2]-b[0])*i/N,Y=j=>b[1]+(b[3]-b[1])*j/K;
+      for(let j=0;j<K;j++)for(let i=0;i<N;i++)g.push(X(i),Y(j),X(i+1),Y(j),X(i),Y(j+1),X(i),Y(j+1),X(i+1),Y(j),X(i+1),Y(j+1));return [s,g.length/2-s]});
+    bM=buf(new Float32Array(g));bH=gl.createBuffer();gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA)}
+  async function init(){
+    if(state)return;state=1;
+    try{
+      const im=view.querySelector('.hart img');if(!im.complete)await new Promise((r,j)=>{im.addEventListener('load',r,{once:true});im.addEventListener('error',j,{once:true})});
+      const [h,n,c]=await Promise.all([load(im.currentSrc||im.src),load('img/gio-nen.webp'),load('img/gio-canh.webp')]);
+      cv=document.createElement('canvas');cv.className='gio';cv.setAttribute('aria-hidden','true');
+      gl=cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:true,powerPreference:'low-power'});if(!gl)throw 0;
+      setup();tH=tex(h,1);tN=tex(n,1);tC=tex(c,0);
+      cv.addEventListener('webglcontextlost',e=>{e.preventDefault();die()});
+      io=new IntersectionObserver(x=>{seen=x[x.length-1].isIntersecting;go()});io.observe(cv);ro=new ResizeObserver(place);
+      state=2;if(view)attach()}
+    catch(e){die()}}
+  function die(){state=3;run=false;cancelAnimationFrame(raf);if(cv)cv.remove();document.querySelectorAll('.hart.live').forEach(x=>x.classList.remove('live'))}
+  function attach(){const he=view.querySelector('.hero'),ha=view.querySelector('.hart');if(!he||!ha)return;ha.after(cv);ro.disconnect();ro.observe(he);ro.observe(ha);cv.style.visibility='';place();up=0;go()}
+  /* canh khung vẽ trùng ảnh: phủ cả phần đầu trang chủ để cánh hoa bay qua sau lưng chữ */
+  function place(){if(state!==2||!view||!cv.isConnected)return;
+    const he=view.querySelector('.hero'),ha=view.querySelector('.hart'),im=ha.querySelector('img'),r=he.getBoundingClientRect(),a=ha.getBoundingClientRect(),b=im.getBoundingClientRect();if(!b.width||!b.height)return;
+    const cs=getComputedStyle(im),k=(cs.objectFit==='contain'?Math.min:Math.max)(b.width/IW,b.height/IH),W=Math.round(r.width),H=Math.round(Math.max(a.bottom,r.bottom)-a.top);
+    const d=Math.min(devicePixelRatio||1,2,Math.sqrt(2.8e6/(W*H)))*ql;
+    cv.style.cssText=`left:0;top:${a.top-r.top}px;width:${W}px;height:${H}px`;cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+    const wide=innerWidth>=901;geo={W,H,d:cv.width/W,k,ox:b.left-r.left+(b.width-IW*k)/2,oy:b.bottom-a.top-IH*k,cx:a.left-r.left,cy:b.top-a.top,cw:a.width,ch:b.height,wide};
+    const n=wide?[20,28]:[15,11];if(hoa.length!==n[0]+n[1]){hoa=[];for(let i=0;i<n[0]+n[1];i++)hoa.push(moi({q:i<n[0]?0:1},true))}}
+  const rd=(a,b)=>a+Math.random()*(b-a);
+  function moi(p,dau){
+    const c=MAU[Math.floor(Math.random()*MAU.length)];Object.assign(p,{c,l:rd(12,20),a:rd(0,6.3),va:rd(-1.6,1.6),b:rd(0,6.3),vb:rd(1.2,3.4),f:rd(0,6.3),age:0});
+    if(p.q===0)Object.assign(p,{th:rd(0,6.3),om:rd(.34,.62),ra:rd(560,840),y:dau?rd(180,1500):rd(150,330),vy:rd(30,64)});
+    else{const g=geo,x1=g?(g.W-g.ox)/g.k:1500,x0=g?-g.ox/g.k:-900;p.z=Math.random()<.3?-1:1;p.vx=rd(110,220);p.vy=rd(16,52);
+      if(dau){p.x=rd(x0,x1);p.y=rd(120,1500);p.age=2}else if(Math.random()<.62){const h=HOA[Math.floor(Math.random()*HOA.length)];p.x=h[0]+rd(-10,10);p.y=h[1]+rd(-6,6);p.z=1}else{p.x=x1+rd(20,160);p.y=rd(60,1150)}}
+    return p}
+  const st=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)};
+  /* tính vị trí từng cánh, chia thành lớp sau chùa và lớp trước chùa */
+  function petals(dt){const g=geo,B=[],F=[];
+    for(const p of hoa){let x,y,z,al;p.age+=dt;p.a+=p.va*dt*(.4+G);p.b+=p.vb*dt*(.5+G);
+      if(p.q===0){p.th+=p.om*dt*(.45+G*1.1);p.y+=p.vy*dt*(1.1-G*.45);z=Math.sin(p.th);x=700+Math.cos(p.th)*p.ra;y=p.y+z*58+Math.sin(T*1.6+p.f)*16;al=st(150,350,p.y)*(1-st(1400,1570,p.y));if(p.y>1580){moi(p);continue}}
+      else{const w=st(0,1.6,p.age);p.x-=p.vx*dt*(.35+G*1.15)*w+Math.sin(T*1.3+p.f)*9*dt;p.y+=(p.vy+Math.sin(T*1.9+p.f)*34)*dt*(.4+.6*w);x=p.x;y=p.y+Math.sin(T*2.3+p.f)*5;z=p.z*.6;al=st(0,.7,p.age)*(1-st(1420,1600,p.y));if(x*g.k+g.ox<-30||p.y>1610){moi(p);continue}}
+      const sx=x*g.k+g.ox,sy=y*g.k+g.oy;al*=st(-6,34,sx)*st(g.W+6,g.W-34,sx)*(g.wide&&sx<g.cx?.62:1);if(al<.01)continue;
+      const s=Math.max(p.l*g.k*(1+z*.26),g.wide?4.6:3.4),cb=Math.cos(p.b),w=s*(.28+.72*Math.abs(cb)),sk=Math.sin(p.b)*s*.3,ca=Math.cos(p.a),sa=Math.sin(p.a),li=(z<0?.88:1)*(.8+.2*Math.abs(cb)),o=z<0?B:F;
+      const v=(u,t)=>{const X=u*w+t*sk,Y=t*s;o.push(sx+X*ca-Y*sa,sy+X*sa+Y*ca,u,t,p.c[0]*li,p.c[1]*li,p.c[2]*li,al*(z<0?.85:1))};
+      v(-1,-1);v(1,-1);v(-1,1);v(-1,1);v(1,-1);v(1,1)}
+    return [B,F]}
+  const at=(p,n,s,st,of)=>{const l=gl.getAttribLocation(p.p,n);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,s,gl.FLOAT,false,st,of)};
+  const com=p=>{const g=geo,u=p.u;gl.useProgram(p.p);gl.uniform2f(u.uS,g.W,g.H);gl.uniform2f(u.uC,g.H,g.d);gl.uniform4f(u.uF,66,112,.16,g.wide?1:0);if(u.uX)gl.uniform4f(u.uX,g.k,g.ox,g.oy,0);
+    if(u.uH){[['uH',tH],['uN',tN],['uM',tC]].forEach(([n,t],i)=>{if(!u[n])return;gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(u[n],i)})}};
+  function rai(a){if(!a.length)return;com(pH);gl.bindBuffer(gl.ARRAY_BUFFER,bH);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.DYNAMIC_DRAW);at(pH,'a',2,32,0);at(pH,'b',2,32,8);at(pH,'c',4,32,16);gl.drawArrays(gl.TRIANGLES,0,a.length/8)}
+  function draw(dt){const g=geo;T+=dt;up=Math.min(1,up+dt/2.4);
+    const s=Math.sin;G=up*Math.max(.06,Math.min(1,.44+.27*s(T*.41)+.2*s(T*.87+1.3)+.12*s(T*1.9+.7)));
+    gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    const [B,F]=petals(dt);rai(B);
+    gl.enable(gl.SCISSOR_TEST);gl.scissor(Math.round(g.cx*g.d),Math.round((g.H-g.cy-g.ch)*g.d),Math.round(g.cw*g.d),Math.round(g.ch*g.d));
+    com(pI);gl.bindBuffer(gl.ARRAY_BUFFER,bQ);at(pI,'a',2,0,0);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    com(pM);gl.bindBuffer(gl.ARRAY_BUFFER,bM);at(pM,'a',2,0,0);
+    V.forEach(([,o,r,a,k,f],i)=>{gl.uniform4f(pM.u.uB,o[0],o[1],r,a);gl.uniform4f(pM.u.uW,T,G,f,k);gl.drawArrays(gl.TRIANGLES,nM[i][0],nM[i][1])});
+    gl.disable(gl.SCISSOR_TEST);rai(F)}
+  function tick(n){if(!run)return;raf=requestAnimationFrame(tick);const mo=document.getElementById('mo');if(mo&&!mo.classList.contains('het')){last=n;return}
+    const ms=n-last;last=n;if(!geo)return;draw(Math.min(ms,50)/1000);const ha=view.querySelector('.hart');if(!ha.classList.contains('live'))ha.classList.add('live');
+    /* máy yếu: giảm độ nét, rồi bớt hoa, cuối cùng về ảnh tĩnh */
+    if(ms<400){acc+=ms;if(++cnt>=80){const m=acc/cnt;acc=cnt=0;if(m>30){if(ql>.6){ql*=.75;place()}else if(hoa.length>14)hoa.length=14;else if(m>60)die()}}}}
+  function go(){const w=state===2&&view&&seen&&!document.hidden&&cv.style.visibility!=='hidden';if(w===run)return;run=w;cancelAnimationFrame(raf);if(w){last=performance.now();acc=cnt=0;raf=requestAnimationFrame(tick)}}
+  document.addEventListener('visibilitychange',go);
+  RM.addEventListener&&RM.addEventListener('change',()=>{if(RM.matches&&state===2)die()});
+  return {
+    on(el){view=el;if(state===3||!ok())return;if(state===2)attach();else if(document.readyState==='complete')setTimeout(()=>view&&init(),250);else addEventListener('load',()=>setTimeout(()=>view&&init(),250),{once:true})},
+    off(){view=null;go()},
+    hide(){if(cv){cv.style.visibility='hidden';go()}}}
+})();
 let shownKey=null;
-function showView(key){for(const k in VIEWS)VIEWS[k].el.hidden=k!==key;const el=VIEWS[key]&&VIEWS[key].el;if(el&&shownKey!==key){animIn(el);if(key==='home')animIn(el,'play')}shownKey=key;requestAnimationFrame(()=>{$$('.lvrow').forEach(upStrip);inkWatch()})}
+function showView(key){for(const k in VIEWS)VIEWS[k].el.hidden=k!==key;const el=VIEWS[key]&&VIEWS[key].el;if(el&&shownKey!==key){animIn(el);if(key==='home')animIn(el,'play')}shownKey=key;if(key==='home'&&el)GIO.on(el);else GIO.off();requestAnimationFrame(()=>{$$('.lvrow').forEach(upStrip);inkWatch()})}
 /* Cửa đóng tối rồi mở ra trang mới */
 let doorBusy=false;
 /* Ảnh cận cảnh cửa (đã làm nét) nằm trong ảnh đình ở vùng D; khe giữa hai cánh tại (SX,SY) — tính theo tỉ lệ ảnh */
@@ -711,7 +906,7 @@ function doorRun(href,img){
     /* khi ảnh cận cảnh đã phủ kín màn hình thì ẩn lớp ảnh lớn phía sau cho nhẹ máy */
     const hl=fx+sx-fx+g*(fx-CX),ht=fy+sy-fy+g*(fy-CY),M=40,cover=hl<-M&&ht<-M&&hl+fw*g>VW+M&&ht+fh*g>VH+M;
     for(const x of los)x.style.visibility=cover?'hidden':''};
-  set(1,0);document.body.appendChild(d);img.style.visibility='hidden';
+  set(1,0);document.body.appendChild(d);img.style.visibility='hidden';GIO.hide();
   /* Đi bộ: N bước, mỗi bước nhanh ở giữa và chậm lúc đặt chân; đầu nhấp nhô, người hơi lắc theo bước */
   const N=3,WALK=1500,A=VH*.016,B=VW*.006,ROT=.4,TAU=Math.PI*2;
   const done=()=>{d.remove();img.style.visibility='';doorBusy=false};
@@ -748,7 +943,7 @@ const saved=()=>{const a=LS.get('accs',[]);return Array.isArray(a)?a.filter(x=>x
 const forget=a=>LS.set('accs',saved().filter(x=>uidOf(x)!==uidOf(a)));
 /* WANT: trang học sinh định vào khi chưa đăng nhập, đăng nhập xong thì mở đúng trang đó */
 let WANT=null,LGD=null;
-const needAcc=r=>r.v==='lesson'||r.v==='review';
+const needAcc=r=>CAN_LOGIN&&(r.v==='lesson'||r.v==='review');
 const avOf=n=>(String(n).split(' ').pop()[0]||'').toLocaleUpperCase('vi');
 const cleanTxt=s=>String(s||'').replace(/[()|]/g,' ').replace(/\s+/g,' ').trim();
 const tidyName=a=>a===a.toLocaleLowerCase('vi')||(/\s/.test(a)&&a===a.toLocaleUpperCase('vi'))?a.toLocaleLowerCase('vi').replace(/(^|\s)(\S)/g,(m,x,y)=>x+y.toLocaleUpperCase('vi')):a;
@@ -795,7 +990,7 @@ function login(a){const w=WANT,home=parse(location.hash).v==='home';ACC={n:a.n,c
   if(w){if(home)doorGo(w);else location.hash=w}}
 function logout(del){if(del&&ACC)forget(ACC);ACC=null;LS.set('acc',null);LGD=null;const r=parse(location.hash);clearViews();accSync();if(needAcc(r))history.replaceState(null,'','#home');route();scrollTo(0,0)}
 function accSync(){
-  document.body.classList.toggle('no-acc',!ACC);$('#acc').hidden=!ACC;$('#lgBtn').hidden=!!ACC;$('#lgBtn span').textContent=t('lg_t');$('#lgBtn').setAttribute('aria-label',t('lg_t'));accMenu(false);if(!ACC)return;
+  document.body.classList.toggle('no-acc',!ACC);$('#acc').hidden=!ACC;$('#lgBtn').hidden=!CAN_LOGIN||!!ACC;$('#lgBtn span').textContent=t('lg_t');$('#lgBtn').setAttribute('aria-label',t('lg_t'));accMenu(false);if(!ACC)return;
   const w=ACC.n.split(' ').pop();$('#accAv').textContent=avOf(ACC.n);$('#accN').textContent=w;
   $('#accBtn').setAttribute('aria-label',t('acc_l')+': '+accTag());
   $('#accM').innerHTML=`<b>${esc(ACC.n)}</b><span>${esc(t('acc_c',{c:ACC.c}))}</span><button class="btn ghost" type="button" id="accOut">${esc(t('acc_out'))}</button><button class="lnk" type="button" id="accDel">${esc(t('acc_del'))}</button>`}
@@ -806,7 +1001,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')accMenu(false)});
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-door]')||(document.body.classList.contains('on-home')?e.target.closest('#nav a[data-r=review]'):null);if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();doorGo(a.getAttribute('href'))});
 /* Viết nét chữ số trình độ */
 function inkDraw(c){if(RM.matches)return;c.classList.remove('drawing');void c.offsetWidth;c.classList.add('drawing')}
-document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const c=e.target.closest('.lv,.lvbig');if(!c||c.contains(e.relatedTarget))return;inkDraw(c)});
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const c=e.target.closest('.lv,.lvbig');if(!c||c.classList.contains('lock')||c.contains(e.relatedTarget))return;inkDraw(c)});
 const inkIO=('IntersectionObserver' in window)&&matchMedia('(hover: none)').matches?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){inkDraw(x.target);inkIO.unobserve(x.target)}}),{threshold:.6}):null;
 function inkWatch(){if(inkIO)$$('[data-view]:not([hidden]) .lv,[data-view]:not([hidden]) .lvbig').forEach(c=>{if(!c.dataset.ink){c.dataset.ink=1;inkIO.observe(c)}})}
 /* Dải trình độ chạy ngang */
@@ -825,7 +1020,7 @@ addEventListener('resize',()=>$$('.lvrow').forEach(upStrip));
 })();
 function render(h,keep,r){
   r=r||parse('#'+h);
-  document.body.classList.toggle('on-home',r.v==='home');document.body.classList.toggle('on-lesson',r.v==='lesson');
+  document.body.classList.toggle('on-home',r.v==='home');{const l=r.v==='lesson'&&lessonById(r.id),v=r.v==='level'&&levelById(r.id);$('#chim').textContent=l?(l.wm||l.tile||l.zh[0]):v?v.zh:r.v==='review'?'习':r.v==='home'?'灵芝':'学'}document.querySelector('meta[name=theme-color]').content='#F5F2ED';document.body.classList.toggle('on-lesson',r.v==='lesson');
   $$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===(r.v==='home'?'home':r.v==='review'?'review':r.v==='list'?'list':'levels')));
   if(r.v==='lesson'){openLesson(r.id,keep?null:r.tab,keep);return}
   const v=viewEl(r.key,()=>r.v==='home'?homeHTML():r.v==='levels'?levelsHTML():r.v==='level'?levelHTML(r.id):r.v==='list'?listHTML():reviewHTML());
@@ -846,12 +1041,12 @@ function homeHTML(){
 <h1 class="hh"><span class="l1 rise" style="--d:40ms">${esc(t('hero_l1'))}</span>
 <span class="brush rise" style="--d:140ms" lang="zh-CN">学中文</span></h1>
 <p class="rise" style="--d:320ms">${esc(t('hero_p'))}</p>
-<a class="when rise" style="--d:380ms" href="#lesson-${lt.id}-quiz">${esc(t('latest'))}, <b>${levelById(lt.level).name} · ${esc(t('lesson_n',{n:lt.n}))} | <span class="zs">${esc(lt.short)}</span></b></a>
-<div class="cta rise" style="--d:440ms"><a class="btn" data-door href="#lesson-${lt.id}-quiz">${esc(t('cta_review'))}</a>${ACC?'':`<button class="btn ghost lgh2" type="button" data-login>${esc(t('lg_t'))}</button>`}</div>
+<a class="when rise" style="--d:380ms" href="#lesson-${lt.id}-quiz">${esc(t('latest'))}: <b>${levelById(lt.level).name} ${esc(t('lesson_n',{n:lt.n}))}</b> <span class="zs">${esc(lt.short)}</span></a>
+<div class="cta rise" style="--d:440ms"><a class="btn" data-door href="#lesson-${lt.id}-quiz">${esc(t('cta_review'))}</a>${ACC||!CAN_LOGIN?'':`<button class="btn ghost lgh2" type="button" data-login>${esc(t('lg_t'))}</button>`}</div>
 </div>
 </div></section>
 <section class="sec" style="padding-top:80px"><div class="ph" style="margin-top:0"><div class="h2">${esc(t('choose_a'))} <span class="it">${esc(t('choose_b'))}</span></div><div class="sxbar"><a href="#levels" style="font-weight:600;color:var(--pri)">${esc(t('all_levels'))}</a><button class="sxb" data-sx="-1" aria-label="${esc(t('sx_prev'))}" disabled>←</button><button class="sxb" data-sx="1" aria-label="${esc(t('sx_next'))}">→</button></div></div>
-<div class="lvrow" tabindex="0" aria-label="HSK 1–6">${[...LEVELS].sort((a,b)=>!!lvLessons(b.id).length-!!lvLessons(a.id).length).map(lv=>{const n=lvLessons(lv.id).length;return `<a class="card lv${n?' open':''}" href="${n?'#level-'+lv.id:'#levels'}"><span class="st8${n?' on':''}">${esc(n?t('new_n',{n}):t('soon'))}</span><div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div></a>`}).join('')}</div></section>`;
+<div class="lvrow" tabindex="0" aria-label="HSK 1–6">${[...LEVELS].sort((a,b)=>!!lvLessons(b.id).length-!!lvLessons(a.id).length).map(lv=>{const n=lvLessons(lv.id).length;const inner=`<span class="st8${n?' on':''}">${esc(n?t('new_n',{n}):t('no_lessons'))}</span><div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div>`;return n?`<a class="card lv open" href="#level-${lv.id}">${inner}</a>`:`<div class="card lv lock" aria-disabled="true" title="${esc(t('lk_t'))}">${LOCK}${inner}</div>`}).join('')}</div></section>`;
 }
 
 /* ---------- Trang Trình độ ---------- */
@@ -859,8 +1054,8 @@ function levelsHTML(){
   return `<section class="sec"><div class="crumb">${backBtn()}</div>
 <div class="ph"><h1>${esc(t('choose_a'))} <span class="it">${esc(t('choose_b'))}</span></h1></div></section>
 <section class="sec" style="padding-top:32px"><div class="grid grid3">${LEVELS.map(lv=>{const ls=lvLessons(lv.id),n=ls.length;
-  const inner=`<div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div><div class="ft">${esc(n?t('n_posted',{n})+' · '+ls.map(l=>t('lesson_n',{n:l.n})).join(', '):t('no_lessons'))}</div>`;
-  return n?`<a class="card lvbig open" href="#level-${lv.id}">${inner}</a>`:`<div class="card lvbig">${inner}</div>`}).join('')}</div></section>`;
+  const inner=`<div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div><div class="ft">${esc(n?t('n_posted',{n}):t('no_lessons'))}</div>`;
+  return n?`<a class="card lvbig open" href="#level-${lv.id}">${inner}</a>`:`<div class="card lvbig lock" aria-disabled="true" title="${esc(t('lk_t'))}">${LOCK}${inner}</div>`}).join('')}</div></section>`;
 }
 
 /* ---------- Tiến độ từng bài (lưu trên máy của học sinh) ---------- */
@@ -882,7 +1077,7 @@ function progSync(el){
 const tileHTML=l=>`<div class="tile" lang="zh" aria-hidden="true">${esc(l.tile||'')}</div>`;
 function levelHTML(id){
   const lv=levelById(id),ls=lvLessons(id),max=Math.max(lv.slots||0,...ls.map(l=>l.n));
-  const rows=ls.map(l=>`<div class="lsr"><div class="th">${l.cover?`<img src="${l.dir}img/${l.cover}.webp" alt="">`:tileHTML(l)}</div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub">${esc(lvi(l))} · ${esc(t('n_words',{n:l.words}))} · ${esc(t('n_gram',{n:l.grammar}))} · ${esc(t('n_ex',{n:l.ex}))}</div><div class="prog" data-prog="${l.id}"></div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" data-qb="${l.id}" data-k="btn_review" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
+  const rows=ls.map(l=>`<div class="lsr"><div class="th">${l.cover?`<img src="${l.dir}img/${l.cover}.webp" alt="">`:tileHTML(l)}</div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub"><span class="nv">${esc(lvi(l))}</span>${esc([t('n_words',{n:l.words}),t('n_gram',{n:l.grammar}),t('n_ex',{n:l.ex})].join(LANG==='zh'?'，':', '))}</div><div class="prog" data-prog="${l.id}"></div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" data-qb="${l.id}" data-k="btn_review" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
   const miss=[];for(let i=1;i<=max;i++)if(!ls.some(l=>l.n===i))miss.push(i);
   const rg=[];miss.forEach(i=>{const r=rg[rg.length-1];if(r&&r[1]===i-1)r[1]=i;else rg.push([i,i])});
   const rtx=rg.map(r=>r[0]===r[1]?String(r[0]):r[0]+'–'+r[1]).join(', ');
@@ -893,16 +1088,16 @@ function levelHTML(id){
 
 /* ---------- Trang Ôn tập ---------- */
 let rvFilter=LS.get('rvf','all');
-function reviewHTML(){
+function reviewHTML(){if(rvFilter!=='all'&&!lvOpen(rvFilter))rvFilter='all';
   const list=LESSONS.filter(l=>rvFilter==='all'||l.level===rvFilter).sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n);
   const cards=list.map(l=>`<div class="card rv"><div class="img">${l.cover2?`<img src="${l.dir}img/${l.cover2}.webp" alt="">`:tileHTML(l)}</div>
-<div class="tx"><div class="zh" style="font-size:36px;line-height:1.2;font-weight:700">${esc(l.zh)}</div><div class="mute" style="font-size:16px;margin-top:6px">${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))} · ${esc(lvi(l))}</div>
-<p class="parts"><b>${esc(t('parts_line',{n:l.ex,p:l.parts.filter(Boolean).length}))}:</b> ${l.parts.map((n,i)=>n?esc(t('p'+(i+1)))+' '+n:'').filter(Boolean).join(' · ')}</p>
+<div class="tx"><div class="zh" style="font-size:36px;line-height:1.2;font-weight:700;color:var(--gold)">${esc(l.zh)}</div><div class="mute" style="font-size:16px;margin-top:6px">${levelById(l.level).name} ${esc(t('lesson_n',{n:l.n}))}, ${esc(lvi(l))}</div>
+<p class="parts"><b>${esc(t('parts_line',{n:l.ex,p:l.parts.filter(Boolean).length}))}:</b> ${l.parts.map((n,i)=>n?esc(t('p'+(i+1)))+' '+n:'').filter(Boolean).join(', ')}</p>
 <p class="prog" data-prog="${l.id}"></p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" data-qb="${l.id}" data-k="start_review" href="#lesson-${l.id}-quiz">${esc(t('start_review'))}</a><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('view_vocab'))}</a></div></div></div>`).join('')||`<p class="unp">${esc(t('none_level'))}</p>`;
   return `<section class="sec"><div class="crumb">${backBtn()}</div>
 <div class="ph"><h1>${esc(t('rv_a'))} <span class="it">${esc(t('rv_b'))}</span></h1></div>
-<div class="filters" id="rvf"><button data-f="all"${rvFilter==='all'?' class="on"':''}>${esc(t('all'))}</button>${LEVELS.map(lv=>`<button data-f="${lv.id}"${rvFilter===lv.id?' class="on"':''}>${lv.name}${lvLessons(lv.id).length?' · '+lvLessons(lv.id).length:''}</button>`).join('')}</div></section>
+<div class="filters" id="rvf"><button data-f="all"${rvFilter==='all'?' class="on"':''}>${esc(t('all'))}</button>${LEVELS.map(lv=>lvOpen(lv.id)?`<button data-f="${lv.id}"${rvFilter===lv.id?' class="on"':''}>${lv.name} (${lvLessons(lv.id).length})</button>`:`<button class="lkb" disabled title="${esc(t('lk_t'))}">${LOCK}${lv.name}</button>`).join('')}</div></section>
 <section class="sec" style="padding-top:20px">${cards}</section>`;
 }
 function bindReview(el){el.querySelector('#rvf').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;rvFilter=b.dataset.f;LS.set('rvf',rvFilter);const y=scrollY;el.innerHTML=reviewHTML();bindReview(el);progSync(el);scrollTo(0,y)}}
@@ -954,14 +1149,14 @@ function drawList(box){const rows=DS.rows||[];
   const cmp={name:(a,b)=>a.name.localeCompare(b.name,'vi'),recent:(a,b)=>String(b.last.t).localeCompare(String(a.last.t)),score:(a,b)=>(+b.best.s)-(+a.best.s)||a.name.localeCompare(b.name,'vi')};
   ppl.sort(cmp[DS.s]||cmp.name);
   const avg=ppl.length?ppl.reduce((a,p)=>a+(+p.last.s||0),0)/ppl.length:0;
-  const tabs=LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
+  const tabs=LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
   const sorts=['name','recent','score'].map(k=>`<button type="button" data-s="${k}"${(DS.s||'name')===k?' class="on"':''}>${esc(t('ds_s_'+k))}</button>`).join('');
   const body=ppl.length?`<div class="dstw"><table class="dst"><thead><tr><th class="i">#</th><th>${esc(t('ds_c_name'))}</th>${hasC?`<th>${esc(t('ds_c_cls'))}</th>`:''}<th class="k">${esc(t('ds_c_last'))}</th><th class="k b">${esc(t('ds_c_best'))}</th><th class="k">${esc(t('ds_c_n'))}</th><th>${esc(t('ds_c_at'))}</th></tr></thead><tbody>${ppl.map((p,i)=>`<tr title="${esc(p.list.map(r=>when(r.t)+'  '+sc10(r.s)+'/10 ('+r.c+'/'+r.n+')').join('\n'))}"><td class="i">${i+1}</td><td class="n">${esc(p.name)}</td>${hasC?`<td>${esc(p.cls||'–')}</td>`:''}<td class="k">${sc10(p.last.s)}<span class="sm">${esc(p.last.c+'/'+p.last.n)}</span></td><td class="k b">${sc10(p.best.s)}</td><td class="k">${p.list.length}</td><td>${esc(when(p.last.t))}</td></tr>`).join('')}</tbody></table></div>`:`<p class="mute" style="margin-top:12px">${esc(t('ds_empty'))}</p>`;
   box.innerHTML=`${modeBar()}<div class="filters" id="dsf" style="margin-top:0">${tabs}</div>${cbar}
 <div class="dstool"><span class="sum">${esc(t('ds_sum',{p:ppl.length,a:mine.length,s:sc10(avg)}))}</span><span class="dsort">${esc(t('ds_sort'))}: ${sorts}</span><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>
 ${body}<p><button class="lnk" type="button" data-ds="out">${esc(t('ds_out'))}</button></p>`}
 const modeBar=()=>`<div class="filters dsmode" style="margin-top:0">${['mc','wr','acc'].map(k=>`<button type="button" data-m="${k}"${(DS.m||'mc')===k?' class="on"':''}>${esc(t('ds_m_'+k))}</button>`).join('')}</div>`;
-const lessonTabs=f=>LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
+const lessonTabs=f=>LESSONS.slice().sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n).map(l=>`<button type="button" data-f="${l.id}"${l.id===f?' class="on"':''}>${levelById(l.level).name} ${esc(t('lesson_n',{n:l.n}))}</button>`).join('');
 const fmtS=x=>x==null||x===''?'':(LANG==='en'?String(x):String(x).replace('.',','));
 function drawAcc(box,msg,txt){const L=(DS.acc||[]).map(a=>Object.assign({name:a.n+' ('+a.c+')'},a)),cbar=clsBar(L),A=L.filter(clsPass).sort((a,b)=>a.c.localeCompare(b.c,'vi',{numeric:true})||a.n.localeCompare(b.n,'vi'));
   box.innerHTML=modeBar()+`<form class="acform" id="acF"><label for="acT">${esc(t('ac_add'))}</label><p class="mute">${esc(t('ac_h'))}</p><textarea id="acT" spellcheck="false" autocomplete="off" placeholder="${esc(t('ac_ph'))}">${esc(txt||'')}</textarea><div class="row"><button class="btn" type="submit">${esc(t('ac_btn'))}</button><span id="acM2" role="status">${esc(msg||'')}</span></div></form>`+cbar+`<div class="dstool"><span class="sum">${esc(t('ac_sum',{n:A.length}))}</span><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>`+
@@ -996,12 +1191,12 @@ function drawWr(box,f){
 <div class="pubrow"><span>${esc(t(pub?'wr_pub_on':'wr_pub_off'))}</span><button class="btn${pub?' ghost':''}" type="button" data-pub="${pub?0:1}">${esc(t(pub?'wr_unpub_btn':'wr_pub_btn'))}</button></div>`;
   let body='';
   if((DS.wv||'grade')==='table'){
-    body=`<div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${C.map(c=>`<th class="k">${c.n} · <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${ppl.map((p,i)=>{let tot=0;
+    body=`<div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${C.map(c=>`<th class="k">${c.n}. <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${ppl.map((p,i)=>{let tot=0;
       const cells=C.map(c=>{const r=p.s[c.n];if(!r)return `<td class="k">–</td>`;if(r.s!=null)tot+=+r.s;return `<td class="k c" data-go="${c.n}" data-id="${esc(r.id)}" title="${esc(r.tx)}">${r.s==null?'<span class="sm">?</span>':fmtS(r.s)}</td>`}).join('');
       return `<tr><td class="i">${i+1}</td><td class="n">${esc(p.name)}</td>${cells}<td class="k"><b>${fmtS(Math.round(tot*10)/10)}</b></td></tr>`}).join('')}</tbody></table></div>`;
   }else{
     const q=C.some(c=>c.n===DS.q)?DS.q:C[0].n;DS.q=q;
-    const chips=C.map(c=>{const un=ppl.filter(p=>p.s[c.n]&&p.s[c.n].s==null).length;return `<button type="button" data-wq="${c.n}"${c.n===q?' class="on"':''}>${c.n} · <span class="zs">${esc(c.w)}</span>${un?`<small>${esc(t('wr_un',{n:un}))}</small>`:''}</button>`}).join('');
+    const chips=C.map(c=>{const un=ppl.filter(p=>p.s[c.n]&&p.s[c.n].s==null).length;return `<button type="button" data-wq="${c.n}"${c.n===q?' class="on"':''}>${c.n}. <span class="zs">${esc(c.w)}</span>${un?`<small>${esc(t('wr_un',{n:un}))}</small>`:''}</button>`}).join('');
     const items=ppl.filter(p=>p.s[q]).map(p=>({p,r:p.s[q]})).sort((a,b)=>(a.r.s==null?0:1)-(b.r.s==null?0:1));
     body=`<div class="wrq">${chips}</div>`+items.map(({p,r})=>`<div class="wrc${DS.hit===r.id?' hit':''}" data-id="${esc(r.id)}" data-s="${r.s==null?'':r.s}"><div class="who"><b>${esc(p.name)}</b><span>${esc(when(r.t))}</span></div><div class="tx" lang="zh">${esc(r.tx)}</div>
 <div class="row"><div class="sc">${[0,0.5,1,1.5,2].map(v=>`<button type="button" data-sc="${v}"${r.s!=null&&+r.s===v?' class="on"':''}>${fmtS(v)}</button>`).join('')}</div><input class="note" type="text" maxlength="300" value="${esc(r.note||'')}" placeholder="${esc(t('wr_note_ph'))}"><span class="stt" aria-live="polite"></span></div></div>`).join('');
@@ -1021,7 +1216,7 @@ const alertBox=m=>{const p=document.createElement('p');p.className='nmh';p.textC
 /* Bảng điểm viết câu trong trang bài (chỉ hiện khi đã công bố) */
 const BOARD={};
 function boardHTML(d){const me=nkey(accTag()),me0=ACC?nkey(ACC.n):'';d.cols=d.cols.slice().sort((a,b)=>a.n-b.n);
-  return `<section class="wrb card"><h3>${esc(t('wr_board_h'))}</h3><p class="mute">${esc(t('wr_board_note'))}</p><div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${d.cols.map(c=>`<th class="k">${c.n} · <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${d.rows.slice().sort((a,b)=>String(a.f).localeCompare(String(b.f))).map((p,i)=>{let tot=0;
+  return `<section class="wrb card"><h3>${esc(t('wr_board_h'))}</h3><p class="mute">${esc(t('wr_board_note'))}</p><div class="dstw"><table class="dst"><thead><tr><th class="i">${esc(t('wr_c_stt'))}</th><th>${esc(t('wr_c_name'))}</th>${d.cols.map(c=>`<th class="k">${c.n}. <span class="zs">${esc(c.w)}</span></th>`).join('')}<th class="k">${esc(t('wr_c_total'))}</th></tr></thead><tbody>${d.rows.slice().sort((a,b)=>String(a.f).localeCompare(String(b.f))).map((p,i)=>{let tot=0;
     const cells=d.cols.map(c=>{if(!(c.n in p.s))return '<td class="k">–</td>';const v=p.s[c.n];if(v!=null)tot+=+v;return `<td class="k">${v==null?'':fmtS(v)}</td>`}).join('');
     const mine=me&&(nkey(p.name)===me||nkey(p.name)===me0);return `<tr${mine?' class="me"':''}><td class="i">${i+1}</td><td class="n">${esc(p.name)}${mine?` <span class="sm">(${esc(t('wr_you'))})</span>`:''}</td>${cells}<td class="k"><b>${fmtS(Math.round(tot*10)/10)}</b></td></tr>`}).join('')}</tbody></table></div></section>`}
 function loadBoard(meta,el){if(!el)return;const id=meta.id;
@@ -1094,7 +1289,7 @@ let pSw=false;$('#pBody').onclick=()=>{if(pSw){pSw=false;return}$('#pres').class
 document.addEventListener('keydown',e=>{if($('#pres').hidden)return;if(e.key==='ArrowRight'){e.preventDefault();pGo(1)}else if(e.key==='ArrowLeft'){e.preventDefault();pGo(-1)}else if(e.key===' '||e.key==='Enter'){e.preventDefault();$('#pres').classList.toggle('open')}else if(e.key==='Escape')pClose()});
 function confetti(){
   const c=document.createElement('canvas');c.id='fx';document.body.appendChild(c);const x=c.getContext('2d');let W,H;const fit=()=>{W=c.width=innerWidth*devicePixelRatio;H=c.height=innerHeight*devicePixelRatio};fit();
-  const col=['#E5483B','#2E2B28','#F7C84D','#2F7A4C','#C93A2E','#FFF4DF'],P=[];
+  const col=['#A72126','#2E3A3D','#D9D0C2','#C4554F','#8C8273','#EDE7DC'],P=[];
   for(let i=0;i<150;i++){const a=Math.random()*Math.PI*2,sp=(4+Math.random()*9)*devicePixelRatio;P.push({x:W/2+(Math.random()-.5)*W*.3,y:H*.35,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-8*devicePixelRatio,w:(5+Math.random()*6)*devicePixelRatio,h:(8+Math.random()*8)*devicePixelRatio,r:Math.random()*6,vr:(Math.random()-.5)*.35,c:col[i%col.length]})}
   const t0=performance.now();
   const step=n=>{const k=(n-t0)/2200;x.clearRect(0,0,W,H);x.globalAlpha=Math.max(0,1-Math.max(0,k-.6)/.4);
@@ -1110,7 +1305,7 @@ async function openLesson(id,tab,keep){
   const meta=lessonById(id),key='lesson-'+id;
   if(!CACHE[id]){
     dropView('loading');const ld=viewEl('loading',()=>`<div style="padding:80px 32px;min-height:70vh;color:var(--mute)">${esc(t('loading_lesson'))}</div>`);showView('loading');scrollTo(0,0);
-    try{const r=await fetch(meta.dir+'data.json');if(!r.ok)throw 0;CACHE[id]=await r.json()}catch(e){ld.el.innerHTML=`<div style="padding:80px 32px;min-height:70vh;color:var(--pri)">${esc(t('load_err'))}</div>`;return}
+    try{const r=await fetch(meta.dir+'data.json');if(!r.ok)throw 0;CACHE[id]=await r.json()}catch(e){ld.el.innerHTML=`<div style="padding:80px 32px;min-height:70vh;color:var(--bad)">${esc(t('load_err'))}</div>`;return}
     dropView('loading');if(parse(location.hash).id!==id)return}
   if(!L||L.id!==id){for(const k in VIEWS)if(k.startsWith('lesson-')&&k!==key)dropView(k);L=makeLesson(meta,CACHE[id])}
   if(tab)L.tab=tab;
@@ -1142,7 +1337,7 @@ function makeLesson(meta,D){
 <div class="lrow">${backBtn()}<nav class="ltabs" id="ltabs">${['vocab','gram','quiz','wrong'].map(k=>`<button data-t="${k}">${esc(t('tab_'+k))}${k==='wrong'?'<b id="revN"></b>':''}</button>`).join('')}</nav></div></div>
 <div class="qbar" id="qbar" hidden><div class="lw"><div class="qrow"><button id="qcount" aria-expanded="false"></button><button class="tpb" id="tpPrev"></button><span id="tpInfo"></span><div id="segs"></div><button class="tpb" id="tpNext"></button><button class="btn" id="btnSubmit" style="min-height:40px"></button></div><div id="qnav" hidden></div></div></div></div>
 <div class="lw">
-<div class="lhead"><div><h1>${esc(meta.zh)}</h1><p>${levelById(meta.level).name} · ${esc(t('lesson_n',{n:meta.n}))} · ${esc(lvi(meta))}</p></div><button class="sw" id="pyTog" aria-pressed="true" aria-label="Pinyin" title="Pinyin"><i></i><span>Pinyin</span></button></div>
+<div class="lhead"><div><h1>${esc(meta.zh)}</h1><p>${levelById(meta.level).name} ${esc(t('lesson_n',{n:meta.n}))}, ${esc(lvi(meta))}</p></div><button class="sw" id="pyTog" aria-pressed="true" aria-label="Pinyin" title="Pinyin"><i></i><span>Pinyin</span></button></div>
 <section class="lsec" id="vVocab" hidden><div class="chips" id="chips"></div><div class="vtools"><span class="mute" id="vCount"></span><button class="btn ghost" id="btnPres">${esc(t('one_by_one'))}</button></div><div class="cards" id="cards"></div></section>
 <section class="lsec" id="vGram" hidden><div id="gram"></div></section>
 <section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="wrBoard"></div><div id="pages"></div></section>
@@ -1174,7 +1369,7 @@ function makeLesson(meta,D){
   function cards(i){
     o.gi=i;S.set('gi',i);o.curList=i<0?VOCAB:D.groups[i].words;
     $$('#chips button').forEach((b,k)=>b.classList.toggle('on',i<0?k===D.groups.length:k===i));
-    $('#vCount').textContent=t('n_w',{n:o.curList.length})+' · '+t('tap_hint');
+    $('#vCount').textContent=t('n_w',{n:o.curList.length})+', '+t('tap_hint');
     $('#cards').innerHTML=o.curList.map(w=>`<div class="fc${meta.tile?' nt':''}" tabindex="0" role="button" aria-label="${esc(w.zh)}"><div class="fin"><div class="ff"><button class="spk" data-say="${esc(w.zh)}" aria-label="${esc(t('listen'))}">${ICON}</button>${meta.tile?'':`<img src="${meta.dir}img/${esc(w.img)}.webp" alt="" loading="lazy">`}<div class="w">${esc(w.zh)}</div></div><div class="fb"><div class="w2">${esc(w.zh)}</div><div class="py">${esc(w.py)}</div><div class="vi">${esc(meanOf(w))}</div><span class="pos">${esc(posTr(w.pos))}</span></div></div></div>`).join('');
   }
   /* Ngữ pháp */
@@ -1232,7 +1427,7 @@ Reply ONLY with JSON in this exact shape:
   }
   function optLabel(q,v){if(q.part===1&&LANG==='en'){const x=q.opts.find(x=>x.v===v),w=x&&byZh[x.w];if(w&&w.en)return w.en}return v}
   function listenHTML(q){const Ls=q.lines;if(!Ls||!Ls.length)return '';const keys=Ls.filter(l=>l[4]);
-    return `<div class="lis"><div class="lh"><b>${esc(t('seg_audio',{a:fmt(Ls[0][1]),b:fmt(Ls[Ls.length-1][2])}))}</b>${keys.length?' · '+esc(t('ans_at',{t:keys.map(l=>fmt(l[1])+'–'+fmt(l[2]+.9)).join(', ')})):''}<div class="mute" style="font-size:13px">${esc(t('sec_note'))}</div></div>${Ls.map(l=>`<div class="ln${l[4]?' k':''}"><span class="tm">${fmt(l[1])}</span><span class="sp">${SPK[l[3]]?esc(t(SPK[l[3]])):''}</span><span class="lt">${esc(l[0])}</span>${l[4]?`<button class="aud sm" data-aud="${Math.max(0,l[1]-.3).toFixed(1)},${(l[2]+.35).toFixed(1)}">${esc(t('play_line'))}</button>`:''}</div>`).join('')}</div>`}
+    return `<div class="lis"><div class="lh"><b>${esc(t('seg_audio',{a:fmt(Ls[0][1]),b:fmt(Ls[Ls.length-1][2])}))}</b>${keys.length?', '+esc(t('ans_at',{t:keys.map(l=>fmt(l[1])+'–'+fmt(l[2]+.9)).join(', ')})):''}<div class="mute" style="font-size:13px">${esc(t('sec_note'))}</div></div>${Ls.map(l=>`<div class="ln${l[4]?' k':''}"><span class="tm">${fmt(l[1])}</span><span class="sp">${SPK[l[3]]?esc(t(SPK[l[3]])):''}</span><span class="lt">${esc(l[0])}</span>${l[4]?`<button class="aud sm" data-aud="${Math.max(0,l[1]-.3).toFixed(1)},${(l[2]+.35).toFixed(1)}">${esc(t('play_line'))}</button>`:''}</div>`).join('')}</div>`}
   function whyHTML(q,pick){let h='';
     if(q.why)h+=`<p>${esc(tr(q,'why'))}</p>`;else if(q.part===1){const w=byZh[q.zh];h+=`<p><span class="zs">${esc(q.zh)}</span> (${esc(q.py)}) = “${esc(optLabel(q,q.ans))}”${w&&w.pos?' · '+esc(posTr(w.pos)):''}</p>`}
     if((q.part===2||q.bank)&&q.ex)h+=`<p class="tr">${esc(tr(q,'ex'))}</p>`;
@@ -1242,9 +1437,9 @@ Reply ONLY with JSON in this exact shape:
   function renderQuiz(){
     const qs=Q.qs,pages={1:'',2:'',3:'',4:'',5:''};
     qs.forEach(q=>{const p=q.pg;
-      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:pno(p)}))} · ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))} · ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${meta.dir}audio.mp3"></audio></div>`}
+      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:pno(p)}))}: ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))}. ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${meta.dir}audio.mp3"></audio></div>`}
       if(q.bank&&!(qs[q.i-1]||{}).bank)pages[p]+=`<div class="box">${esc(t('bank_box'))} <span class="zs">${q.opts.map(x=>esc(x.v)).join(' · ')}</span></div>`;
-      if(q.wr&&!(qs[q.i-1]||{}).wr)pages[p]+=`<div class="box">${esc(t('wr_box'))}</div>`;
+      if(q.wr&&!(qs[q.i-1]||{}).wr)pages[p]+=`<div class="box">${esc(t(CAN_LOGIN?'wr_box':'wr_box0'))}</div>`;
       pages[p]+=qHTML(q,'q')});
     $('#pages').innerHTML=PG.map(p=>`<div class="pg" data-pg="${p}"${p===o.QP?'':' hidden'}>${pages[p]}</div>`).join('');
     qs.forEach(q=>{if(!q.wr&&Q.picks[q.i]!=null)$$(`#q${q.i} .opt`).forEach(b=>b.classList.toggle('sel',b.dataset.o===Q.picks[q.i]))});
@@ -1253,11 +1448,11 @@ Reply ONLY with JSON in this exact shape:
     upd();
   }
   function steps(){
-    const tp=(id,k,off)=>{const b=$(id),s=t(k).replace(/[←→]/g,'').trim();b.innerHTML=k==='prev_part'?`← <span class="tx">${esc(s)}</span>`:`<span class="tx">${esc(s)}</span> →`;b.setAttribute('aria-label',s);b.disabled=off};
+    const tp=(id,k,off)=>{const b=$(id),s=t(k).replace(/[←→]/g,'').trim();b.innerHTML=k==='prev_part'?`<span class="ar">←</span><span class="tx">${esc(s)}</span>`:`<span class="tx">${esc(s)}</span><span class="ar">→</span>`;b.setAttribute('aria-label',s);b.disabled=off};
     tp('#tpPrev','prev_part',o.QP===1);tp('#tpNext','next_part',o.QP===PG[PG.length-1]);$('#tpInfo').textContent=t('part_of',{a:pno(o.QP),b:PG.length});
     $('#segs').innerHTML=PG.map(p=>{const qs=Q.qs.filter(q=>q.pg===p);let f,c='';
       if(Q.submitted){const g=qs.filter(q=>!q.wr);f=g.length?g.filter(q=>Q.picks[q.i]===q.ans).length/g.length:1;c=' sub'}else f=qs.filter(q=>Q.picks[q.i]!=null).length/qs.length;
-      return `<button class="seg${p===o.QP?' on':''}${c}" data-pg="${p}" style="flex:${qs.length}" title="${esc(t('part_n',{n:pno(p)})+' · '+t('p'+p))}"><span class="sb"><i style="width:${f*100}%"></i></span></button>`}).join('');
+      return `<button class="seg${p===o.QP?' on':''}${c}" data-pg="${p}" style="flex:${qs.length}" title="${esc(t('part_n',{n:pno(p)})+': '+t('p'+p))}"><span class="sb"><i style="width:${f*100}%"></i></span></button>`}).join('');
   }
   function goPage(p,keep){
     if(p===o.QP&&keep)return;SCR[o.skey()]=scrollY;o.QP=p;S.set('qpage',p);
@@ -1309,7 +1504,7 @@ Reply ONLY with JSON in this exact shape:
       box.querySelectorAll('.opt').forEach(b=>{b.classList.remove('sel');if(b.dataset.o===q.ans)b.classList.add('right');else if(b.dataset.o===pick)b.classList.add('wrong')});
       if(!ok){ex.hidden=false;ex.className='exp';ex.innerHTML=expWrong(q,pick);if(q.ev)box.querySelector('.cx').innerHTML=ctxHTML(q,true)}});
     const r=Q.res,nw=r.total-r.correct;
-    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].filter(p=>r.per[p][1]).map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(' · ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
+    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].filter(p=>r.per[p][1]).map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(', ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
     const g=$('#goWrong');if(g)g.onclick=()=>{SCR[o.skey()]=scrollY;showTab('wrong')};
     if(fx&&!RM.matches){const rc=$('#result .res');animIn(rc);const big=$('#result .big');const tgt=r.score,t0=performance.now(),D=1100;
       const tick=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);big.firstChild.nodeValue=(tgt*e).toFixed(1);if(k<1)requestAnimationFrame(tick);else if(tgt>=8)confetti()};
