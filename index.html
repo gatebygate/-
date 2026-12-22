@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="灵芝老师">
 <title>灵芝老师 · Ôn tập tiếng Trung</title>
-<meta name="claude:search" content="Trang web ôn tập tiếng Trung cho học viên sau buổi học, xếp theo trình độ HSK 1–4. Người học chọn trình độ, mở bài học được đánh số để xem từ vựng có ảnh, ngữ pháp có câu mẫu và làm bài tập chia phần có bài nghe, nộp bài để xem điểm, đáp án và lời giải, rồi ôn lại câu sai. Giao diện sáng hoặc tối, đổi ngôn ngữ VN, EN, 中文; tấm trang trắng trên nền xanh xám, nút xanh dương, tiêu đề chữ nghiêng. Giống một nền tảng học trực tuyến kiểu Duolingo hay Quizlet.">
+<meta name="claude:search" content="Trang web ôn tập tiếng Trung cho học viên sau buổi học, xếp theo trình độ HSK 1–4. Người học chọn trình độ, mở bài học được đánh số để xem từ vựng có ảnh, ngữ pháp có câu mẫu và làm bài tập chia phần có bài nghe, nộp bài để xem điểm, đáp án và lời giải, rồi ôn lại câu sai. Danh sách bài hiện tiến độ và điểm đã làm. Đổi ngôn ngữ VN, EN, 中文; nền vàng kem, nút đỏ, tranh ngôi đình ở trang chủ. Giống một nền tảng học trực tuyến kiểu Duolingo hay Quizlet.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <script>try{var l=localStorage.getItem('hz:lang');if(l)document.documentElement.lang=l==='zh'?'zh-CN':l}catch(e){}</script>
@@ -189,6 +189,7 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .rv .img{flex:1 1 280px;min-height:260px;position:relative}.rv .img img{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
 .rv .tx{flex:2 1 480px;padding:32px;position:relative;background:var(--card)}
 .rv .lb{font-size:15px;font-weight:600;color:var(--pri)}
+.prog{margin:8px 0 0;font-size:15px;font-weight:600}.prog .no{color:var(--mute);font-weight:400}.prog a{color:var(--pri);text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:4px 0}
 .parts{margin:18px 0 0;color:var(--mute);font-size:15px;line-height:1.7}.parts b{color:var(--ink);font-weight:600}
 /* Bộ lọc, nhóm từ, tab: chữ thường + gạch dưới */
 .filters,.chips,.ltabs{display:flex;gap:22px}
@@ -274,7 +275,7 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .qimg{width:100%;max-width:340px;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r2);display:block;margin:0 0 14px}
 .b{display:inline-block;min-width:2.6em;border-bottom:2px solid var(--pri);margin:0 3px}
 .opts,.q .exp,.q textarea.wri,.q .warn{margin-left:40px}
-.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;margin-top:14px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.opts.o6{grid-template-columns:repeat(3,minmax(0,1fr))}
 .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:48px;padding:12px 14px;border:0;border-radius:var(--r1);background:var(--card)}
 .opt:hover{background:var(--line)}
 .opt .l{flex:none;width:14px;color:var(--mute);font-weight:700;font-size:14px;margin-top:1px}
@@ -298,7 +299,7 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 textarea.wri{width:calc(100% - 40px);margin-top:12px;border:0;border-radius:var(--r1);padding:12px;font:17px/1.5 var(--zs);background:var(--card);resize:vertical;display:block}
 textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
 .warn{color:var(--pri);font-size:13px;margin-top:4px}
-@media(max-width:560px){.opts,.q .exp,.q textarea.wri,.q .warn{margin-left:0}textarea.wri{width:100%}}
+@media(max-width:560px){.opts{grid-template-columns:1fr}.opts.o6{grid-template-columns:repeat(2,minmax(0,1fr))}.opts,.q .exp,.q textarea.wri,.q .warn{margin-left:0}textarea.wri{width:100%}}
 .pnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:12px}
 .rt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:8px 0 22px;padding:14px 16px}
 .rt .meter{flex:1 1 140px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.rt .meter span{display:block;height:100%;background:var(--ok)}
@@ -400,7 +401,8 @@ const LEVELS=[
 ];
 const LESSONS=[
   {id:'hsk4-5',level:'hsk4',n:5,zh:'“不怕辣”和“怕不辣”',short:'不怕辣和怕不辣',vi:'Không sợ cay và sợ không cay',en:'Not afraid of spicy food vs. afraid it isn’t spicy',dir:'lessons/hsk4-5/',cover:'laziji',cover2:'shuizhuyu',cover3:'jucan',say:1,words:41,grammar:3,ex:51,parts:[8,12,16,10,5]},
-  {id:'hsk4-6',level:'hsk4',n:6,zh:'我陪你去看病',short:'我陪你去看病',vi:'Mình sẽ đưa bạn đi khám bệnh',en:'I’ll go to the doctor with you',dir:'lessons/hsk4-6/',cover:'kesou',cover2:'guahao',cover3:'dazhen',say:1,words:36,grammar:4,ex:56,parts:[8,13,16,14,5]}
+  {id:'hsk4-6',level:'hsk4',n:6,zh:'我陪你去看病',short:'我陪你去看病',vi:'Mình sẽ đưa bạn đi khám bệnh',en:'I’ll go to the doctor with you',dir:'lessons/hsk4-6/',cover:'kesou',cover2:'guahao',cover3:'dazhen',say:1,words:36,grammar:4,ex:56,parts:[8,13,16,14,5]},
+  {id:'hsk4-7',level:'hsk4',n:7,zh:'在工作中学习',short:'在工作中学习',vi:'Học hỏi trong công việc',en:'Learning on the job',dir:'lessons/hsk4-7/',cover:'jilei',cover2:'shengyi',cover3:'tan',say:1,words:37,grammar:4,ex:56,parts:[8,13,16,14,5]}
 ];
 
 /* ---------- Chữ giao diện: VN / EN / 中文 ---------- */
@@ -410,7 +412,7 @@ hero_l1:'Ôn bài mỗi ngày',hero_p:'Học xong buổi nào, vào đây ôn ng
 st_levels:'Trình độ HSK',st_words:'Từ vựng bài mới nhất',st_ex:'Câu bài tập có lời giải',st_gram:'Điểm ngữ pháp mỗi bài',
 choose_a:'Chọn',choose_b:'trình độ',all_levels:'Xem tất cả trình độ →',sx_prev:'Trình độ trước',sx_next:'Trình độ sau',steps_a:'Mỗi bài,',steps_b:'ba chặng',
 s1:'Từ vựng',s1d:'Thẻ từ có ảnh, lật xem nghĩa, bấm loa nghe phát âm.',s2:'Ngữ pháp',s2d:'Công thức ngắn gọn, câu mẫu có pinyin và nghĩa.',s3:'Ôn tập',s3d:'Bài tập chia phần, nộp bài có điểm, đáp án và lời giải câu sai.',
-latest:'Bài mới nhất',n_words:'{n} từ vựng',n_gram:'{n} ngữ pháp',n_ex:'{n} câu bài tập',view_lesson:'Xem bài học',review_now:'Ôn tập ngay',
+latest:'Bài mới nhất',your_lesson:'Bài bạn đang mở',nm_need_n:'Điền họ tên để vào Bài {n} nhé.',pr_new:'Chưa làm',pr_doing:'Đang làm {d}/{n} câu',pr_done:'Đã làm, {s} điểm',pr_left:'còn {n} câu sai',pr_clear:'không còn câu sai',pr_go:'Làm tiếp',pr_see:'Xem kết quả',n_words:'{n} từ vựng',n_gram:'{n} ngữ pháp',n_ex:'{n} câu bài tập',view_lesson:'Xem bài học',review_now:'Ôn tập ngay',
 foot:'Trang ôn tập của lớp tiếng Trung',
 soon:'Sắp có',learning:'Đang học',no_lessons:'Chưa có bài',n_posted:'{n} bài đã đăng',new_n:'{n} bài mới',
 levels_p:'Bấm vào một trình độ để xem danh sách bài giảng đã được đánh số. Chọn bài bất kỳ để học lại hoặc làm bài ôn tập.',
@@ -436,7 +438,7 @@ hero_l1:'Review every day',hero_p:'Finished a class? Review it right here: illus
 st_levels:'HSK levels',st_words:'Words in the latest lesson',st_ex:'Exercises with explanations',st_gram:'Grammar points per lesson',
 choose_a:'Choose a',choose_b:'level',all_levels:'All levels →',sx_prev:'Previous levels',sx_next:'Next levels',steps_a:'Each lesson,',steps_b:'three steps',
 s1:'Vocabulary',s1d:'Picture flashcards: flip for the meaning, tap the speaker to hear it.',s2:'Grammar',s2d:'Short patterns with example sentences, pinyin and meaning.',s3:'Review',s3d:'Exercises in parts. Submit to get your score, the answers and explanations.',
-latest:'Latest lesson',n_words:'{n} words',n_gram:'{n} grammar points',n_ex:'{n} exercises',view_lesson:'View lesson',review_now:'Review now',
+latest:'Latest lesson',your_lesson:'Your lesson',nm_need_n:'Enter your full name to open Lesson {n}.',pr_new:'Not started',pr_doing:'In progress, {d}/{n} answered',pr_done:'Done, score {s}',pr_left:'{n} mistakes left',pr_clear:'no mistakes left',pr_go:'Continue',pr_see:'See result',n_words:'{n} words',n_gram:'{n} grammar points',n_ex:'{n} exercises',view_lesson:'View lesson',review_now:'Review now',
 foot:'Review site for our Chinese class',
 soon:'Coming soon',learning:'In progress',no_lessons:'No lessons yet',n_posted:'{n} lesson(s) posted',new_n:'{n} new',
 levels_p:'Pick a level to see its numbered lessons, then open any lesson to study it again or do the review.',
@@ -462,7 +464,7 @@ hero_l1:'每天复习',hero_p:'上完课，马上来这里复习：带图片的�
 st_levels:'HSK 等级',st_words:'最新一课生词',st_ex:'道练习题（含解析）',st_gram:'每课语法点',
 choose_a:'选择',choose_b:'等级',all_levels:'查看全部等级 →',sx_prev:'上一个',sx_next:'下一个',steps_a:'每一课，',steps_b:'三个步骤',
 s1:'生词',s1d:'图片卡片：翻开看意思，点喇叭听发音。',s2:'语法',s2d:'简明句型，例句带拼音和翻译。',s3:'练习',s3d:'分部分练习，交卷后看分数、答案和错题解析。',
-latest:'最新课程',n_words:'{n} 个生词',n_gram:'{n} 个语法点',n_ex:'{n} 道练习题',view_lesson:'查看课程',review_now:'马上复习',
+latest:'最新课程',your_lesson:'你要看的课',nm_need_n:'请先填写姓名，再进入第{n}课。',pr_new:'还没做',pr_doing:'已做 {d}/{n} 题',pr_done:'已完成，{s} 分',pr_left:'还有 {n} 道错题',pr_clear:'没有错题了',pr_go:'继续做',pr_see:'看结果',n_words:'{n} 个生词',n_gram:'{n} 个语法点',n_ex:'{n} 道练习题',view_lesson:'查看课程',review_now:'马上复习',
 foot:'中文班复习网站',
 soon:'即将推出',learning:'正在学习',no_lessons:'暂无课程',n_posted:'已发布 {n} 课',new_n:'新增 {n} 课',
 levels_p:'点击一个等级，查看按顺序编号的课程，选择任意一课学习或复习。',
@@ -541,9 +543,12 @@ function parse(h){h=(h||'').replace(/^#/,'');if(!h)return {v:'home',key:'home'};
 function parentOf(r){if(r.v==='level')return '#levels';if(r.v==='lesson'){const l=lessonById(r.id);return '#level-'+l.level}return '#home'}
 function goBack(){STACK.pop();const p=STACK.pop();location.hash=p||parentOf(parse(cur))}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-back]');if(b){e.preventDefault();goBack()}});
+/* Người chưa điền tên bấm link một bài: nhớ lại link đó, điền tên xong thì vào đúng bài */
+let WANT=null;
 function route(){
   let r=parse(location.hash);
-  if(needName(r)&&!nameOK()){history.replaceState(null,'','#home');r=parse('#home');setTimeout(askName,80)}
+  if(needName(r)&&nameOK())WANT=null;
+  if(needName(r)&&!nameOK()){WANT=location.hash;history.replaceState(null,'','#home');r=parse('#home');setTimeout(askName,80)}
   if(cur&&cur!==location.hash.replace(/^#/,''))saveScroll();
   const h=location.hash||'#home';if(STACK[STACK.length-1]!==h)STACK.push(h);
   cur=h.replace(/^#/,'');render(cur,false,r);
@@ -623,19 +628,28 @@ addEventListener('load',()=>setTimeout(doorPre,1200));
 function nameOK(){return String(LS.get('name','')||'').trim().length>=2}
 function needName(r){return r.v==='lesson'||r.v==='review'}
 function homeEl(){const v=VIEWS.home;return v&&v.el}
+function wantHref(){return WANT||'#lesson-'+latestL().id+'-quiz'}
+function whenHTML(){const w=WANT&&parse(WANT),l=w&&w.v==='lesson'?lessonById(w.id):latestL();
+  return `${esc(t(l===latestL()?'latest':'your_lesson'))}, <b>${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))} | <span class="zs">${esc(l.short)}</span></b>`}
+function wantSync(){const el=homeEl();if(!el)return;const w=WANT&&parse(WANT);
+  el.querySelector('a[data-door]').setAttribute('href',wantHref());
+  const a=el.querySelector('.when');a.setAttribute('href',w&&w.v==='lesson'?WANT:'#lesson-'+latestL().id+'-quiz');a.innerHTML=whenHTML();
+  el.querySelector('.nmh').textContent=w&&w.v==='lesson'?t('nm_need_n',{n:lessonById(w.id).n}):t('nm_need')}
 function nmSync(){const el=homeEl();if(!el)return;const ok=nameOK();
   el.querySelectorAll('[data-door]').forEach(b=>b.setAttribute('aria-disabled',ok?'false':'true'));
   if(ok){const h=el.querySelector('.nmh');if(h)h.hidden=true}}
 function askName(){
   if(parse(location.hash).v!=='home'){addEventListener('hashchange',()=>setTimeout(askName,60),{once:true});location.hash='#home';return}
-  const el=homeEl();if(!el)return;const i=el.querySelector('.nm'),h=el.querySelector('.nmh');
+  const el=homeEl();if(!el)return;wantSync();const i=el.querySelector('.nm'),h=el.querySelector('.nmh');
   if(h)h.hidden=false;
   const show=()=>{if(!i)return;try{i.focus({preventScroll:true})}catch(e){i.focus()}
     if(!RM.matches){i.classList.remove('shake');void i.offsetWidth;i.classList.add('shake')}};
-  if(scrollY>4){scrollTo({top:0,behavior:RM.matches?'auto':'smooth'});setTimeout(show,450)}else show()}
+  /* điện thoại: ô tên nằm dưới màn hình đầu thì cuộn tới ô tên, máy tính: về đầu trang */
+  const y=i?i.getBoundingClientRect().bottom+scrollY:0,top=y+60>innerHeight?Math.max(0,Math.round(y-innerHeight*.55)):0;
+  if(Math.abs(scrollY-top)>4){scrollTo({top,behavior:RM.matches?'auto':'smooth'});setTimeout(show,450)}else show()}
 document.addEventListener('click',e=>{if(nameOK()||e.ctrlKey||e.metaKey||e.shiftKey)return;
   const a=e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');
-  if(h&&h.charAt(0)==='#'&&needName(parse(h))){e.preventDefault();e.stopPropagation();askName()}},true);
+  if(h&&h.charAt(0)==='#'&&needName(parse(h))){e.preventDefault();e.stopPropagation();if(!a.hasAttribute('data-door'))WANT=h;askName()}},true);
 document.addEventListener('input',e=>{if(!e.target.classList||!e.target.classList.contains('nm'))return;LS.set('name',e.target.value);nmSync()});
 document.addEventListener('animationend',e=>{if(e.target.classList&&e.target.classList.contains('nm'))e.target.classList.remove('shake')});
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!e.target.classList||!e.target.classList.contains('nm'))return;e.preventDefault();
@@ -668,6 +682,8 @@ function render(h,keep,r){
   const v=viewEl(r.key,()=>r.v==='home'?homeHTML():r.v==='levels'?levelsHTML():r.v==='level'?levelHTML(r.id):r.v==='list'?listHTML():reviewHTML());
   if(r.v==='review'&&v.fresh)bindReview(v.el);
   if(r.v==='list'){if(v.fresh)bindList(v.el);loadList(v.el)}
+  if(r.v==='home')wantSync();
+  if(r.v==='level'||r.v==='review')progSync(v.el);
   showView(r.key);restore(r.key);
 }
 const backBtn=()=>`<button class="back" data-back aria-label="${esc(t('back'))}">← <span class="bt">${esc(t('back'))}</span></button>`;
@@ -682,13 +698,13 @@ function homeHTML(){
 <h1 class="hh"><span class="l1 rise" style="--d:40ms">${esc(t('hero_l1'))}</span>
 <span class="brush rise" style="--d:140ms" lang="zh-CN">学中文</span></h1>
 <p class="rise" style="--d:320ms">${esc(t('hero_p'))}</p>
-<a class="when rise" style="--d:380ms" href="#lesson-${lt.id}-quiz">${esc(t('latest'))}, <b>${levelById(lt.level).name} · ${esc(t('lesson_n',{n:lt.n}))} | <span class="zs">${esc(lt.short)}</span></b></a>
+<a class="when rise" style="--d:380ms" href="#lesson-${lt.id}-quiz">${whenHTML()}</a>
 <div class="cta rise" style="--d:440ms"><input class="nm" type="text" name="name" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="60" enterkeyhint="go" value="${esc(LS.get('name',''))}" placeholder="${esc(t('nm_ph'))}" aria-label="${esc(t('nm_ph'))}" aria-describedby="nmh"><a class="btn" data-door href="#lesson-${lt.id}-quiz" aria-disabled="${nameOK()?'false':'true'}">${esc(t('cta_review'))}</a></div>
 <p class="nmh" id="nmh" role="status" hidden>${esc(t('nm_need'))}</p>
 </div>
 </div></section>
 <section class="sec" style="padding-top:80px"><div class="ph" style="margin-top:0"><div class="h2">${esc(t('choose_a'))} <span class="it">${esc(t('choose_b'))}</span></div><div class="sxbar"><a href="#levels" style="font-weight:600;color:var(--pri)">${esc(t('all_levels'))}</a><button class="sxb" data-sx="-1" aria-label="${esc(t('sx_prev'))}" disabled>←</button><button class="sxb" data-sx="1" aria-label="${esc(t('sx_next'))}">→</button></div></div>
-<div class="lvrow" tabindex="0" aria-label="HSK 1–6">${LEVELS.map(lv=>{const n=lvLessons(lv.id).length;return `<a class="card lv${n?' open':''}" href="${n?'#level-'+lv.id:'#levels'}"><span class="st8${n?' on':''}">${esc(n?t('new_n',{n}):t('soon'))}</span><div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div></a>`}).join('')}</div></section>`;
+<div class="lvrow" tabindex="0" aria-label="HSK 1–6">${[...LEVELS].sort((a,b)=>!!lvLessons(b.id).length-!!lvLessons(a.id).length).map(lv=>{const n=lvLessons(lv.id).length;return `<a class="card lv${n?' open':''}" href="${n?'#level-'+lv.id:'#levels'}"><span class="st8${n?' on':''}">${esc(n?t('new_n',{n}):t('soon'))}</span><div class="big">${glyph(lv.zh)}</div><div class="nm">${lv.name}</div></a>`}).join('')}</div></section>`;
 }
 
 /* ---------- Trang Trình độ ---------- */
@@ -700,10 +716,25 @@ function levelsHTML(){
   return n?`<a class="card lvbig open" href="#level-${lv.id}">${inner}</a>`:`<div class="card lvbig">${inner}</div>`}).join('')}</div></section>`;
 }
 
+/* ---------- Tiến độ từng bài (lưu trên máy của học sinh) ---------- */
+function progOf(id){
+  const Q=LS.get(id+':quiz',null),R=LS.get(id+':review',null);
+  const left=R&&Array.isArray(R.qs)&&Array.isArray(R.done)?Math.max(0,R.qs.length-R.done.length):0;
+  if(Q&&Q.submitted&&Q.res)return {st:'done',score:Q.res.score,left};
+  const n=Q&&Array.isArray(Q.qs)?Q.qs.length:0,d=Q&&Q.picks?Object.keys(Q.picks).length:0;
+  return d?{st:'doing',d,n,left}:{st:'new',left}}
+function progHTML(id){const p=progOf(id);
+  const a=p.st==='done'?t('pr_done',{s:fmtS(Number(p.score).toFixed(1))}):p.st==='doing'?t('pr_doing',{d:p.d,n:p.n}):t('pr_new');
+  const b=p.left?`<a href="#lesson-${id}-wrong">${esc(t('pr_left',{n:p.left}))}</a>`:p.st==='done'?esc(t('pr_clear')):'';
+  return `<span${p.st==='new'?' class="no"':''}>${esc(a)}</span>${b?' · '+b:''}`}
+function progSync(el){
+  el.querySelectorAll('[data-prog]').forEach(x=>{x.innerHTML=progHTML(x.dataset.prog)});
+  el.querySelectorAll('[data-qb]').forEach(x=>{const s=progOf(x.dataset.qb).st;x.textContent=t(s==='doing'?'pr_go':s==='done'?'pr_see':x.dataset.k)})}
+
 /* ---------- Trang danh sách bài của một trình độ ---------- */
 function levelHTML(id){
   const lv=levelById(id),ls=lvLessons(id),max=Math.max(lv.slots||0,...ls.map(l=>l.n));
-  const rows=ls.map(l=>`<div class="lsr"><div class="th"><img src="${l.dir}img/${l.cover}.webp" alt=""></div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub">${esc(lvi(l))} · ${esc(t('n_words',{n:l.words}))} · ${esc(t('n_gram',{n:l.grammar}))} · ${esc(t('n_ex',{n:l.ex}))}</div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
+  const rows=ls.map(l=>`<div class="lsr"><div class="th"><img src="${l.dir}img/${l.cover}.webp" alt=""></div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub">${esc(lvi(l))} · ${esc(t('n_words',{n:l.words}))} · ${esc(t('n_gram',{n:l.grammar}))} · ${esc(t('n_ex',{n:l.ex}))}</div><div class="prog" data-prog="${l.id}"></div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" data-qb="${l.id}" data-k="btn_review" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
   const miss=[];for(let i=1;i<=max;i++)if(!ls.some(l=>l.n===i))miss.push(i);
   const rg=[];miss.forEach(i=>{const r=rg[rg.length-1];if(r&&r[1]===i-1)r[1]=i;else rg.push([i,i])});
   const rtx=rg.map(r=>r[0]===r[1]?String(r[0]):r[0]+'–'+r[1]).join(', ');
@@ -719,13 +750,14 @@ function reviewHTML(){
   const cards=list.map(l=>`<div class="card rv"><div class="img"><img src="${l.dir}img/${l.cover2}.webp" alt=""></div>
 <div class="tx"><div class="zh" style="font-size:36px;line-height:1.2;font-weight:700">${esc(l.zh)}</div><div class="mute" style="font-size:16px;margin-top:6px">${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))} · ${esc(lvi(l))}</div>
 <p class="parts"><b>${esc(t('parts_line',{n:l.ex,p:l.parts.length}))}:</b> ${l.parts.map((n,i)=>esc(t('p'+(i+1)))+' '+n).join(' · ')}</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" href="#lesson-${l.id}-quiz">${esc(t('start_review'))}</a><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('view_vocab'))}</a></div></div></div>`).join('')||`<p class="unp">${esc(t('none_level'))}</p>`;
+<p class="prog" data-prog="${l.id}"></p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" data-qb="${l.id}" data-k="start_review" href="#lesson-${l.id}-quiz">${esc(t('start_review'))}</a><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('view_vocab'))}</a></div></div></div>`).join('')||`<p class="unp">${esc(t('none_level'))}</p>`;
   return `<section class="sec"><div class="crumb">${backBtn()}</div>
 <div class="ph"><h1>${esc(t('rv_a'))} <span class="it">${esc(t('rv_b'))}</span></h1></div>
 <div class="filters" id="rvf"><button data-f="all"${rvFilter==='all'?' class="on"':''}>${esc(t('all'))}</button>${LEVELS.map(lv=>`<button data-f="${lv.id}"${rvFilter===lv.id?' class="on"':''}>${lv.name}${lvLessons(lv.id).length?' · '+lvLessons(lv.id).length:''}</button>`).join('')}</div></section>
 <section class="sec" style="padding-top:20px">${cards}</section>`;
 }
-function bindReview(el){el.querySelector('#rvf').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;rvFilter=b.dataset.f;LS.set('rvf',rvFilter);const y=scrollY;el.innerHTML=reviewHTML();bindReview(el);scrollTo(0,y)}}
+function bindReview(el){el.querySelector('#rvf').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;rvFilter=b.dataset.f;LS.set('rvf',rvFilter);const y=scrollY;el.innerHTML=reviewHTML();bindReview(el);progSync(el);scrollTo(0,y)}}
 
 /* ---------- Kết quả làm bài: gửi vào Google Sheet, xem ở trang Danh sách (cần mã xem) ---------- */
 let CFG={};const cfgP=fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{CFG=j||{}}).catch(()=>{});
@@ -1019,7 +1051,7 @@ Reply ONLY with JSON in this exact shape:
     if(q.aud)h+=`<button class="aud" data-aud="${esc(q.aud)}">${esc(t('play'))}</button>`;
     h+=`</div>${q.say&&q.zh?`<button class="say" data-say="${esc(q.zh)}" aria-label="${esc(t('listen'))}">${ICON}</button>`:''}</div>`;
     if(q.wr)h+=`<textarea class="wri" data-i="${q.i}" rows="2" lang="zh" placeholder="${esc(t('wr_ph',{w:q.zh}))}">${pre==='q'?esc(Q.picks[q.i]||''):''}</textarea><div class="warn" hidden></div>`;
-    else h+=`<div class="opts">${q.opts.map((x,k)=>`<button class="opt" data-o="${esc(x.v)}"><span class="l">${Lt[k]}</span><span class="v${x.zh?' zs':''}">${esc(optLabel(q,x.v))}${x.py?`<span class="py">${esc(x.py)}</span>`:''}</span></button>`).join('')}</div>`;
+    else h+=`<div class="opts${q.opts.length>4?' o6':''}">${q.opts.map((x,k)=>`<button class="opt" data-o="${esc(x.v)}"><span class="l">${Lt[k]}</span><span class="v${x.zh?' zs':''}">${esc(optLabel(q,x.v))}${x.py?`<span class="py">${esc(x.py)}</span>`:''}</span></button>`).join('')}</div>`;
     return h+`<div class="exp" hidden></div></div>`;
   }
   function optLabel(q,v){if(q.part===1&&LANG==='en'){const x=q.opts.find(x=>x.v===v),w=x&&byZh[x.w];if(w&&w.en)return w.en}return v}
