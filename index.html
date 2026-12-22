@@ -213,6 +213,11 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 #qcount{background:none;border:0;min-height:44px;padding:0;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 #qcount::after{content:" ▾";color:var(--mute);font-size:12px}#qcount[aria-expanded=true]::after{content:" ▴"}
 #segs{flex:1;display:flex;gap:4px}
+/* Nút Phần trước / Phần tiếp trên thanh dính đầu trang; điện thoại: ‹ Phần 2/5 › */
+.tpb{flex:none;border:0;border-radius:var(--r1);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;min-height:40px;padding:0 14px;white-space:nowrap}
+@media(hover:hover){.tpb:hover:not(:disabled){background:var(--line)}}.tpb:disabled{opacity:.4;cursor:default}
+#tpInfo{display:none;font-size:14px;font-weight:600;white-space:nowrap}
+@media(max-width:700px){.qrow{gap:8px;justify-content:space-between}#segs{display:none}#tpInfo{display:block;flex:1;text-align:center}.tpb{width:40px;padding:0;font-size:18px}.tpb .tx{display:none}#qcount{font-size:14px}#btnSubmit{padding:0 12px;font-size:15px}}
 .seg{display:flex;align-items:center;background:none;border:0;padding:0;min-height:44px}
 .seg .sb{display:block;width:100%;height:6px;border-radius:3px;background:var(--line);overflow:hidden;transition:height .15s}
 .seg.on .sb{height:10px;border-radius:5px}
@@ -234,6 +239,10 @@ a.lvbig.open{background:var(--pri);color:#fff}a.lvbig.open .big,a.lvbig.open .ft
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
 .fc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--line)}
 .fc .w{font:500 28px/1.25 var(--zs);padding:10px 8px 12px;text-align:center}
+/* Bài chưa có ảnh: thẻ chữ lớn */
+.fc.nt .ff{min-height:212px;display:grid;place-items:center}.fc.nt .w{font-size:38px;padding:44px 8px 24px}
+.tile{width:100%;height:100%;display:grid;place-items:center;background:var(--pri);color:#fff;font:700 52px/1 var(--zh)}.rv .img .tile{position:absolute;top:0;left:0;font-size:120px}
+#pBody img[hidden]{display:none}
 .fc .w2{font:500 28px/1.2 var(--zs)}.fc .fb .py{color:var(--pri);font-size:16px;font-weight:500}.fc .vi{font-size:15px;line-height:1.4}
 .fc .pos{font-size:13px;color:var(--mute);margin-top:4px}
 .spk{position:absolute;top:8px;right:8px;z-index:2;width:40px;height:40px;border:0;border-radius:var(--r1);padding:0;background:var(--card);color:var(--pri);display:grid;place-items:center}
@@ -298,9 +307,17 @@ mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 .ln .lt{font-family:var(--zs);font-size:16px}.ln.k{background:var(--mark)}.ln.k .tm{color:var(--ink);font-weight:600}.ln .aud{grid-column:3}
 textarea.wri{width:calc(100% - 40px);margin-top:12px;border:0;border-radius:var(--r1);padding:12px;font:17px/1.5 var(--zs);background:var(--card);resize:vertical;display:block}
 textarea.wri:focus{outline:2px solid var(--pri);outline-offset:0}
+/* Viết câu: ảnh bên trái, phần viết bên phải; điện thoại: ô viết nằm dưới, rộng hết màn hình */
+.q.qw{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto minmax(96px,1fr) auto auto;column-gap:24px;padding:0;margin:0 0 28px}
+.q.qw .cx,.q.qw .ask{display:none}
+.q.qw .qimg{grid-column:1;grid-row:1/5;align-self:start;max-width:none;aspect-ratio:3/2;margin:0}
+.q.qw .qh,.q.qw .wri,.q.qw .warn,.q.qw .exp{grid-column:2;margin-left:0}
+.q.qw .qh{grid-row:1}.q.qw .stem{padding-top:0}.q.qw .qn{min-width:0;padding-top:12px}
+.q.qw textarea.wri{grid-row:2;width:100%;height:calc(100% - 12px);min-height:96px;resize:none}.q.qw .warn{grid-row:3}.q.qw .exp{grid-row:4}
+@media(max-width:640px){.q.qw{grid-template-columns:minmax(0,46%) minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:14px}
+.q.qw .qimg{grid-row:1}.q.qw .qh{align-self:center}.q.qw .wri,.q.qw .warn,.q.qw .exp{grid-column:1/-1}.q.qw textarea.wri{height:auto;min-height:84px}}
 .warn{color:var(--pri);font-size:13px;margin-top:4px}
 @media(max-width:560px){.opts{grid-template-columns:1fr}.opts.o6{grid-template-columns:repeat(2,minmax(0,1fr))}.opts,.q .exp,.q textarea.wri,.q .warn{margin-left:0}textarea.wri{width:100%}}
-.pnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:12px}
 .rt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:8px 0 22px;padding:14px 16px}
 .rt .meter{flex:1 1 140px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.rt .meter span{display:block;height:100%;background:var(--ok)}
 /* Hiệu ứng */
@@ -459,6 +476,10 @@ const LEVELS=[
   {id:'hsk6',zh:'六',name:'HSK6'}
 ];
 const LESSONS=[
+  {id:'hsk4-1',level:'hsk4',n:1,zh:'我们来中国学习了',short:'我们来中国学习了',vi:'Chúng tôi đã đến Trung Quốc học tập',en:'We’ve come to study in China',dir:'lessons/hsk4-1/',tile:'学',say:1,words:40,grammar:4,ex:32,parts:[8,24]},
+  {id:'hsk4-2',level:'hsk4',n:2,zh:'租到了合适的房子',short:'租到了合适的房子',vi:'Đã thuê được căn nhà phù hợp',en:'We found the right place to rent',dir:'lessons/hsk4-2/',tile:'租',say:1,words:38,grammar:4,ex:32,parts:[8,24]},
+  {id:'hsk4-3',level:'hsk4',n:3,zh:'手机扫一下',short:'手机扫一下',vi:'Quét mã bằng điện thoại',en:'Just scan it with your phone',dir:'lessons/hsk4-3/',tile:'扫',say:1,words:23,grammar:3,ex:38,parts:[8,16,0,14]},
+  {id:'hsk4-4',level:'hsk4',n:4,zh:'很高兴能帮到你',short:'很高兴能帮到你',vi:'Rất vui vì giúp được bạn',en:'Glad I could help',dir:'lessons/hsk4-4/',cover:'huxiang',cover2:'goumai',cover3:'chengke',say:1,words:36,grammar:4,ex:48,parts:[8,12,16,12]},
   {id:'hsk4-5',level:'hsk4',n:5,zh:'“不怕辣”和“怕不辣”',short:'不怕辣和怕不辣',vi:'Không sợ cay và sợ không cay',en:'Not afraid of spicy food vs. afraid it isn’t spicy',dir:'lessons/hsk4-5/',cover:'laziji',cover2:'shuizhuyu',cover3:'jucan',say:1,words:41,grammar:3,ex:51,parts:[8,12,16,10,5]},
   {id:'hsk4-6',level:'hsk4',n:6,zh:'我陪你去看病',short:'我陪你去看病',vi:'Mình sẽ đưa bạn đi khám bệnh',en:'I’ll go to the doctor with you',dir:'lessons/hsk4-6/',cover:'kesou',cover2:'guahao',cover3:'dazhen',say:1,words:36,grammar:4,ex:56,parts:[8,13,16,14,5]},
   {id:'hsk4-7',level:'hsk4',n:7,zh:'在工作中学习',short:'在工作中学习',vi:'Học hỏi trong công việc',en:'Learning on the job',dir:'lessons/hsk4-7/',cover:'jilei',cover2:'shengyi',cover3:'tan',say:1,words:37,grammar:4,ex:56,parts:[8,13,16,14,5]}
@@ -559,7 +580,7 @@ const markEv=(s,ev)=>ev&&ev.length?esc(s).replace(new RegExp(ev.map(x=>reEsc(esc
 const fmt=s=>{s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg>';
 const tr=(o,k)=>LANG==='en'&&o&&o[k+'_en']?o[k+'_en']:(o?o[k]:'');
-const POS={'danh từ':['noun','名词'],'phó từ':['adverb','副词'],'tính từ':['adjective','形容词'],'động từ':['verb','动词'],'lượng từ':['measure word','量词'],'danh từ riêng':['proper noun','专有名词'],'đại từ':['pronoun','代词'],'giới từ':['preposition','介词']};
+const POS={'danh từ':['noun','名词'],'phó từ':['adverb','副词'],'tính từ':['adjective','形容词'],'động từ':['verb','动词'],'lượng từ':['measure word','量词'],'danh từ riêng':['proper noun','专有名词'],'đại từ':['pronoun','代词'],'giới từ':['preposition','介词'],'liên từ':['conjunction','连词'],'trợ từ':['particle','助词'],'thán từ':['interjection','叹词']};
 const posTr=s=>LANG==='vi'?s:String(s||'').split(',').map(x=>{x=x.trim();const m=POS[x];return m?(LANG==='en'?m[0]:m[1]):x}).join(LANG==='zh'?'、':', ');
 const meanOf=w=>LANG==='en'&&w.en?w.en:w.vi;
 /* Nét chữ số 一–六 (dữ liệu nét: Make Me a Hanzi / hanzi-writer-data, giấy phép Arphic) */
@@ -791,9 +812,10 @@ function progSync(el){
   el.querySelectorAll('[data-qb]').forEach(x=>{const s=progOf(x.dataset.qb).st;x.textContent=t(s==='doing'?'pr_go':s==='done'?'pr_see':x.dataset.k)})}
 
 /* ---------- Trang danh sách bài của một trình độ ---------- */
+const tileHTML=l=>`<div class="tile" lang="zh" aria-hidden="true">${esc(l.tile||'')}</div>`;
 function levelHTML(id){
   const lv=levelById(id),ls=lvLessons(id),max=Math.max(lv.slots||0,...ls.map(l=>l.n));
-  const rows=ls.map(l=>`<div class="lsr"><div class="th"><img src="${l.dir}img/${l.cover}.webp" alt=""></div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub">${esc(lvi(l))} · ${esc(t('n_words',{n:l.words}))} · ${esc(t('n_gram',{n:l.grammar}))} · ${esc(t('n_ex',{n:l.ex}))}</div><div class="prog" data-prog="${l.id}"></div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" data-qb="${l.id}" data-k="btn_review" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
+  const rows=ls.map(l=>`<div class="lsr"><div class="th">${l.cover?`<img src="${l.dir}img/${l.cover}.webp" alt="">`:tileHTML(l)}</div><div class="tx"><div class="t"><span class="lb">${esc(t('lesson_n',{n:l.n}))}</span>${esc(l.zh)}</div><div class="sub">${esc(lvi(l))} · ${esc(t('n_words',{n:l.words}))} · ${esc(t('n_gram',{n:l.grammar}))} · ${esc(t('n_ex',{n:l.ex}))}</div><div class="prog" data-prog="${l.id}"></div></div><div class="acts"><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('btn_lecture'))}</a><a class="btn" data-qb="${l.id}" data-k="btn_review" href="#lesson-${l.id}-quiz">${esc(t('btn_review'))}</a></div></div>`).join('');
   const miss=[];for(let i=1;i<=max;i++)if(!ls.some(l=>l.n===i))miss.push(i);
   const rg=[];miss.forEach(i=>{const r=rg[rg.length-1];if(r&&r[1]===i-1)r[1]=i;else rg.push([i,i])});
   const rtx=rg.map(r=>r[0]===r[1]?String(r[0]):r[0]+'–'+r[1]).join(', ');
@@ -806,9 +828,9 @@ function levelHTML(id){
 let rvFilter=LS.get('rvf','all');
 function reviewHTML(){
   const list=LESSONS.filter(l=>rvFilter==='all'||l.level===rvFilter).sort((a,b)=>b.level.localeCompare(a.level)||b.n-a.n);
-  const cards=list.map(l=>`<div class="card rv"><div class="img"><img src="${l.dir}img/${l.cover2}.webp" alt=""></div>
+  const cards=list.map(l=>`<div class="card rv"><div class="img">${l.cover2?`<img src="${l.dir}img/${l.cover2}.webp" alt="">`:tileHTML(l)}</div>
 <div class="tx"><div class="zh" style="font-size:36px;line-height:1.2;font-weight:700">${esc(l.zh)}</div><div class="mute" style="font-size:16px;margin-top:6px">${levelById(l.level).name} · ${esc(t('lesson_n',{n:l.n}))} · ${esc(lvi(l))}</div>
-<p class="parts"><b>${esc(t('parts_line',{n:l.ex,p:l.parts.length}))}:</b> ${l.parts.map((n,i)=>esc(t('p'+(i+1)))+' '+n).join(' · ')}</p>
+<p class="parts"><b>${esc(t('parts_line',{n:l.ex,p:l.parts.filter(Boolean).length}))}:</b> ${l.parts.map((n,i)=>n?esc(t('p'+(i+1)))+' '+n:'').filter(Boolean).join(' · ')}</p>
 <p class="prog" data-prog="${l.id}"></p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn" data-qb="${l.id}" data-k="start_review" href="#lesson-${l.id}-quiz">${esc(t('start_review'))}</a><a class="btn ghost" href="#lesson-${l.id}-vocab">${esc(t('view_vocab'))}</a></div></div></div>`).join('')||`<p class="unp">${esc(t('none_level'))}</p>`;
   return `<section class="sec"><div class="crumb">${backBtn()}</div>
@@ -965,7 +987,7 @@ document.addEventListener('click',e=>{
 
 /* ---------- Xem từng từ, hộp xác nhận ---------- */
 let pi=0,pl=[];
-function pShow(){const w=pl[pi];$('#pres').classList.remove('open');$('#pImg').src=L.meta.dir+'img/'+w.img+'.webp';$('#pZh').textContent=w.zh;$('#pSpk').dataset.say=w.zh;speak(w.zh);$('#pPy').textContent=w.py;$('#pVi').textContent=meanOf(w);$('#pIdx').textContent=`${pi+1} / ${pl.length}`}
+function pShow(){const w=pl[pi];$('#pres').classList.remove('open');{const im=$('#pImg');im.hidden=!!L.meta.tile;if(L.meta.tile)im.removeAttribute('src');else im.src=L.meta.dir+'img/'+w.img+'.webp'}$('#pZh').textContent=w.zh;$('#pSpk').dataset.say=w.zh;speak(w.zh);$('#pPy').textContent=w.py;$('#pVi').textContent=meanOf(w);$('#pIdx').textContent=`${pi+1} / ${pl.length}`}
 function pGo(d){pi=(pi+d+pl.length)%pl.length;pShow()}
 function pClose(){$('#pres').hidden=true;document.body.style.overflow=''}
 $('#pX').onclick=pClose;$('#pPrev').onclick=()=>pGo(-1);$('#pNext').onclick=()=>pGo(1);$('#pSay').onclick=()=>speak(pl[pi].zh);
@@ -1008,6 +1030,7 @@ function makeLesson(meta,D){
   const VOCAB=D.groups.flatMap(g=>g.words),byZh=Object.fromEntries(VOCAB.map(w=>[w.zh,w])),Lt='ABCDEF';
   if(meta.say)VOCAB.forEach(w=>{SAYF[w.zh]=meta.dir+'say/'+w.img+'.mp3'});
   const o={id:meta.id,meta,tab:S.get('tab','vocab'),QP:S.get('qpage',1),gi:S.get('gi',0)};
+  const PG=[1,2,3,4,5].filter(p=>p===1||D.q.some(d=>(d.wr?5:d.part)===p)),pno=p=>PG.indexOf(p)+1;if(!PG.includes(o.QP))o.QP=1;
   o.skey=()=>'L:'+o.id+':'+o.tab+(o.tab==='quiz'?':'+o.QP:'');
   function buildQ(){
     const pool=VOCAB.filter(w=>w.pos!=='danh từ riêng'&&!(D.nopool||[]).includes(w.zh)),cl=D.clash||{};
@@ -1023,12 +1046,12 @@ function makeLesson(meta,D){
   o.build=(app)=>{
     app.innerHTML=`<div class="lbar" id="lbar"><div class="lw">
 <div class="lrow">${backBtn()}<nav class="ltabs" id="ltabs">${['vocab','gram','quiz','wrong'].map(k=>`<button data-t="${k}">${esc(t('tab_'+k))}${k==='wrong'?'<b id="revN"></b>':''}</button>`).join('')}</nav></div></div>
-<div class="qbar" id="qbar" hidden><div class="lw"><div class="qrow"><button id="qcount" aria-expanded="false"></button><div id="segs"></div><button class="btn" id="btnSubmit" style="min-height:40px"></button></div><div id="qnav" hidden></div></div></div></div>
+<div class="qbar" id="qbar" hidden><div class="lw"><div class="qrow"><button id="qcount" aria-expanded="false"></button><button class="tpb" id="tpPrev"></button><span id="tpInfo"></span><div id="segs"></div><button class="tpb" id="tpNext"></button><button class="btn" id="btnSubmit" style="min-height:40px"></button></div><div id="qnav" hidden></div></div></div></div>
 <div class="lw">
 <div class="lhead"><div><h1>${esc(meta.zh)}</h1><p>${levelById(meta.level).name} · ${esc(t('lesson_n',{n:meta.n}))} · ${esc(lvi(meta))}</p></div><button class="sw" id="pyTog" aria-pressed="true" aria-label="Pinyin" title="Pinyin"><i></i><span>Pinyin</span></button></div>
 <section class="lsec" id="vVocab" hidden><div class="chips" id="chips"></div><div class="vtools"><span class="mute" id="vCount"></span><button class="btn ghost" id="btnPres">${esc(t('one_by_one'))}</button></div><div class="cards" id="cards"></div></section>
 <section class="lsec" id="vGram" hidden><div id="gram"></div></section>
-<section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="wrBoard"></div><div id="pages"></div><div class="pnav"><button class="btn ghost" id="pgPrev"></button><span class="mute" id="pgInfo"></span><button class="btn" id="pgNext"></button></div></section>
+<section class="lsec" id="vQuiz" hidden><div id="result"></div><div id="wrBoard"></div><div id="pages"></div></section>
 <section class="lsec" id="vWrong" hidden><p class="mute" style="margin:6px 0 0" id="revSub"></p><div id="revTop"></div><div id="rev"></div></section>
 </div>`;
     $('#pX').textContent=t('close');$('#pPrev').textContent=t('prev');$('#pNext').textContent=t('next');$('#pSay').innerHTML=ICON+' '+esc(t('listen'));$('#pSpk').setAttribute('aria-label',t('listen'));$('#pHint').textContent=t('p_hint');
@@ -1058,7 +1081,7 @@ function makeLesson(meta,D){
     o.gi=i;S.set('gi',i);o.curList=i<0?VOCAB:D.groups[i].words;
     $$('#chips button').forEach((b,k)=>b.classList.toggle('on',i<0?k===D.groups.length:k===i));
     $('#vCount').textContent=t('n_w',{n:o.curList.length})+' · '+t('tap_hint');
-    $('#cards').innerHTML=o.curList.map(w=>`<div class="fc" tabindex="0" role="button" aria-label="${esc(w.zh)}"><div class="fin"><div class="ff"><button class="spk" data-say="${esc(w.zh)}" aria-label="${esc(t('listen'))}">${ICON}</button><img src="${meta.dir}img/${esc(w.img)}.webp" alt="" loading="lazy"><div class="w">${esc(w.zh)}</div></div><div class="fb"><div class="w2">${esc(w.zh)}</div><div class="py">${esc(w.py)}</div><div class="vi">${esc(meanOf(w))}</div><span class="pos">${esc(posTr(w.pos))}</span></div></div></div>`).join('');
+    $('#cards').innerHTML=o.curList.map(w=>`<div class="fc${meta.tile?' nt':''}" tabindex="0" role="button" aria-label="${esc(w.zh)}"><div class="fin"><div class="ff"><button class="spk" data-say="${esc(w.zh)}" aria-label="${esc(t('listen'))}">${ICON}</button>${meta.tile?'':`<img src="${meta.dir}img/${esc(w.img)}.webp" alt="" loading="lazy">`}<div class="w">${esc(w.zh)}</div></div><div class="fb"><div class="w2">${esc(w.zh)}</div><div class="py">${esc(w.py)}</div><div class="vi">${esc(meanOf(w))}</div><span class="pos">${esc(posTr(w.pos))}</span></div></div></div>`).join('');
   }
   /* Ngữ pháp */
   function renderGram(){if(!$('#gram').dataset.b){$('#gram').dataset.b=1;$('#gram').addEventListener('click',e=>{const b=e.target.closest('[data-chk]');if(b)tryCheck(+b.dataset.chk,b)});
@@ -1102,7 +1125,7 @@ Reply ONLY with JSON in this exact shape:
   function ctxHTML(q,mark){if(!q.ctx)return '';const body=mark?markEv(q.ctx,q.ev):esc(q.ctx),py=q.ctxpy?`<div class="py">${esc(q.ctxpy)}</div>`:'';
     return q.ctxInh?`<details class="ctx"${mark?' open':''}><summary>${esc(t('ctx_same'))}</summary>${body}${py}</details>`:`<div class="ctx">${body}${py}</div>`}
   function qHTML(q,pre){
-    let h=`<div class="q" id="${pre}${q.i}" data-i="${q.i}">`;
+    let h=`<div class="q${q.wr&&q.img?' qw':''}" id="${pre}${q.i}" data-i="${q.i}">`;
     if(q.img)h+=`<img class="qimg" src="${meta.dir}img/${esc(q.img)}.webp" alt="" loading="lazy">`;
     h+=`<div class="cx">${ctxHTML(q,false)}</div><div class="qh"><span class="qn">${q.i+1}</span><div class="stem">`;
     if(q.zh)h+=`<div class="z${q.big?' big':''}">${blanks(q.zh)}</div>${q.py?`<div class="py">${blanks(q.py)}</div>`:''}`;
@@ -1125,22 +1148,22 @@ Reply ONLY with JSON in this exact shape:
   function renderQuiz(){
     const qs=Q.qs,pages={1:'',2:'',3:'',4:'',5:''};
     qs.forEach(q=>{const p=q.pg;
-      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:p}))} · ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))} · ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${meta.dir}audio.mp3"></audio></div>`}
+      if(!pages[p]){pages[p]=`<div class="pgh"><h3>${esc(t('part_n',{n:pno(p)}))} · ${esc(t('p'+p))}</h3><p>${esc(t('p'+p+'d'))} · ${esc(t('q_n',{n:qs.filter(x=>x.pg===p).length}))}</p></div>`;if(p===3)pages[p]+=`<div class="box">${esc(t('full_audio'))}<audio controls preload="none" src="${meta.dir}audio.mp3"></audio></div>`}
       if(q.bank&&!(qs[q.i-1]||{}).bank)pages[p]+=`<div class="box">${esc(t('bank_box'))} <span class="zs">${q.opts.map(x=>esc(x.v)).join(' · ')}</span></div>`;
       if(q.wr&&!(qs[q.i-1]||{}).wr)pages[p]+=`<div class="box">${esc(t('wr_box'))}</div>`;
       pages[p]+=qHTML(q,'q')});
-    $('#pages').innerHTML=[1,2,3,4,5].map(p=>`<div class="pg" data-pg="${p}"${p===o.QP?'':' hidden'}>${pages[p]}</div>`).join('');
+    $('#pages').innerHTML=PG.map(p=>`<div class="pg" data-pg="${p}"${p===o.QP?'':' hidden'}>${pages[p]}</div>`).join('');
     qs.forEach(q=>{if(!q.wr&&Q.picks[q.i]!=null)$$(`#q${q.i} .opt`).forEach(b=>b.classList.toggle('sel',b.dataset.o===Q.picks[q.i]))});
     if(Q.submitted)paint();else $('#result').innerHTML='';
     loadBoard(meta,$('#wrBoard'));
     upd();
   }
   function steps(){
-    $('#pgPrev').textContent=t('prev_part');$('#pgPrev').style.visibility=o.QP===1?'hidden':'';
-    $('#pgNext').textContent=o.QP===5?(Q.submitted?t('redo_all'):t('submit')):t('next_part');$('#pgInfo').textContent=t('part_of',{a:o.QP,b:5});
-    $('#segs').innerHTML=[1,2,3,4,5].map(p=>{const qs=Q.qs.filter(q=>q.pg===p);let f,c='';
+    const tp=(id,k,off)=>{const b=$(id),s=t(k).replace(/[←→]/g,'').trim();b.innerHTML=k==='prev_part'?`← <span class="tx">${esc(s)}</span>`:`<span class="tx">${esc(s)}</span> →`;b.setAttribute('aria-label',s);b.disabled=off};
+    tp('#tpPrev','prev_part',o.QP===1);tp('#tpNext','next_part',o.QP===PG[PG.length-1]);$('#tpInfo').textContent=t('part_of',{a:pno(o.QP),b:PG.length});
+    $('#segs').innerHTML=PG.map(p=>{const qs=Q.qs.filter(q=>q.pg===p);let f,c='';
       if(Q.submitted){const g=qs.filter(q=>!q.wr);f=g.length?g.filter(q=>Q.picks[q.i]===q.ans).length/g.length:1;c=' sub'}else f=qs.filter(q=>Q.picks[q.i]!=null).length/qs.length;
-      return `<button class="seg${p===o.QP?' on':''}${c}" data-pg="${p}" style="flex:${qs.length}" title="${esc(t('part_n',{n:p})+' · '+t('p'+p))}"><span class="sb"><i style="width:${f*100}%"></i></span></button>`}).join('');
+      return `<button class="seg${p===o.QP?' on':''}${c}" data-pg="${p}" style="flex:${qs.length}" title="${esc(t('part_n',{n:pno(p)})+' · '+t('p'+p))}"><span class="sb"><i style="width:${f*100}%"></i></span></button>`}).join('');
   }
   function goPage(p,keep){
     if(p===o.QP&&keep)return;SCR[o.skey()]=scrollY;o.QP=p;S.set('qpage',p);
@@ -1157,8 +1180,8 @@ Reply ONLY with JSON in this exact shape:
   function nav(){$('#qnav').innerHTML=Q.qs.map(q=>{let c='';if(Q.submitted)c=q.wr?'done':(Q.picks[q.i]===q.ans?'ok':'bad');else if(Q.picks[q.i]!=null)c='done';return `<button class="${c}" data-go="${q.i}">${q.i+1}</button>`}).join('')}
   function bindQuiz(){
     $('#segs').onclick=e=>{const b=e.target.closest('[data-pg]');if(b)goPage(+b.dataset.pg)};
-    $('#pgPrev').onclick=()=>{if(o.QP>1){SCR['L:'+o.id+':quiz:'+(o.QP-1)]=null;goPage(o.QP-1)}};
-    $('#pgNext').onclick=()=>{if(o.QP<5){SCR['L:'+o.id+':quiz:'+(o.QP+1)]=null;goPage(o.QP+1)}else trySubmit()};
+    const go=d=>{const p=PG[PG.indexOf(o.QP)+d];if(!p)return;SCR['L:'+o.id+':quiz:'+p]=null;goPage(p)};
+    $('#tpPrev').onclick=()=>go(-1);$('#tpNext').onclick=()=>go(1);
     $('#btnSubmit').onclick=trySubmit;
     $('#qcount').onclick=()=>{const op=$('#qnav').hidden;$('#qnav').hidden=!op;$('#qcount').setAttribute('aria-expanded',op);if(op)nav()};
     $('#qnav').onclick=e=>{const b=e.target.closest('[data-go]');if(!b)return;$('#qnav').hidden=true;$('#qcount').setAttribute('aria-expanded','false');jump(+b.dataset.go)};
@@ -1192,7 +1215,7 @@ Reply ONLY with JSON in this exact shape:
       box.querySelectorAll('.opt').forEach(b=>{b.classList.remove('sel');if(b.dataset.o===q.ans)b.classList.add('right');else if(b.dataset.o===pick)b.classList.add('wrong')});
       if(!ok){ex.hidden=false;ex.className='exp';ex.innerHTML=expWrong(q,pick);if(q.ev)box.querySelector('.cx').innerHTML=ctxHTML(q,true)}});
     const r=Q.res,nw=r.total-r.correct;
-    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(' · ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
+    $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${[1,2,3,4].filter(p=>r.per[p][1]).map(p=>`${esc(t('p'+p))} ${r.per[p][0]}/${r.per[p][1]}`).join(' · ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
     const g=$('#goWrong');if(g)g.onclick=()=>{SCR[o.skey()]=scrollY;showTab('wrong')};
     if(fx&&!RM.matches){const rc=$('#result .res');animIn(rc);const big=$('#result .big');const tgt=r.score,t0=performance.now(),D=1100;
       const tick=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);big.firstChild.nodeValue=(tgt*e).toFixed(1);if(k<1)requestAnimationFrame(tick);else if(tgt>=8)confetti()};
