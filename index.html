@@ -2199,7 +2199,7 @@ const oh=o=>!o?'':o[3]?rub(o[3]):esc(o[1]),PICK={pic:1,p3:1,picr:1},ghiCau=k=>k=
 async function openExam(id,el){
   const m=examById(id),wait=(k,c)=>{el.innerHTML=`<div style="padding:80px 32px;min-height:70vh;color:var(--${c})">${esc(t(k))}</div>`};
   if(!XD[id]){wait('loading_lesson','mute');
-    try{const r=await fetch(m.dir+'data.json');if(!r.ok)throw 0;const D=await r.json();
+    try{const r=await fetch(m.dir+'data.json');if(!r.ok)throw 0;const D=await r.json();if(D.imf)D.im=await fetch(m.dir+'im.json').then(x=>x.json()).catch(()=>({})); /* bản xem thử gói tranh vào một tệp */
       XS.forEach(s=>D.p[s].forEach(p=>{p.s=s;p.g.forEach(g=>g.q.forEach(n=>{const q=D.q[n]=D.q[n]||{};q.k=p.k;q.g=g;q.s=s}))}));XD[id]=D}catch(e){wait('load_err','bad');return}
     if(parse(location.hash).id!==id)return}
   const D=XD[id],Q=D.q,st=exLoad(id),save=()=>LS.set(id+':bai',st),$$e=s=>[...el.querySelectorAll(s)],$e=s=>el.querySelector(s);
@@ -2223,7 +2223,7 @@ async function openExam(id,el){
 
   /* ----- Các mảnh dùng chung ----- */
   /* mỗi tranh có 2 cỡ: bản nhỏ khớp đúng từng điểm ảnh của màn hình nên không bị trình duyệt co giãn làm mờ, bản to để phóng */
-  const img=(f,alt,c,tinh)=>{const u=m.dir+f[0],w=f[3],h=f[4];return `<img class="${c||''}" src="${esc(u)}" ${f[5]?`srcset="${esc(u.replace('.webp','-s.webp'))} ${w*1.5}w, ${esc(u)} ${f[1]}w" sizes="${w}px"`:''} width="${w}" height="${h}" alt="${esc(alt||'')}" loading="lazy" decoding="async"${tinh?'':` data-zoom="${f[1]},${f[2]}" tabindex="0" role="button" title="${esc(t('xe_zoom'))}"`}>`};
+  const img=(f,alt,c,tinh)=>{const ng=n=>D.im&&D.im[n]||m.dir+n,u=ng(f[0]),w=f[3],h=f[4];return `<img class="${c||''}" src="${esc(u)}" ${f[5]?`srcset="${esc(ng(f[0].replace('.webp','-s.webp')))} ${w*1.5}w, ${esc(u)} ${f[1]}w" sizes="${w}px"`:''} width="${w}" height="${h}" alt="${esc(alt||'')}" loading="lazy" decoding="async"${tinh?'':` data-zoom="${f[1]},${f[2]}" tabindex="0" role="button" title="${esc(t('xe_zoom'))}"`}>`};
   const opt=(n,o,c)=>`<button class="opt${c||''}${st.a[n]===o[0]?' sel':''}" type="button" data-n="${n}" data-l="${o[0]}" aria-pressed="${st.a[n]===o[0]}"${c===' pl s'?` aria-label="${n}: ${o[0]}"`:''}><span class="l">${o[0]}</span>${c===' pl s'?'':`<span class="v zs" lang="zh-CN">${oh(o)}</span>`}</button>`;
   const len=n=>Math.max(...ol(n).map(o=>o[3]?Math.max(o[1].length,Math.ceil(o[2].length/2.7)):o[1].length)),four=n=>`<div class="opts xo${Q[n].o.length===3?' c3':''}${(k=>(len(n)>(D.rb?2:3)?' tr3':'')+(len(n)>k+(k>4?2:1)?' dai dai2':len(n)>k?' dai':''))(Q[n].o.length===3?4:7)}">${Q[n].o.map(o=>opt(n,o)).join('')}</div>`;
   const xpl=n=>'xpl n'+ol(n).length,words=n=>`<div class="${xpl(n)} w${Math.min(3,Math.max(2,len(n)))}">${ol(n).map(o=>opt(n,o,' pl')).join('')}</div>`;
