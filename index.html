@@ -893,6 +893,20 @@ tr.onr{scroll-margin-top:calc(var(--hh,0px) + 12px)}tr.onr.dgm td{border-bottom-
 @media(max-width:350px){.volb button{font-size:14.5px;gap:5px;padding:0 4px}.volb small{font-size:13px}.volb .lk{display:none}}
 .lang button{white-space:nowrap}@media(max-width:430px){html:lang(en) .nav{font-size:13.5px;gap:10px}}
 @media(max-width:345px){html:lang(en) .top{padding-left:10px;padding-right:10px}html:lang(en) .logo .zh{font-size:17px}html:lang(en) .nav{font-size:12px;gap:7px}html:lang(en) .ltabs{gap:8px;font-size:13.5px}}
+
+/* ---------- HSK 1, 2: pinyin trên đầu chữ, chọn tranh, chọn bộ phận chữ ---------- */
+@media(min-width:1000px){.xlx{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hzr{line-height:2.3}.hzr ruby{ruby-align:center}.hzr rt{font:400 14px/1.2 var(--ui);color:var(--mute);padding:0 3px;user-select:none;-webkit-user-select:none}.opt.sel .hzr rt{color:inherit}.xrg{white-space:nowrap}
+.rb .opt:not(.s):not(.bp){align-items:flex-end;padding-top:6px;padding-bottom:7px}.rb .bcg .opt:not(.s):not(.bp){align-items:center;padding:6px 14px 6px 12px}.rb .opt .v .hzr{display:block;line-height:1.35;padding-top:18px}.rb .opt .l{line-height:27px!important;margin:0}
+.rb .opt.pl:not(.s){padding-left:10px;padding-right:9px;gap:5px}.rb .opt.pl:not(.s) .l{width:auto}.xeo img{max-height:150px}
+.xtx .hzr{line-height:2.45}.xls .hzr{line-height:2.2}.xls:has(.hzr) b{line-height:52px}.xex .hzr{line-height:2.2}.xeo .hzr rt{color:inherit}.xex b.ok{color:var(--ok);padding:0 .3em}
+.x3{max-width:812px}.x3 .bpo{margin:0}.x3 .opt.bp img{display:block;width:100%;height:clamp(84px,13vw,148px);object-fit:contain;background:#fff;pointer-events:none}.x3 .xq{padding:16px 0}
+.xe3{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}.xe3 figure{margin:0;padding:5px 5px 0;text-align:center}.xe3 img{width:auto;height:96px;max-width:150px;object-fit:contain;background:#fff}.xe3 figcaption{font:700 15px/28px var(--ui)}.xe3 .ok{box-shadow:0 0 0 2px var(--ok)}.xe3 .ok figcaption{color:var(--ok)}.xe3 .ok figcaption::before{content:'✓ '}
+.xe2{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.xcp{display:grid;grid-template-columns:184px minmax(0,1fr);gap:10px 36px;align-items:center}.xcp .bcg{margin:0}.xpg .xcp .opt .l{line-height:1.2}
+.xpo.x3p{grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px}.xpo.x3p img{height:clamp(92px,12vw,140px)}
+.xrc .bwz{margin:6px 0 4px}.xch .xci{vertical-align:baseline}
+@media(min-width:960px){.rb .xb1{grid-template-columns:46px minmax(0,1fr) 560px}}
+@media(max-width:600px){.x3 .opts.bpo.n3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.x3 .opt.bp{padding:4px 4px 0}.x3 .opt.bp img{height:23vw}.xcp{grid-template-columns:minmax(0,1fr)}.xpo.x3p img{height:24vw}.xe3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.xe3 img{display:block;width:100%;height:74px;max-width:none}.xcp .bcg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rb .bcg .opt:not(.s):not(.bp){padding:6px 8px}}
 </style>
 </head>
 <body>
@@ -963,8 +977,11 @@ const LEVELS=[
 const HSK30={hsk1:{m:40,p:[[20,12],[20,20]]},hsk2:{m:60,p:[[25,17],[25,25],[10,10]]},hsk3:{m:83,p:[[30,23],[30,30],[10,20]]},hsk4:{m:85,p:[[32,20],[32,30],[6,25]]},hsk5:{m:110,p:[[35,25],[35,35],[2,40]]},hsk6:{m:125,p:[[40,30],[40,40],[2,45]]}};
 /* Đề thi thử: mỗi đề 1 dòng và 1 thư mục exams/<id>/. Trình độ nào có đề thì tự mở, chưa có thì khóa */
 const EXAMS=[
+  {id:'thi-hsk1-1',level:'hsk1',n:1,dir:'exams/thi-hsk1-1/'},
+  {id:'thi-hsk2-1',level:'hsk2',n:1,dir:'exams/thi-hsk2-1/'},
   {id:'thi-hsk3-1',level:'hsk3',n:1,dir:'exams/thi-hsk3-1/'},
   {id:'thi-hsk3-2',level:'hsk3',n:2,dir:'exams/thi-hsk3-2/'},
+  {id:'thi-hsk3-3',level:'hsk3',n:3,dir:'exams/thi-hsk3-3/'},
   {id:'thi-hsk4-3',level:'hsk4',n:1,dir:'exams/thi-hsk4-3/'},
   {id:'thi-hsk4-4',level:'hsk4',n:2,dir:'exams/thi-hsk4-4/'},
   {id:'thi-hsk5-1',level:'hsk5',n:1,dir:'exams/thi-hsk5-1/'},
@@ -1167,6 +1184,7 @@ Object.assign(T.zh,{"bt_ng": "听力", "bt_doc": "阅读", "bt_viet": "书写", 
 Object.assign(T.vi,{"vol_bar": "Chọn quyển", "vol_r": "Bài {a}–{b}", "vol_s": "{n} bài, {w} từ vựng", "vol_x": "{n} bài có bài tập", "vol_0": "Chưa có bài tập", "ls_book4": "Từ vựng, bài khóa, ngữ pháp theo sách {b}, tiếng đọc là băng gốc của sách."});
 Object.assign(T.en,{"vol_bar": "Choose a book", "vol_r": "Lessons {a}–{b}", "vol_s": "{n} lessons, {w} words", "vol_x": "{n} lessons with exercises", "vol_0": "No exercises yet", "ls_book4": "Vocabulary, texts and grammar from the textbook {b}, with its original recordings.", "tx_all": "Play all", "one_by_one": "One at a time"});
 Object.assign(T.zh,{"vol_bar": "选择上册或下册", "vol_r": "第{a}–{b}课", "vol_s": "{n} 课，{w} 个生词", "vol_x": "{n} 课有练习", "vol_0": "还没有练习", "ls_book4": "生词、课文和语法来自教材《{b}》，录音是教材原声。"});
+Object.assign(T.vi,{"xk_p3": "Chọn 1 trong 3 tranh", "xk_p3_d": "Nghe câu ngắn rồi chọn tranh đúng.", "xk_qa": "Nghe câu hỏi", "xk_qa_d": "Nghe câu hỏi rồi chọn câu trả lời đúng.", "xk_sen": "Nghe câu", "xk_sen_d": "Nghe câu và câu hỏi rồi chọn đáp án đúng.", "xk_picr": "Đọc câu chọn tranh", "xk_picr_d": "Đọc câu rồi chọn tranh phù hợp.", "xk_rep": "Ghép hỏi đáp", "xk_rep_d": "Chọn câu trả lời cho từng câu.", "xk_comp": "Chọn bộ phận chữ", "xk_comp_d": "Chọn bộ phận còn thiếu để thành chữ đúng.", "xe_pas": "Đạt khi điểm trung bình các phần từ 60 trở lên. Từ HSK 3, phần viết chưa tính vì cần cô chấm.", "xe_pas1": "Đạt khi điểm nghe và đọc trung bình từ 60 trở lên.", "xe_pas2": "Đạt khi điểm nghe, đọc và viết trung bình từ 60 trở lên.", "xe_pas3": "Đạt khi điểm nghe và đọc trung bình từ 60 trở lên. Phần viết chưa tính vì cần cô chấm.", "xe_off": "HSK1 đề 1, HSK2 đề 1 và HSK3 đề 3 là đề mẫu chính thức. Đề mẫu các cấp khác tải ở {a}, mục HSK3.0, Sample Questions.", "xe_r4b": "Nộp xong có điểm và lời giải từng câu.", "xe_done2": "Nghe {a}, đọc {b}, viết {c}"});Object.assign(T.en,{"xk_p3": "Choose from three pictures", "xk_p3_d": "Listen and choose the right picture.", "xk_qa": "Questions and answers", "xk_qa_d": "Listen to each question and choose the right answer.", "xk_sen": "Sentences", "xk_sen_d": "Listen to a sentence and a question, then choose the correct answer.", "xk_picr": "Match sentences and pictures", "xk_picr_d": "Read each sentence and choose the matching picture.", "xk_rep": "Match questions and answers", "xk_rep_d": "Choose the reply that goes with each sentence.", "xk_comp": "Complete the character", "xk_comp_d": "Choose the missing part of each character.", "xe_pas": "You pass with an average of 60 or more across all parts. From HSK 3 up, Writing isn’t included because your teacher grades it.", "xe_pas1": "You pass with an average of 60 or more in Listening and Reading.", "xe_pas2": "You pass with an average of 60 or more in Listening, Reading and Writing.", "xe_pas3": "You pass with an average of 60 or more in Listening and Reading. Writing isn’t included because your teacher grades it.", "xe_off": "HSK1 Test 1, HSK2 Test 1 and HSK3 Test 3 are official sample tests. For the other levels, download them from {a} (HSK3.0 menu, Sample Questions).", "xe_r4b": "After you submit, you’ll see your scores and an explanation for every question.", "xe_done2": "Listening {a}, Reading {b}, Writing {c}"});Object.assign(T.zh,{"xk_p3": "三选一：选图片", "xk_p3_d": "听句子，选出正确的图片。", "xk_qa": "听问题", "xk_qa_d": "听问题，选出正确的回答。", "xk_sen": "听句子", "xk_sen_d": "听句子和问题，选出正确答案。", "xk_picr": "读句子选图片", "xk_picr_d": "读句子，选出匹配的图片。", "xk_rep": "选出对应的回答", "xk_rep_d": "为每个句子选出合适的回答。", "xk_comp": "选部件", "xk_comp_d": "选出汉字缺少的部件。", "xe_pas": "各部分平均 60 分及以上为通过。从 HSK 3 起，写作要由老师批改，所以不计算在内。", "xe_pas1": "听力和阅读平均 60 分及以上为通过。", "xe_pas2": "听力、阅读和书写平均 60 分及以上为通过。", "xe_pas3": "听力和阅读平均 60 分及以上为通过。写作要由老师批改，所以不计算在内。", "xe_off": "HSK1 第1套、HSK2 第1套和 HSK3 第3套是官方样卷。其他等级的样卷可以在{a}的 HSK3.0 菜单里下载。", "xe_r4b": "交卷后可以看到分数和每题解析。", "xe_done2": "听力 {a}，阅读 {b}，书写 {c}"});
 /* Tài khoản = họ tên + lớp. Bài làm của mỗi tài khoản nằm ở khoá riêng 'hz:u/<tài khoản>/<mã bài>:…' */
 const akey=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
 /* Đăng nhập đang TẠM TẮT, ai vào cũng dùng được. Bật lại: đổi false thành true.
@@ -1691,7 +1709,7 @@ async function demoSrv(d){await new Promise(r=>setTimeout(r,250));const x=DEMO.g
 
 /* Ô nhỏ hỏi tên và lớp */
 let NMCB=null;
-function openName(cb){NMCB=cb||null;const D=$('#lgd'),m=ME||{n:'',c:levelById(latestL().level).name};
+function openName(cb){NMCB=cb||null;const D=$('#lgd'),m=ME||{n:'',c:levelById((examById(parse(location.hash).id)||latestL()).level).name};
   D.innerHTML=`<div class="lgh"><b id="lgtt">${esc(t('nm_t'))}</b><button type="button" id="lgx" aria-label="${esc(t('close'))}">✕</button></div><p class="nmp">${esc(t('nm_p'))}</p>
 <form class="lgf" id="nmf" novalidate><label for="lgn">${esc(t('lg_n'))}</label><input class="in" id="lgn" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="40" enterkeyhint="next" value="${esc(m.n)}">
 <label for="lgc">${esc(t('lg_c'))}</label><input class="in" id="lgc" name="class" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" enterkeyhint="done" value="${esc(m.c)}" placeholder="${esc(t('lg_cp'))}">
@@ -2157,9 +2175,10 @@ function rubyHTML(k){const U=[];let pre='';k.forEach(x=>{if(x.length===1){for(co
 /* ---------- Đề thi thử: nghe chạy liền 1 lần, đọc và viết có đồng hồ, xong phần nào khoá phần đó ----------
    Mỗi đề 1 thư mục exams/<mã đề>/ gồm data.json, file nghe n1.mp3 n2.mp3... và ảnh .webp.
    data.json: au = các file nghe {f, dur, mk: [[giây, số câu]]}; p.n / p.d / p.v = các phần [{k: dạng bài, g: các nhóm}]; q[số câu] = {a: chữ cái đúng, o: [[chữ cái, chữ Hán, pinyin]], vi, en}
-   Dạng bài: pic chọn tranh, mc nghe rồi chọn, match ghép câu, bank điền từ, cloze điền vào đoạn, gap điền câu, ord xếp đoạn, read đọc hiểu, chr viết chữ, pw đặt câu theo tranh, es viết đoạn văn */
+   Dạng bài: pic chọn tranh, mc nghe rồi chọn, match ghép câu, bank điền từ, cloze điền vào đoạn, gap điền câu, ord xếp đoạn, read đọc hiểu, chr viết chữ, pw đặt câu theo tranh, es viết đoạn văn; riêng HSK 1, 2 có thêm p3 chọn 1 trong 3 tranh, picr đọc câu chọn tranh, comp chọn bộ phận còn thiếu của chữ.
+   rb = 1: hiện pinyin trên đầu chữ khi làm bài như đề giấy; chữ kèm pinyin nằm ở zk (câu), tk (đoạn), phần tử thứ 4 của lựa chọn, dạng [[chữ, pinyin], [dấu câu]]. HSK 1 không có phần viết nên p.v để trống */
 const XS=['n','d','v'],XD={};
-const exNew=id=>{const p=HSK30[examById(id).level].p;return {v:2,st:'new',sec:'n',a:{},w:{},left:{n:120,d:p[1][1]*60,v:p[2][1]*60},au:[0,0],aud:0,res:null}};
+const exNew=id=>{const p=HSK30[examById(id).level].p;return {v:2,st:'new',sec:'n',a:{},w:{},left:{n:120,d:p[1][1]*60,v:p[2]?p[2][1]*60:0},au:[0,0],aud:0,res:null}};
 const exLoad=id=>{const s=LS.get(id+':bai',null);return s&&s.v===2?s:exNew(id)};
 const exName=x=>levelById(x.level).name+' '+t('xe_n',{n:x.n});
 const exScore=p=>Math.round(p[0]/p[1]*100);
@@ -2173,6 +2192,10 @@ function cmBox(k,n,own,w,max){const cm=cmOf(k);cm.r[n]=[own,w,max];const O=cm.s=
   return `<h3>${esc(t('cm_h',{n:O.length+(own?1:0)}))}</h3>${own?'':`<p class="cm0">${esc(t('cm_blank'))}</p>`}<ol class="cml">${own?cmLi({name:whoTag(),x:own.x,t:own.t,fk:k+'|'+n},true,w):''}${O.slice(0,m).map(c=>cmLi(c,false,w,many)).join('')}</ol>${left>0?`<button class="lnk" type="button" data-cm="${n}" data-ck="${esc(k)}">${esc(t('cm_more',{n:left}))}</button>`:''}${cm.s==='ok'&&!O.length?`<p class="cm0">${esc(t(own?'cm_first':'cm_0'))}</p>`:''}`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cm]');if(!b)return;const cm=cmOf(b.dataset.ck),n=+b.dataset.cm,box=b.closest('.cml0');if(!box||!cm.r[n])return;cm.open[n]=1;const n0=box.querySelectorAll('.cm').length;box.innerHTML=cmBox(b.dataset.ck,n,...cm.r[n]);const f=box.querySelectorAll('.cm')[n0];if(f){f.tabIndex=-1;f.focus({preventScroll:true})}});
 function exStop(){if(xT){clearInterval(xT);xT=0}if(X&&X.st.st==='run'){X.keep();X=null}else X=null;document.body.classList.remove('on-exam')}
+const rub=(T,f)=>{let h='',cur=[],o=0;const xa=()=>{if(cur.length){h+=rubyHTML(cur)+'<wbr>';cur=[]}};
+  T.forEach(x=>{if(x[0]==='（）'){xa();h+=`<span class="xrg">${f?f():''}`;o=1}else if(o&&x.length===1&&!/[“‘（《]/.test(x[0]))h+=esc(x[0]);else{if(o){h+='</span><wbr>';o=0}cur.push(x)}});
+  if(o)h+='</span>';xa();return `<span class="hzr">${h}</span>`};
+const oh=o=>!o?'':o[3]?rub(o[3]):esc(o[1]),PICK={pic:1,p3:1,picr:1},ghiCau=k=>k==='pw'||k==='es';
 async function openExam(id,el){
   const m=examById(id),wait=(k,c)=>{el.innerHTML=`<div style="padding:80px 32px;min-height:70vh;color:var(--${c})">${esc(t(k))}</div>`};
   if(!XD[id]){wait('loading_lesson','mute');
@@ -2180,13 +2203,13 @@ async function openExam(id,el){
       XS.forEach(s=>D.p[s].forEach(p=>{p.s=s;p.g.forEach(g=>g.q.forEach(n=>{const q=D.q[n]=D.q[n]||{};q.k=p.k;q.g=g;q.s=s}))}));XD[id]=D}catch(e){wait('load_err','bad');return}
     if(parse(location.hash).id!==id)return}
   const D=XD[id],Q=D.q,st=exLoad(id),save=()=>LS.set(id+':bai',st),$$e=s=>[...el.querySelectorAll(s)],$e=s=>el.querySelector(s);
-  const secQ=s=>D.p[s].flatMap(p=>p.g.flatMap(g=>g.q)),durs=D.au.map(a=>a.dur),WQ=secQ('v').filter(n=>Q[n].k!=='chr'),CH=secQ('v').filter(n=>Q[n].k==='chr');
-  const ol=n=>Q[n].o||Q[n].g.b||Q[n].g.im,otx=(n,l)=>{const o=ol(n).find(x=>x[0]===l);return o&&Q[n].k!=='pic'?o[1]:''};
+  const secQ=s=>D.p[s].flatMap(p=>p.g.flatMap(g=>g.q)),durs=D.au.map(a=>a.dur),WQ=secQ('v').filter(n=>ghiCau(Q[n].k)),SX=XS.filter(s=>D.p[s].length),CUOI=SX[SX.length-1];
+  const ol=n=>Q[n].o||Q[n].im||Q[n].g.b||Q[n].g.im,oo=(n,l)=>ol(n).find(x=>x[0]===l),otx=(n,l)=>{const o=oo(n,l);return o&&!PICK[Q[n].k]?o[1]:''};
   const me={st,id,drawCm:()=>drawCm(),keep(){if(st.sec==='n'&&playing)st.au=[pi,Math.max(0,tl-.4)];save()}};X=me;
   let pi=st.au[0],tl=st.au[1],playing=false,cur=0,last=0,nowQ=0;
   const audLeft=()=>durs.slice(pi).reduce((a,b)=>a+b,0)-tl;
   const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-  const own=n=>((Q[n].k==='chr'?st.a[n]:st.w[n])||'').trim();
+  const own=n=>((ghiCau(Q[n].k)?st.w[n]:st.a[n])||'').trim();
   const done=s=>secQ(s).filter(n=>s==='v'?own(n):st.a[n]!=null).length;
   const nm=p=>t('xk_'+(p.nm||p.k)),pnum=p=>D.p[p.s].indexOf(p)+1;
 
@@ -2196,13 +2219,13 @@ async function openExam(id,el){
     el.innerHTML=`<section class="sec"><div class="crumb">${backBtn()}</div><div class="ph"><h1>${esc(exName(m))}</h1></div></section>
 <section class="sec xin"><div><table class="exk xk"><caption>${esc(exSum(m.level))}</caption><tbody>${h.p.map((x,i)=>`<tr><th scope="row">${esc(t(k[i]))}</th><td>${esc(t('ex_q',{n:x[0]}))}</td><td>${esc(t('ex_m',{m:i?x[1]:Math.round(durs.reduce((a,b)=>a+b,0)/60)}))}</td></tr>`).join('')}</tbody></table>
 <div class="cta"><button class="btn" type="button" data-x="go">${esc(t('xe_go'))}</button><button class="btn ghost" type="button" data-x="test">${ICON} <span>${esc(t('xe_test'))}</span></button></div></div>
-<ul class="xru">${[D.tw?'xe_r1b':'xe_r1','xe_r2','xe_r3','xe_r4'].map(k=>`<li>${esc(t(k))}</li>`).join('')}</ul></section>`}
+<ul class="xru">${[D.tw?'xe_r1b':'xe_r1','xe_r2','xe_r3',WQ.length?'xe_r4':'xe_r4b'].map(k=>`<li>${esc(t(k))}</li>`).join('')}</ul></section>`}
 
   /* ----- Các mảnh dùng chung ----- */
   /* mỗi tranh có 2 cỡ: bản nhỏ khớp đúng từng điểm ảnh của màn hình nên không bị trình duyệt co giãn làm mờ, bản to để phóng */
-  const img=(f,alt,c)=>{const u=m.dir+f[0],w=f[3],h=f[4];return `<img class="${c||''}" src="${esc(u)}" ${f[5]?`srcset="${esc(u.replace('.webp','-s.webp'))} ${w*1.5}w, ${esc(u)} ${f[1]}w" sizes="${w}px"`:''} width="${w}" height="${h}" alt="${esc(alt||'')}" loading="lazy" decoding="async" data-zoom="${f[1]},${f[2]}" tabindex="0" role="button" title="${esc(t('xe_zoom'))}">`};
-  const opt=(n,o,c)=>`<button class="opt${c||''}${st.a[n]===o[0]?' sel':''}" type="button" data-n="${n}" data-l="${o[0]}" aria-pressed="${st.a[n]===o[0]}"${c===' pl s'?` aria-label="${n}: ${o[0]}"`:''}><span class="l">${o[0]}</span>${c===' pl s'?'':`<span class="v zs" lang="zh-CN">${esc(o[1])}</span>`}</button>`;
-  const len=n=>Math.max(...ol(n).map(o=>o[1].length)),four=n=>`<div class="opts xo${Q[n].o.length===3?' c3':''}${(k=>(len(n)>3?' tr3':'')+(len(n)>k+(k>4?2:1)?' dai dai2':len(n)>k?' dai':''))(Q[n].o.length===3?4:7)}">${Q[n].o.map(o=>opt(n,o)).join('')}</div>`;
+  const img=(f,alt,c,tinh)=>{const u=m.dir+f[0],w=f[3],h=f[4];return `<img class="${c||''}" src="${esc(u)}" ${f[5]?`srcset="${esc(u.replace('.webp','-s.webp'))} ${w*1.5}w, ${esc(u)} ${f[1]}w" sizes="${w}px"`:''} width="${w}" height="${h}" alt="${esc(alt||'')}" loading="lazy" decoding="async"${tinh?'':` data-zoom="${f[1]},${f[2]}" tabindex="0" role="button" title="${esc(t('xe_zoom'))}"`}>`};
+  const opt=(n,o,c)=>`<button class="opt${c||''}${st.a[n]===o[0]?' sel':''}" type="button" data-n="${n}" data-l="${o[0]}" aria-pressed="${st.a[n]===o[0]}"${c===' pl s'?` aria-label="${n}: ${o[0]}"`:''}><span class="l">${o[0]}</span>${c===' pl s'?'':`<span class="v zs" lang="zh-CN">${oh(o)}</span>`}</button>`;
+  const len=n=>Math.max(...ol(n).map(o=>o[3]?Math.max(o[1].length,Math.ceil(o[2].length/2.7)):o[1].length)),four=n=>`<div class="opts xo${Q[n].o.length===3?' c3':''}${(k=>(len(n)>(D.rb?2:3)?' tr3':'')+(len(n)>k+(k>4?2:1)?' dai dai2':len(n)>k?' dai':''))(Q[n].o.length===3?4:7)}">${Q[n].o.map(o=>opt(n,o)).join('')}</div>`;
   const xpl=n=>'xpl n'+ol(n).length,words=n=>`<div class="${xpl(n)} w${Math.min(3,Math.max(2,len(n)))}">${ol(n).map(o=>opt(n,o,' pl')).join('')}</div>`;
   const lets=n=>`<div class="${xpl(n)}">${ol(n).map(o=>opt(n,o,' pl s')).join('')}</div>`;
   const gap=(n,x)=>`<span class="xg${x?' f':''}" data-g="${n}">${x?esc(x):n}</span>`;
@@ -2210,33 +2233,40 @@ async function openExam(id,el){
   /* đoạn văn: xuống dòng là đoạn mới, 【số】 là chỗ trống, ⟦chữ⟧ là phần gạch chân */
   const text=(s,f)=>s.split('\n').map(p=>`<p>${und(esc(p)).replace(/【(\d+)】/g,(x,n)=>f(+n))}</p>`).join('');
   const live=n=>gap(n,st.a[n]!=null?otx(n,st.a[n]):'');
-  const blist=g=>`<ol class="xls">${g.b.map(o=>`<li><b>${o[0]}</b><span>${esc(o[1])}</span></li>`).join('')}</ol>`;
+  const blist=g=>`<ol class="xls">${g.b.map(o=>`<li><b>${o[0]}</b><span>${oh(o)}</span></li>`).join('')}</ol>`;
   const head=(a,b)=>`<div class="xph"><h2>${esc(a)}</h2>${b?`<p>${esc(b)}</p>`:''}</div>`;
   const xq=(n,h,c)=>`<div class="xq${c||''}" id="x${n}"><b class="xqn">${n}</b>${h}</div>`;
-  const exm=e=>`<details class="xex"><summary>${esc(t('xe_ex'))}</summary><div class="zs" lang="zh-CN">${e.map(x=>`<div class="xe1">${x.l.map(l=>`<div>${esc(l)}</div>`).join('')}${x.im?`<div class="xeo">${img(x.im,t('xe_pic',{l:x.a}))}</div>`:x.o?`<div class="xeo">${x.o.map(o=>`<span${o[0]===x.a?' class="ok"':''}>${o[0]} ${esc(o[1])}</span>`).join('')}</div>`:x.a?`<div class="xeo"><span class="ok">${esc(x.a)}</span></div>`:''}</div>`).join('')}</div></details>`;
+  const exm=e=>`<details class="xex"><summary>${esc(t('xe_ex'))}</summary><div class="zs" lang="zh-CN">${e.map(x=>`<div class="xe1">${(x.l||[]).map(l=>`<div>${typeof l==='string'?esc(l):rub(l,()=>`<b class="ok">${esc(x.o?x.o[0][1]:'')}</b>`)}</div>`).join('')}${x.ims?`<div class="xe3">${x.ims.map(o=>`<figure${o[0]===x.a?' class="ok"':''}>${img(o[1],t('xe_pic',{l:o[0]}))}<figcaption>${o[0]}</figcaption></figure>`).join('')}</div>`:x.cp?`<div class="xe2">${oChu(...x.cp,0)}<span aria-hidden="true">→</span>${oChu(...x.cp,2)}<div class="xeo"><span class="ok">${x.a} ${esc(D.net[x.cp[2]].k)}</span></div></div>`:x.im?`<div class="xeo">${img(x.im,t('xe_pic',{l:x.a}))}</div>`:x.o?`<div class="xeo">${x.o.map(o=>`<span${o[0]===x.a||!o[0]?' class="ok"':''}>${o[0]} ${o[2]?rub(o[2]):esc(o[1])}</span>`).join('')}</div>`:x.a?`<div class="xeo"><span class="ok">${esc(x.a)}</span></div>`:''}</div>`).join('')}</div></details>`;
 
   /* màn rộng: bài đọc một bên, câu hỏi một bên; màn hẹp: bài đọc trên, câu hỏi dưới */
   const duo=(a,b,c)=>`<div class="xps xduo${c||''}"><div class="xdl">${a}</div><div class="xdr">${b}</div></div>`;
   const minh=g=>g.i?img(g.i,'','xti'):'';
-  const bai=g=>`<div class="xtx" lang="zh-CN">${minh(g)}${text(g.t,live)}${g.s?`<p class="xsr">${esc(g.s)}</p>`:''}</div>`;
+  const bai=g=>`<div class="xtx" lang="zh-CN">${minh(g)}${g.tk?`<p>${rub(g.tk)}</p>`:text(g.t,live)}${g.s?`<p class="xsr">${esc(g.s)}</p>`:''}</div>`;
+  /* chữ vẽ bằng nét: w = từ, ps = pinyin từng chữ, c = chữ thiếu một bộ phận. k = 0 bỏ trống bộ phận đó, 2 tô đỏ */
+  const net=(S,f)=>`<svg viewBox="0 0 1024 1024" aria-hidden="true"><g transform="matrix(1 0 0 -1 0 900)">${S.map((p,i)=>{const c=f(i);return c?`<path d="${p}"${c===2?' class="do"':''}/>`:''}).join('')}</g></svg>`;
+  const oChu=(w,ps,c,k)=>`<div class="bwz">${[...w].map((x,i)=>{const N=D.net[x],th=x===c?N.t:[0,0];return `<div><i>${esc(ps[i])}</i>${net(N.s,z=>z>=th[0]&&z<th[1]?k:1)}</div>`}).join('')}</div>`;
+  const cau=(n,i)=>Q[n].zk?rub(Q[n].zk[i||0]):esc(Q[n].z[i||0]);
   /* ----- Đang thi: mỗi dạng bài một cách bày ----- */
   const RUN={
+    p3:g=>`<div class="x3">${g.q.map(n=>xq(n,`<div class="opts bpo n3">${Q[n].im.map(o=>`<button class="opt bp${st.a[n]===o[0]?' sel':''}" type="button" data-n="${n}" data-l="${o[0]}" aria-pressed="${st.a[n]===o[0]}" aria-label="${n}: ${esc(t('xe_pic',{l:o[0]}))}">${img(o[1],'','',1)}<b>${o[0]}</b></button>`).join('')}</div>`)).join('')}</div>`,
+    picr:g=>duo(`<div class="xim">${g.im.map(o=>`<figure>${img(o[1],t('xe_pic',{l:o[0]}))}<figcaption>${o[0]}</figcaption></figure>`).join('')}</div>`,g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${cau(n)}</div>${lets(n)}`)).join('')),
+    comp:g=>`<div class="xps">${g.q.map(n=>xq(n,`<div class="xcp">${oChu(Q[n].w,Q[n].ps,Q[n].c,0)}<div class="opts bcg">${g.b.map(o=>`<button class="opt${st.a[n]===o[0]?' sel':''}" type="button" data-n="${n}" data-l="${o[0]}" aria-pressed="${st.a[n]===o[0]}" aria-label="${n}: ${o[0]} ${esc(o[1])}"><span class="l">${o[0]}</span>${net(D.net[o[1]].s,()=>1)}</button>`).join('')}</div></div>`)).join('')}</div>`,
     pic:g=>`<div class="xpic" data-pic><div class="xim">${g.im.map(o=>`<figure>${img(o[1],t('xe_pic',{l:o[0]}))}<figcaption>${o[0]}</figcaption></figure>`).join('')}</div><div class="xpr">${g.q.map(n=>xq(n,lets(n),' xqr')).join('')}</div></div>`,
     mc:g=>`<div class="xgr${g.q.length>1?' two':''}">${g.q.length>1?`<p class="xgh">${esc(t('xe_grp',{a:g.q[0],b:g.q[g.q.length-1]}))}</p>`:''}${g.q.map(n=>xq(n,four(n))).join('')}</div>`,
-    match:g=>duo(blist(g),g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${esc(Q[n].z[0])}</div>${lets(n)}<div class="xrp zs" lang="zh-CN" data-r="${n}">${esc(st.a[n]!=null?otx(n,st.a[n]):'')}</div>`)).join('')),
-    bank:g=>`<div class="xbk">${g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${Q[n].z.map(l=>`<div>${esc(l).replace('（）',()=>live(n))}</div>`).join('')}</div>${words(n)}`,' xb1')).join('')}</div>`,
+    match:g=>duo(blist(g),g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${cau(n)}</div>${lets(n)}<div class="xrp zs" lang="zh-CN" data-r="${n}">${st.a[n]!=null?oh(oo(n,st.a[n])):''}</div>`)).join('')),
+    bank:g=>`<div class="xbk">${g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${Q[n].z.map((l,i)=>`<div>${Q[n].zk?rub(Q[n].zk[i],()=>live(n)):esc(l).replace('（）',()=>live(n))}</div>`).join('')}</div>${words(n)}`,' xb1')).join('')}</div>`,
     cloze:g=>duo(bai(g),g.q.map(n=>xq(n,Q[n].o.every(o=>o[1].length<7)?words(n):four(n))).join('')),
     gap:g=>duo(bai(g),blist(g)+g.q.map(n=>xq(n,lets(n),' xqr')).join('')),
     ord:g=>duo(blist(g).replace('xls','xls xor'),g.q.map((n,i)=>xq(n,`<div class="xos"><span>${esc(t('xe_pos',{i:i+1}))}</span>${lets(n)}</div>`,' xqr')).join('')),
-    read:g=>duo(bai(g),g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${esc(Q[n].q[0])}${(Q[n].x||[]).map(x=>`<div class="xst1">${esc(x)}</div>`).join('')}</div>${four(n)}`)).join(''),g.t.includes('\n')?'':' mot'),
-    chr:g=>`<div class="xps">${g.q.map(n=>xq(n,`<div class="xz xcz" lang="zh-CN">${esc(Q[n].z[0]).replace('（）',()=>`<span class="xch"><i>${esc(Q[n].p)}</i><input class="xci" data-c="${n}" value="${esc(st.a[n]||'')}" lang="zh-CN" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${n}: ${esc(Q[n].p)}"></span>`)}</div>`,' xqr')).join('')}</div>`,
+    read:g=>duo(bai(g),g.q.map(n=>xq(n,`<div class="xz" lang="zh-CN">${Q[n].q[2]?rub(Q[n].q[2]):esc(Q[n].q[0])}${(Q[n].x||[]).map(x=>`<div class="xst1">${esc(x)}</div>`).join('')}</div>${four(n)}`)).join(''),g.t.includes('\n')?'':' mot'),
+    chr:g=>`<div class="xps">${g.q.map(n=>xq(n,`<div class="xz xcz" lang="zh-CN">${(f=>Q[n].zk?rub(Q[n].zk[0],f):esc(Q[n].z[0]).replace('（）',f))(()=>`<span class="xch"><i>${esc(Q[n].p)}</i><input class="xci" data-c="${n}" value="${esc(st.a[n]||'')}" lang="zh-CN" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${n}: ${esc(Q[n].p)}"></span>`)}</div>`,' xqr')).join('')}</div>`,
     pw:g=>`<div class="xps">${g.q.map(n=>xq(n,`<div class="xwp">${img(Q[n].i,t('xe_pic',{l:n}))}<div><label class="xwd zs" for="w${n}" lang="zh-CN">${esc(Q[n].w)}</label><textarea class="wri" id="w${n}" data-w="${n}" rows="2" maxlength="120" spellcheck="false" lang="zh-CN">${esc(st.w[n]||'')}</textarea><p class="xwn" data-wn="${n}"></p></div></div>`,' xw')).join('')}</div>`,
     es:g=>g.q.map(n=>xq(n,`<label class="xwd xwe zs" for="w${n}" lang="zh-CN">${esc(Q[n].t)}</label>${Q[n].i?img(Q[n].i,t('xe_pic',{l:n}),'xwi'):''}<textarea class="wri" id="w${n}" data-w="${n}" rows="9" maxlength="600" spellcheck="false" lang="zh-CN">${esc(st.w[n]||'')}</textarea><p class="xwn" data-wn="${n}"></p>`,' xw')).join('')
   };
   const part=p=>{const q=p.g.flatMap(g=>g.q),a=q[0],b=q[q.length-1];return head(nm(p),t('xk_'+(p.nm||p.k)+'_d')+' '+t(a===b?'xe_rn1':'xe_rng',{a,b}))+(p.ex?exm(p.ex):'')+p.g.map(RUN[p.k]).join('')};
-  function run(first){document.body.classList.add('on-exam','on-lesson');const s=st.sec,ix=XS.indexOf(s),rong=s==='d'||D.p[s].some(p=>p.k==='pic')?' rong':'';
-    el.innerHTML=`<div class="lbar xbar" id="xbar"><div class="lw${rong}"><div class="xrow"><div class="xst">${XS.map((k,i)=>`<span class="${i<ix?'ok':i===ix?'on':''}">${esc(t('xs_'+k))}</span>`).join('')}</div><span class="xct" id="xct"></span><b class="xtm" id="xtm" role="timer"></b><button class="btn" type="button" data-x="next">${esc(t(s==='n'?'xe_to_d':s==='d'?'xe_to_v':'submit'))}</button></div>${s==='n'?`<div class="xau" id="xau"></div>`:''}</div></div>
-<div class="lw xpg${rong}">${s==='v'?`<p class="xwnt">${esc(t('xe_wnote'))}</p>`:''}${D.p[s].map(part).join('')}</div>`;
+  function run(first){document.body.classList.add('on-exam','on-lesson');const s=st.sec,ix=XS.indexOf(s),rong=s==='d'||D.p[s].some(p=>PICK[p.k])?' rong':'';
+    el.innerHTML=`<div class="lbar xbar" id="xbar"><div class="lw${rong}"><div class="xrow"><div class="xst">${SX.map((k,i)=>`<span class="${i<ix?'ok':i===ix?'on':''}">${esc(t('xs_'+k))}</span>`).join('')}</div><span class="xct" id="xct"></span><b class="xtm" id="xtm" role="timer"></b><button class="btn" type="button" data-x="next">${esc(t(s===CUOI?'submit':s==='n'?'xe_to_d':'xe_to_v'))}</button></div>${s==='n'?`<div class="xau" id="xau"></div>`:''}</div></div>
+<div class="lw xpg${rong}${D.rb?' rb':''}">${s==='v'&&WQ.length?`<p class="xwnt">${esc(t('xe_wnote'))}</p>`:''}${D.p[s].map(part).join('')}</div>`;
     count();dinh();if(s==='n')auBox();if(s==='v')WQ.forEach(wnote);
     last=Date.now();clearInterval(xT);xT=setInterval(tick,500);tick();if(first)scrollTo(0,0)}
   /* cuộn trang thì cột ngắn hơn đứng yên trong tầm mắt */
@@ -2257,20 +2287,20 @@ async function openExam(id,el){
   function mark(){$$e('.xq.now').forEach(x=>x.classList.remove('now'));const q=nowQ&&$e('#x'+nowQ);if(!q)return;q.classList.add('now');
     const box=q.closest('[data-pic]')||q,R=box.getBoundingClientRect(),S=q.getBoundingClientRect(),top=$e('#xbar').getBoundingClientRect().bottom+12;if(R.top<top-1||S.bottom>innerHeight-24)scrollBy({top:R.top-top-(box===q?20:6),behavior:RM.matches?'auto':'smooth'})}
   function next(ask){const s=st.sec,go=()=>{if(X!==me)return;playing=false;if(s==='n'){st.aud=1;sgStop()}
-      if(s==='v'){finish();return}st.sec=s==='n'?'d':'v';save();run(true)};
+      if(s===CUOI){finish();return}st.sec=s==='n'?'d':'v';save();run(true)};
     if(!ask){$('#dlg').hidden=true;go();return}
     const miss=secQ(s).length-done(s);
-    dlg((miss?t('xe_miss',{n:miss})+' ':'')+(s==='v'?t('xe_ask_v'):t(s==='n'&&!st.aud?'xe_ask_n':'xe_ask_d')),t(s==='v'?'submit':'xe_ok'),t('keep_going'),go,()=>{})}
+    dlg((miss?t('xe_miss',{n:miss})+' ':'')+(s===CUOI?t('xe_ask_v'):t(s==='n'&&!st.aud?'xe_ask_n':'xe_ask_d')),t(s===CUOI?'submit':'xe_ok'),t('keep_going'),go,()=>{})}
   const right=n=>Q[n].k==='chr'?own(n)===Q[n].a:st.a[n]===Q[n].a;
   function finish(){clearInterval(xT);xT=0;const pt=[],sum=s=>pt.filter(x=>x[0]===s).reduce((a,x)=>[a[0]+x[2],a[1]+x[3]],[0,0]);
-    XS.forEach(s=>D.p[s].forEach((p,i)=>{if(p.k==='pw'||p.k==='es')return;const q=p.g.flatMap(g=>g.q);pt.push([s,i,q.filter(right).length,q.length])}));
+    XS.forEach(s=>D.p[s].forEach((p,i)=>{if(ghiCau(p.k))return;const q=p.g.flatMap(g=>g.q);pt.push([s,i,q.filter(right).length,q.length])}));
     const c=pt.reduce((a,x)=>a+x[2],0),n=pt.reduce((a,x)=>a+x[3],0),h=HSK30[m.level].p;
-    st.res={pt,n:sum('n'),d:sum('d'),correct:c,total:n,score:Math.round(c/n*100)/10,minutes:Math.max(1,Math.round((h[1][1]*60-Math.max(0,st.left.d)+h[2][1]*60-Math.max(0,st.left.v)+durs.reduce((a,b)=>a+b,0))/60)),at:Date.now()};
+    st.res={pt,n:sum('n'),d:sum('d'),...(SX.includes('v')&&!WQ.length?{v:sum('v')}:{}),correct:c,total:n,score:Math.round(c/n*100)/10,minutes:Math.max(1,Math.round((h[1][1]*60-Math.max(0,st.left.d)+(h[2]?h[2][1]*60-Math.max(0,st.left.v):0)+durs.reduce((a,b)=>a+b,0))/60)),at:Date.now()};
     st.st='done';save();send();result();scrollTo(0,0);
     if(!whoTag()&&(srvUrl()||isDemo()))setTimeout(()=>{if(!whoTag()&&!$('#lgd').open&&location.hash.includes(id))openName(send)},1500)}
   const wlab=n=>Q[n].w||t('xk_es');
   function send(){postResult({id,level:m.level,ttl:exName(m)},st.res,()=>{save();const b=$e('#xsend');if(b&&X===me){b.innerHTML=sendH();wire();loadCm()}},WQ.map(n=>({n,w:wlab(n),t:own(n)})))}
-  const sendH=()=>sendStHTML(Object.assign({},st.res,{rk:null})).replace(esc(t('send_nm')),esc(t('xe_nm')));
+  const sendH=()=>sendStHTML(Object.assign({},st.res,{rk:null})).replace(esc(t('send_nm')),esc(t(WQ.length?'xe_nm':'send_nm')));
   function wire(){const a=$e('#sendRe'),b=$e('#sendNm');if(a)a.onclick=send;if(b)b.onclick=()=>openName(send)}
 
   /* ----- Bài viết của các bạn: mỗi bạn một bình luận dưới từng câu, nộp bài rồi mới xem được ----- */
@@ -2281,21 +2311,21 @@ async function openExam(id,el){
     if(cm.s==='need'||se==='err')return esc(t('cm_need'))+' '+b('cm_send','cmsend');if(cm.s==='err')return esc(t('cm_err'))+' '+b('cm_retry','cmre');return ''}
   function thread(n){const x=own(n);return cmBox(id,n,x?{x,t:st.res.at}:null,Q[n].w||'',Q[n].k==='es'?2:3)}
   function drawCm(){if(X!==me||st.st!=='done')return;$$e('[data-th]').forEach(d=>{d.innerHTML=thread(+d.dataset.th)});const S=$e('#cmS');if(S)S.innerHTML=cmSt()}
-  function loadCm(force){if(st.st!=='done'||cm.s==='wait')return;if(!whoTag()||!st.res||st.res.sent!=='ok'||(!force&&cm.s==='ok'&&Date.now()-cm.at<6e4)){drawCm();return}
+  function loadCm(force){if(!WQ.length||st.st!=='done'||cm.s==='wait')return;if(!whoTag()||!st.res||st.res.sent!=='ok'||(!force&&cm.s==='ok'&&Date.now()-cm.at<6e4)){drawCm();return}
     const was=cm.s;cm.s='wait';if(was!=='ok')drawCm();
     srvCall({type:'comments',lesson:id,name:whoTag()}).then(j=>{if(j&&j.ok&&Array.isArray(j.list)){cm.s='ok';cm.L=j.list;cm.at=Date.now();cm.demo=j.demo}else cm.s=j&&j.ok&&j.need?'need':j&&j.err==='type'?'off':was==='ok'?'ok':'err';
       const Y=X&&X.id===id?X:null;if(Y)Y.drawCm()})}
 
   /* ----- Kết quả và chữa bài ----- */
   /* Xem lại từng phần: thanh trên cùng chọn Nghe / Đọc / Viết rồi chọn phần, mỗi lần chỉ hiện một phần. st.rp = phần đang xem */
-  const RP=XS.flatMap(s=>D.p[s].map((p,i)=>({k:s+i,s,i,p,q:p.g.flatMap(g=>g.q),w:p.k==='pw'||p.k==='es'}))),rpOf=k=>RP.find(x=>x.k===k)||RP[0],rpBad=x=>x.w?0:x.q.filter(n=>!right(n)).length;
+  const RP=XS.flatMap(s=>D.p[s].map((p,i)=>({k:s+i,s,i,p,q:p.g.flatMap(g=>g.q),w:ghiCau(p.k)}))),rpOf=k=>RP.find(x=>x.k===k)||RP[0],rpBad=x=>x.w?0:x.q.filter(n=>!right(n)).length;
   function result(){document.body.classList.remove('on-exam','on-lesson');const r=st.res,wn=done('v'),wt=secQ('v').length;
-    el.innerHTML=`<div class="lw xpg xkq"><div class="crumb">${backBtn()}</div><div class="ph"><h1>${esc(exName(m))}</h1></div><div class="xsc"><div><span>${esc(t('ex_l'))}</span><b>${exScore(r.n)}</b><small>/100</small></div><div><span>${esc(t('ex_r'))}</span><b>${exScore(r.d)}</b><small>/100</small></div><div><span>${esc(t('ex_w'))}</span><b>${wn}</b><small>/${wt} ${esc(t('xe_wu',{n:wt}))}</small></div><div><span>${esc(t('xe_kq'))}</span><em class="${exPass(r)?'ok':'no'}">${esc(t(exPass(r)?'xe_ok1':'xe_ok0'))}</em></div></div>
-<p class="mute xnt">${esc(t('xe_note'))} ${esc(t('xe_pas'))}</p><p id="xsend">${sendH()}</p>
-<div class="xac"><button class="btn" type="button" data-x="tow">${esc(t('xe_tow'))}</button><button class="btn ghost" type="button" data-x="redo">${esc(t('xe_re'))}</button></div>
+    el.innerHTML=`<div class="lw xpg xkq"><div class="crumb">${backBtn()}</div><div class="ph"><h1>${esc(exName(m))}</h1></div><div class="xsc"><div><span>${esc(t('ex_l'))}</span><b>${exScore(r.n)}</b><small>/100</small></div><div><span>${esc(t('ex_r'))}</span><b>${exScore(r.d)}</b><small>/100</small></div>${r.v?`<div><span>${esc(t('ex_w'))}</span><b>${exScore(r.v)}</b><small>/100</small></div>`:wt?`<div><span>${esc(t('ex_w'))}</span><b>${wn}</b><small>/${wt} ${esc(t('xe_wu',{n:wt}))}</small></div>`:''}<div><span>${esc(t('xe_kq'))}</span><em class="${exPass(r)?'ok':'no'}">${esc(t(exPass(r)?'xe_ok1':'xe_ok0'))}</em></div></div>
+<p class="mute xnt">${esc(t('xe_note'))} ${esc(t(r.v?'xe_pas2':wt?'xe_pas3':'xe_pas1'))}</p><p id="xsend">${sendH()}</p>
+<div class="xac">${WQ.length?`<button class="btn" type="button" data-x="tow">${esc(t('xe_tow'))}</button>`:''}<button class="btn ghost" type="button" data-x="redo">${esc(t('xe_re'))}</button></div>
 <div class="xrb" id="xrb"></div><div id="xrv"></div></div>`;rvShow();fbLoad(id)}
   function rvBar(){const c=rpOf(st.rp),only=!!st.only;
-    return `<div class="filters xrs" role="group" aria-label="${esc(t('xe_rvn'))}">${XS.map(s=>`<button type="button" data-rs="${s}" aria-pressed="${s===c.s}"${s===c.s?' class="on"':''}>${esc(t('xs_'+s))}</button>`).join('')}</div>
+    return `<div class="filters xrs" role="group" aria-label="${esc(t('xe_rvn'))}">${SX.map(s=>`<button type="button" data-rs="${s}" aria-pressed="${s===c.s}"${s===c.s?' class="on"':''}>${esc(t('xs_'+s))}</button>`).join('')}</div>
 <div class="xks xrt" role="group" aria-label="${esc(t('xe_rvn'))}">${RP.filter(x=>x.s===c.s).map(x=>{const b=rpBad(x),k=x.w?`${x.q.filter(n=>own(n)).length}/${x.q.length}`:only?t('xe_pw',{n:b}):`${x.q.length-b}/${x.q.length}`;return `<button type="button" data-rp="${x.k}" aria-pressed="${x===c}"${x===c?' class="on"':''}><span class="xr1">${x.i+1}. ${esc(nm(x.p))}</span><span class="xr2">${esc(t('part_n',{n:x.i+1}))}</span> <small>${esc(k)}</small></button>`}).join('')}</div>`}
   function rvPart(){const c=rpOf(st.rp),only=!!st.only,L=c.w?[]:c.q.filter(n=>!only||!right(n)),any=RP.some(rpBad);
     return `<div class="xph"><div class="xrh2"><h2>${esc(t('xs_'+c.s))} ${c.i+1}: ${esc(nm(c.p))}</h2><div class="xro">${any&&!c.w?`<button class="sw" type="button" data-x="only" aria-pressed="${only}"><i></i><span>${esc(t('xe_ow'))}</span></button>`:''}<button class="sw" type="button" data-pyt aria-pressed="${!document.body.classList.contains('no-py')}"><i></i><span>Pinyin</span></button></div></div>${c.w?`<p>${esc(t('xe_wself'))}</p><p class="cmst" id="cmS" role="status">${cmSt()}</p>`:''}</div>${c.w?'':L.length?`<div class="xrn" role="group" aria-label="${esc(t('xe_rnn'))}">${L.map(n=>{const ok=right(n);return `<button type="button" data-rq="${n}" class="${ok?'ok':'no'}" aria-label="${esc(t('xe_rnq',{n}))} ${esc(t(ok?'xe_right':'wrong'))}">${n}</button>`}).join('')}</div>`:`<p class="mute">${esc(t('xe_p0'))}</p>`}
@@ -2307,16 +2337,21 @@ async function openExam(id,el){
   const line=(z,p,ev,sp)=>`<div class="xli">${sp?`<b>${esc(sp)}</b>`:''}<div><div class="zs">${markEv(z,ev)}</div>${pyl(p)}</div></div>`;
   const evs=q=>{const L=q.flatMap(n=>Q[n].ev||[]);return L.length?L:null};
   function ropts(n){const q=Q[n];return `<div class="opts xo${ol(n).length===3?' c3':len(n)<4?' b4':''}">${ol(n).map(o=>`<div class="opt ${o[0]===q.a?'right':o[0]===st.a[n]?'wrong':''}"><span class="l">${o[0]}</span><span class="v zs">${esc(o[1])}${o[2]?`<span class="py">${esc(o[2])}</span>`:''}</span></div>`).join('')}</div>`}
-  function verdict(n,tx){const q=Q[n],ok=right(n),b=q.k==='chr'?own(n):st.a[n];return `<div class="eh"><span class="tg${ok?' ok':''}">${esc(ok?t('xe_right'):b==null||b===''?t('blank'):t('wrong'))}</span>${ok?'':`<span>${esc(t('answer'))} <b>${esc(q.a)}${tx?' '+esc(tx):''}</b></span>`}${!ok&&tx&&b?`<span class="mute">${esc(t('xe_you'))} ${esc(b)}${q.k==='pic'?'':' '+esc(otx(n,b))}</span>`:''}</div>${q.vi?`<p class="xwh">${esc(LANG==='en'&&q.en?q.en:q.vi)}</p>`:''}`}
+  function verdict(n,tx){const q=Q[n],ok=right(n),b=q.k==='chr'?own(n):st.a[n];return `<div class="eh"><span class="tg${ok?' ok':''}">${esc(ok?t('xe_right'):b==null||b===''?t('blank'):t('wrong'))}</span>${ok?'':`<span>${esc(t('answer'))} <b>${esc(q.a)}${tx?' '+esc(tx):''}</b></span>`}${!ok&&tx&&b?`<span class="mute">${esc(t('xe_you'))} ${esc(b)}${PICK[q.k]?'':' '+esc(otx(n,b))}</span>`:''}</div>${q.vi?`<p class="xwh">${esc(LANG==='en'&&q.en?q.en:q.vi)}</p>`:''}`}
   const okc=q=>q.every(right)?' allok':'';
   const art=(q,h,say)=>`<article class="xrc${okc(q)}"${q.length===1?` data-qa="${q[0]}"`:''}><div class="xtl"><b>${num(q)}</b>${say?`<button class="say" type="button" data-xs="${q[0]}" aria-label="${esc(t('listen'))}">${ICON}</button>`:''}</div>${h}</article>`;
   const ques=(n,many)=>`<div class="xrq${many?' so':''}" data-qa="${n}">${many?`<b class="xqn">${n}</b>`:''}<div class="xz">${esc(Q[n].q[0])}${pyl(Q[n].q[1])}${(Q[n].x||[]).map(x=>`<div class="xst1">${esc(x)}</div>`).join('')}</div>${ropts(n)}${verdict(n)}</div>`;
   const paras=(z,p,f,ev)=>{const P=(p||'').split('\n');return z.split('\n').map((x,i)=>`<div class="xli"><div><div class="zs">${(f?esc(x).replace(/【(\d+)】/g,(y,n)=>f(+n)):und(markEv(x,ev)))}</div>${pyl(P[i])}</div></div>`).join('')};
   const script=q=>{const a=Q[q[0]],e=evs(q);return a.l?a.l.map(l=>line(l[1],l[2],e,l[0])).join(''):paras(a.t,a.py,null,e)};
   const fillr=n=>`<mark>${esc(otx(n,Q[n].a))}</mark><sup>${n}</sup>`;
+  /* các tranh của câu: tranh đúng nổi bật, tranh đã chọn sai viền đỏ */
+  const tranh=(n,I,c0)=>{const a=Q[n].a,b=st.a[n];return `<div class="xpo${c0||''}">${I.map(o=>{const c=o[0]===a?'right':o[0]===b?'wrong':'';return `<figure class="${c}">${img(o[1],t('xe_pic',{l:o[0]}))}<figcaption><b>${o[0]}</b>${c?`<small>${esc(t(c==='right'?'xe_key':'xe_you1'))}</small>`:''}</figcaption></figure>`}).join('')}</div>`};
   const REV={
     /* chọn tranh: để đủ các tranh như lúc làm bài, tranh đúng nổi bật, tranh đã chọn sai viền đỏ */
-    pic:g=>g.q.map(n=>{const a=Q[n].a,b=st.a[n];return art([n],`<div class="xpo">${g.im.map(o=>{const c=o[0]===a?'right':o[0]===b?'wrong':'';return `<figure class="${c}">${img(o[1],t('xe_pic',{l:o[0]}))}<figcaption><b>${o[0]}</b>${c?`<small>${esc(t(c==='right'?'xe_key':'xe_you1'))}</small>`:''}</figcaption></figure>`}).join('')}</div>${script([n])}${verdict(n,' ')}`,1)}).join(''),
+    p3:g=>g.q.map(n=>art([n],tranh(n,Q[n].im,' x3p')+script([n])+verdict(n,' '),1)).join(''),
+    picr:g=>g.q.map(n=>art([n],tranh(n,g.im)+`<div class="xli"><div><div class="zs">${esc(Q[n].z[0])}</div>${pyl(Q[n].zp[0])}</div></div>`+verdict(n,' '))).join(''),
+    comp:g=>g.q.map(n=>art([n],oChu(Q[n].w,Q[n].ps,Q[n].c,2)+verdict(n,otx(n,Q[n].a)))).join(''),
+    pic:g=>g.q.map(n=>art([n],tranh(n,g.im)+script([n])+verdict(n,' '),1)).join(''),
     mc:g=>art(g.q,script(g.q)+g.q.map(n=>Q[n].q?ques(n,g.q.length>1):`<div class="xrq">${ropts(n)}${verdict(n)}</div>`).join(''),1),
     match:g=>g.q.map(n=>art([n],`<div class="xli"><div><div class="zs">${esc(Q[n].z[0])}</div>${pyl(Q[n].zp[0])}</div></div><div class="xli"><div><div class="zs"><mark>${esc(otx(n,Q[n].a))}</mark></div>${pyl((g.b.find(o=>o[0]===Q[n].a)||[])[2])}</div></div>${verdict(n,otx(n,Q[n].a))}`)).join(''),
     bank:g=>g.q.map(n=>art([n],`<div class="xz">${Q[n].z.map((l,i)=>`<div>${esc(l).replace('（）',()=>`<mark>${esc(otx(n,Q[n].a))}</mark>`)}${pyl(Q[n].zp[i])}</div>`).join('')}</div>${verdict(n,otx(n,Q[n].a))}`)).join(''),
@@ -2351,17 +2386,17 @@ async function openExam(id,el){
     /* mỗi câu giữ đáp án riêng: chọn câu này không đụng tới câu khác, bấm lại đáp án đã chọn cũng không mất */
     const o=e.target.closest('button.opt');if(o&&st.st==='run'){const n=+o.dataset.n,l=o.dataset.l;st.a[n]=l;
       $$e(`button.opt[data-n="${n}"]`).forEach(x=>{const on=x.dataset.l===l;x.classList.toggle('sel',on);x.setAttribute('aria-pressed',on)});
-      $$e(`[data-g="${n}"]`).forEach(g=>{g.textContent=otx(n,l);g.classList.add('f')});const r=$e(`[data-r="${n}"]`);if(r)r.textContent=otx(n,l);
+      $$e(`[data-g="${n}"]`).forEach(g=>{g.textContent=otx(n,l);g.classList.add('f')});const r=$e(`[data-r="${n}"]`);if(r)r.innerHTML=oh(oo(n,l));
       count();save()}};
   const later=()=>{clearTimeout(me.wt);me.wt=setTimeout(save,300)};
   el.oninput=e=>{const d=e.target.dataset||{};if(st.st!=='run')return;if(d.c){st.a[d.c]=e.target.value;count();later()}else if(d.w){st.w[d.w]=e.target.value;wnote(+d.w);count();later()}};
   if(st.st==='done')result();else if(st.st==='run')run();else intro();
 }
 /* Trang Thi thử: mỗi cấp độ một hàng ngang gồm cấp độ, cấu trúc đề và các đề của cấp đó. Thêm đề vào EXAMS là cấp đó tự mở.
-   Đạt: điểm nghe và đọc trung bình từ 60, phần viết không tính vì cần cô chấm */
-const exPass=r=>exScore(r.n)+exScore(r.d)>=120;
+   Đạt: điểm nghe và đọc trung bình từ 60. HSK 2 tính cả phần viết vì máy chấm được; từ HSK 3 phần viết không tính vì cần cô chấm */
+const exPass=r=>{const P=[r.n,r.d,r.v].filter(Boolean);return P.reduce((a,p)=>a+exScore(p),0)/P.length>=60};
 const examCell=x=>{const s=exLoad(x.id),r=s.res,nm=esc(exName(x)),B=(c,k)=>`<a class="btn ${c}" href="#${x.id}" aria-label="${esc(t(k))}: ${nm}">${esc(t(k))}</a>`,ok=s.st==='done'&&exPass(r);
-  return `<div class="xl1"><a class="t" href="#${x.id}" aria-label="${nm}">${esc(t('xe_sn',{n:x.n}))}</a><div class="prog">${s.st==='done'?`<b class="dat${ok?' ok':''}">${esc(t(ok?'xe_ok1':'xe_ok0'))}</b> ${esc(t('xe_done',{a:exScore(r.n),b:exScore(r.d)}))}`:s.st==='run'?esc(t('xe_run',{s:t('xs_'+s.sec)})):`<span class="no">${esc(t('pr_new'))}</span>`}</div><div class="xbt">${s.st==='done'?B('c-xong','xe_fin')+`<button class="btn c-lai" type="button" data-xre="${x.id}" aria-label="${esc(t('xe_re'))}: ${nm}">${esc(t('xe_re'))}</button>`:s.st==='run'?B('c-tiep','pr_go'):B('c-vao','xe_in')}</div></div>`};
+  return `<div class="xl1"><a class="t" href="#${x.id}" aria-label="${nm}">${esc(t('xe_sn',{n:x.n}))}</a><div class="prog">${s.st==='done'?`<b class="dat${ok?' ok':''}">${esc(t(ok?'xe_ok1':'xe_ok0'))}</b> ${esc(t(r.v?'xe_done2':'xe_done',{a:exScore(r.n),b:exScore(r.d),c:r.v?exScore(r.v):0}))}`:s.st==='run'?esc(t('xe_run',{s:t('xs_'+s.sec)})):`<span class="no">${esc(t('pr_new'))}</span>`}</div><div class="xbt">${s.st==='done'?B('c-xong','xe_fin')+`<button class="btn c-lai" type="button" data-xre="${x.id}" aria-label="${esc(t('xe_re'))}: ${nm}">${esc(t('xe_re'))}</button>`:s.st==='run'?B('c-tiep','pr_go'):B('c-vao','xe_in')}</div></div>`};
 const examLevels=id=>LEVELS.filter(lv=>!id||lv.id===id).sort((a,b)=>!!lvExams(b.id).length-!!lvExams(a.id).length).map(lv=>{const E=lvExams(lv.id);
   return `<section class="xlv${E.length?'':' lock'}" aria-label="${lv.name}"><div class="xlh"><div class="big">${glyph(lv.zh)}</div><div><h2 class="nm">${lv.name}</h2><div class="sub">${esc(exSum(lv.id)).replace(/([,，])\s*/,'$1 <br>')}</div></div></div><dl class="xlk">${HSK30[lv.id].p.map((p,i)=>`<div><dt>${esc(t(['ex_l','ex_r','ex_w'][i]))}</dt><dd>${esc(t('ex_q',{n:p[0]}))}</dd><dd>${esc(t('ex_m',{m:p[1]}))}</dd></div>`).join('')}</dl><div class="xlx">${E.length?E.map(examCell).join(''):`<p class="xno">${LOCK}${esc(t('no_exam'))}</p>`}</div></section>`}).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-xre]');if(!b)return;const id=b.dataset.xre;dlg(t('xe_redo'),t('xe_re'),t('cancel'),()=>{LS.set(id+':bai',exNew(id));location.hash='#'+id},()=>b.focus())});
