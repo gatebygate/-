@@ -2022,7 +2022,7 @@ const when=s=>{const d=new Date(s);if(isNaN(d))return '';const p=n=>String(n).pa
 function lopOf(){const M=new Map();(DS.cls||[]).forEach(x=>M.set(clsK(x.c),{k:clsK(x.c),c:x.c,A:[]}));(DS.acc||[]).forEach(a=>{const k=clsK(a.c);if(!M.has(k))M.set(k,{k,c:a.c,A:[]});M.get(k).A.push(a)});
   return [...M.values()].sort((a,b)=>a.c.localeCompare(b.c,'vi',{numeric:true}))}
 const nvCon=()=>{const td=dayNo(Date.now());return (DS.tasks||[]).filter(x=>x.due?isoDay(x.due)>=td:liveT(x,td))}; /* nhiệm vụ còn hạn */
-const goc=()=>isDemo()?'https://gatebygate.github.io/-/':location.origin+location.pathname;
+const goc=()=>isDemo()?'https://lingzhilaoshi.github.io/':location.origin+location.pathname;
 function drawLop(box,msg){const L=lopOf(),T=nvCon(),D={},LA=new Map(),n=L.reduce((a,x)=>a+x.A.length,0),add=DS.ln||!L.length,co0=new Set(L.map(x=>x.k)),goi=add?[...new Map([...(DS.rows||[]),...(DS.ticks||[])].map(r=>splitName(r.name).c).filter(c=>c&&!co0.has(clsK(c))).map(c=>[clsK(c),c.toLocaleUpperCase('vi')])).values()].sort().slice(0,8):[];
   if(L.length===1&&DS.lo===undefined)DS.lo=L[0].k;
   doneOf(T,DS.rows||[],DS.ticks||[]).forEach(d=>{D[d.k]=(D[d.k]||0)+1});[...(DS.rows||[]),...(DS.ticks||[])].forEach(r=>{const k=akey(r.name),x=+new Date(r.t);if(x>(LA.get(k)||0))LA.set(k,x)});
@@ -2273,7 +2273,7 @@ const tinOk=p=>[...p.Q,...p.N].some(r=>r.s!=null||r.note);
 function tinLog(r){const f=wrBase(r.lesson),n=first(r.name),d=dayNo(Date.now()),G=LS.get('dsgr',{})||{};if(!G[f]||G[f].d!==d)G[f]={d,n:[]};if(!G[f].n.includes(n)){G[f].n.push(n);LS.set('dsgr',G)}}
 /* tên các bạn cô chấm trong ngày hôm nay; chưa chấm ai hôm nay thì lấy tất cả các bạn đã được chấm */
 function tinText(f){const M=[...(wrGroup().get(f)||new Map()).values()].filter(tinOk).map(p=>first(p.name)),g=(LS.get('dsgr',{})||{})[f],S=g&&g.d===dayNo(Date.now())?g.n.filter(n=>M.includes(n)):[];
-  return t('tin_tx',{b:nxName(f),x:(S.length?S:M).join(LANG==='zh'?'、':', '),u:(isDemo()?'https://gatebygate.github.io/-/':location.origin+location.pathname)+'#nhan-xet'})}
+  return t('tin_tx',{b:nxName(f),x:(S.length?S:M).join(LANG==='zh'?'、':', '),u:(isDemo()?'https://lingzhilaoshi.github.io/':location.origin+location.pathname)+'#nhan-xet'})}
 async function copyTx(s){try{await navigator.clipboard.writeText(s);return true}catch(e){const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e2){}a.remove();return ok}}
 async function tinCopy(b,box){const f=okF(DS.f)?DS.f:latestL().id,s=tinText(f),ok=await copyTx(s),T=box.querySelector('#tinB');if(T){T.hidden=false;T.innerHTML=`<p class="${ok?'ok':'err'}" role="status">${esc(t(ok?'tin_ok':'tin_err'))}</p><p class="tintx">${esc(s)}</p>`}
   if(!ok&&T)T.scrollIntoView({block:'center'});const old=t('tin_b');b.textContent=t(ok?'tin_ok1':'tin_b');setTimeout(()=>{b.textContent=old},5000)}
