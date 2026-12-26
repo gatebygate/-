@@ -912,6 +912,45 @@ tr.onr{scroll-margin-top:calc(var(--hh,0px) + 12px)}tr.onr.dgm td{border-bottom-
 .xrow .xout{flex:none;padding:0 16px;margin-right:4px}
 #dlgAlt[hidden],#dlgSub[hidden]{display:none}#dlg p#dlgSub{margin:-8px 0 16px;font-size:16px;line-height:1.5;color:var(--mute)}#dlg:has(#dlgAlt:not([hidden])) #dlgMsg{font-size:19px;font-weight:700}
 @media(max-width:620px){.xrow .xout{order:-3;margin:0;min-height:36px;padding:0 12px}.xrow .xst{order:-2;width:auto;flex:1;justify-content:flex-end;margin:0;gap:16px}.xrow::before{content:"";order:-1;width:100%;height:7px}#dlg:has(#dlgAlt:not([hidden])) .btn{flex:1 1 auto}}
+
+/* ---------- Ô đăng nhập và đăng ký ---------- */
+.lgh button{width:auto;height:auto;margin:0;color:var(--mute)}#lgx{flex:none;width:44px;height:44px;margin:-8px -14px -8px 0;font-size:18px}
+.ltabs.lgm{gap:24px}.ltabs.lgm button{min-height:46px;font:400 27px/1.2 var(--vi);color:var(--mute)}.ltabs.lgm button.on{color:var(--ink)}
+.lgf select.in{padding-right:36px;background:var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235F6866' stroke-width='1.6'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}.lgf select.in:invalid{color:var(--mute)}
+.lgf .hint{line-height:1.5}.lgf .nmh{line-height:1.45}#lgd{max-height:calc(100dvh - 24px);overflow-y:auto}#lgd .btn+.hint{margin-top:14px}
+.hmo.nvlg{max-width:none}.nvlg p{margin:0 0 14px}#lgch{margin:4px 0 0}.nvlg .cta{margin:0;display:flex;flex-wrap:wrap;gap:10px}
+/* ---------- Danh sách: Lớp học, giao nhiệm vụ theo lớp ---------- */
+.lps{border-top:1px solid var(--line)}.lp{border-bottom:1px solid var(--line)}.lp h3{margin:0;font:inherit}
+.lp h3 button{display:grid;grid-template-columns:minmax(120px,1.2fr) 1fr 1.2fr 24px;align-items:baseline;gap:6px 20px;width:100%;min-height:64px;padding:14px 0;border:0;background:none;text-align:left;font-size:16px;color:var(--mute)}
+.lp h3 b{font:400 27px/1.2 var(--vi);color:var(--ink);font-variant-numeric:lining-nums;overflow-wrap:anywhere}.lp h3 i{font-style:normal;font-size:13px;text-align:right}.lp.op h3 i{transform:rotate(180deg);text-align:left}.lp h3 button:hover b{color:var(--pri)}
+.lpb{padding:2px 0 26px}.lpa{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}.lpa .btn{min-height:42px}.lpa>span{display:flex;flex-wrap:wrap;gap:0 20px;margin-left:8px}.lpa .lnk{min-height:42px;font-size:15px}
+.lpm p{margin:14px 0 0;font-size:15.5px;max-width:70ch}.lpm .ok{color:var(--ok);font-weight:600}.lpm .lpu{margin-top:6px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.lpb .dstw{margin-top:14px}.lpt td.k b{font:400 20px/1 var(--vi);font-variant-numeric:lining-nums}.lpt td:last-child{width:1%}.lpt td .lnk{padding:6px 0}.lpt th:first-child,.lpt td:first-child{padding-left:0}.lpt th:last-child,.lpt td:last-child{padding-right:0;text-align:right}
+.lp0{margin:18px 0 0;max-width:74ch;font-size:16px;color:var(--mute)}.lpf{margin:14px 0 22px}.lpf label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}.lpf .row{display:flex;flex-wrap:wrap;gap:10px}
+.lpf .in{flex:1 1 180px;max-width:280px;min-width:0;height:46px;padding:0 12px;border:0;border-radius:var(--r1);background:var(--field);color:var(--ink);font:400 16px var(--ui);box-shadow:inset 0 0 0 1px var(--line)}.lpf .in:focus{outline:0;box-shadow:inset 0 0 0 2px var(--ink)}.lpf .btn{min-height:46px}.lpf .mute{margin:8px 0 0;font-size:15px}.lpf .chs{margin-top:8px}
+.nvc{margin-bottom:18px}.nvc>b{display:block;font-size:14px;margin-bottom:6px}.nvc .mute{margin:8px 0 0;font-size:15px}.chs{display:flex;flex-wrap:wrap;gap:8px}
+.chs button{min-height:44px;padding:0 16px;border:0;border-radius:var(--r1);background:var(--field);color:var(--ink);font:600 15.5px var(--ui);box-shadow:inset 0 0 0 1px var(--line)}.chs button.on{background:var(--ink);color:var(--page);box-shadow:none}.nvc .chs button.on::before{content:"";display:inline-block;width:5px;height:10px;margin:0 10px 1px 1px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(42deg);vertical-align:0}#lgd:has(#fbx) .lgh b{font-size:28px}
+.lop{display:inline-block;margin-right:10px;padding:0 8px;border-radius:2px;box-shadow:inset 0 0 0 1px var(--ink);font:700 13px/22px var(--ui);color:var(--ink);vertical-align:1px}.lop.chung{box-shadow:inset 0 0 0 1px var(--line);font-weight:400;color:var(--mute)}
+#dsBody #dsCls{margin:0 0 6px}.gon1{display:none}#dsBody .nvh .sum{flex:1 1 140px}
+@media(max-width:760px){.dai1{display:none}.gon1{display:inline}.dsh .filters.dsmode{gap:0 16px}.filters.dsmode button{font-size:17px}.lp h3 button{grid-template-columns:minmax(0,1fr) 20px;gap:2px 12px}.lp h3 b{grid-column:1}.lp h3 span{grid-column:1;font-size:15px}.lp h3 span+span{margin-top:-1px}.lp h3 i{grid-column:2;grid-row:1/4;align-self:center}.lpa .btn{flex:1 1 160px}.lpa>span{margin:0;width:100%;justify-content:space-between}.lpt th,.lpt td{padding-left:8px;padding-right:8px}.ltabs.lgm button{font-size:25px}}
+@media(min-width:761px) and (max-width:900px){.nav a[data-r=home]{display:none}#accN{display:none}.top{flex-wrap:nowrap}}
+@media(max-width:480px){html[lang=en] .nav{font-size:13.5px}}
+@media(max-width:350px){html[lang=en] .nav{font-size:12.5px}.top{gap:0 8px;padding-left:12px;padding-right:12px}.logo .zh{font-size:18px}.nav{gap:8px;font-size:13.5px}.ctl{width:42px}.lang button{min-width:42px;padding:0 4px}#lgBtn,.acc .av{width:32px;height:32px;min-height:32px}}
+@media(max-width:560px){.lpt td.i,.lpt th.i{display:none}.lpt td.n,.lpt th:nth-child(2){padding-left:0}}
+
+/* ---------- Bảng xếp hạng có lửa ---------- */
+#hmR{container:xh/inline-size}.xhl{position:relative}.lua{position:absolute;z-index:0;pointer-events:none}
+.xf{position:relative;z-index:1}.chay .xf{color:#470A0A}.xh .xn{overflow-wrap:normal;text-wrap:balance}
+.xhl .xh{grid-template-columns:52px minmax(0,1fr) auto 66px;gap:0 16px;min-height:0}.xhl .xh>*{position:relative;z-index:1}.x2{display:contents}
+.xhl .xr{grid-area:1/1}.xhl .xn{grid-area:1/2;padding-right:14px}.xhl .tem{grid-area:1/3;position:relative;z-index:1}.xhl .xp{grid-area:1/4}.xhl .xc{grid-area:2/2;position:relative;z-index:1;margin-top:17px;font-size:14.5px;line-height:1.3;color:var(--mute)}.xhl .me .xc{color:var(--pri);font-weight:600}
+.xhl .xh1{padding:52px 0 26px}.xhl .xh2{padding:40px 0 22px}.xhl .xh3{padding:32px 0 20px}.xhl .xh:has(.xc){padding-bottom:14px}
+.xhl .xf{font-weight:800;line-height:1.3}.xh1 .xf{font-size:24px}.xh2 .xf{font-size:21px}.xh3 .xf{font-size:19px}.xh1 .dai{font-size:20px}.xh2 .dai{font-size:18.5px}.xh3 .dai{font-size:17.5px}
+#xhT{position:relative}.xhb .xf{display:inline-block;font-size:18px;font-weight:800;line-height:1.3}.xhb .t1 .xf{font-size:19px}.xhb tr:has(.xf) td{padding-top:26px;padding-bottom:14px}.xhb tr.t1:has(.xf) td{padding-top:36px}.xhb tr.t2:has(.xf) td{padding-top:30px}.xhb tr:has(.xf) td.n{padding-left:26px}.xhb tr:has(.xf) td.n small{margin-top:9px}.xhb:has(.xf) th:nth-child(2),.xhb:has(.xf) td.n{padding-left:26px}
+@container xh (max-width:499px){.xhh{display:none}.xhl .xh{grid-template-columns:38px minmax(0,1fr) auto;gap:0 12px}.xhl .xr{font-size:38px}.xhl .xn,.xhl .x2{margin-left:12px}.xhl .xn{padding-right:8px}.xhl .xp{grid-area:1/3}
+  .xhl .x2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;grid-area:2/2/3/4;margin-top:20px}.xhl .xh2 .x2{margin-top:17px}.xhl .xh3 .x2{margin-top:15px}.xhl .xc{margin:0}.xhl .xh,.xhl .xh:has(.xc){padding-bottom:16px}}
+/* máy đời cũ chưa có container query thì xét theo bề ngang màn hình */
+@supports not (container-type:inline-size){@media(max-width:600px){.xhh{display:none}.xhl .xh{grid-template-columns:38px minmax(0,1fr) auto;gap:0 12px}.xhl .xr{font-size:38px}.xhl .xn,.xhl .x2{margin-left:12px}.xhl .xn{padding-right:8px}.xhl .xp{grid-area:1/3}
+  .xhl .x2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;grid-area:2/2/3/4;margin-top:20px}.xhl .xh2 .x2{margin-top:17px}.xhl .xh3 .x2{margin-top:15px}.xhl .xc{margin:0}.xhl .xh,.xhl .xh:has(.xc){padding-bottom:16px}}}
 </style>
 </head>
 <body>
@@ -1193,15 +1232,19 @@ Object.assign(T.vi,{"xk_p3": "Chọn 1 trong 3 tranh", "xk_p3_d": "Nghe câu ng�
 Object.assign(T.vi,{"xo_out": "Thoát", "xo_q": "Lưu bài trước khi thoát?", "xo_sub": "Lưu thì lần sau vào làm tiếp từ chỗ này. Không lưu thì bài làm lần này bị xoá.", "xo_save": "Lưu và thoát", "xo_drop": "Không lưu", "xe_r3": "Muốn nghỉ giữa chừng thì bấm Thoát rồi chọn lưu bài, lần sau vào làm tiếp từ chỗ đó."});
 Object.assign(T.en,{"xo_out": "Exit", "xo_q": "Save your work before you leave?", "xo_sub": "If you save, you can pick up here next time. If you don’t, this attempt will be deleted.", "xo_save": "Save and exit", "xo_drop": "Don’t save", "xe_r3": "Need a break? Press Exit and choose to save. Next time you can pick up where you stopped."});
 Object.assign(T.zh,{"xo_out": "退出", "xo_q": "退出前要保存吗？", "xo_sub": "保存的话，下次可以接着做；不保存，这次做的就没有了。", "xo_save": "保存并退出", "xo_drop": "不保存", "xe_r3": "中途想休息，就点“退出”并保存，下次可以接着做。"});
+Object.assign(T.vi,{"lg_r": "Đăng ký", "lg_c0": "Chọn lớp", "lg_ch": "Không thấy lớp của bạn thì nhắn cô nhé.", "lg_np": "Từ 4 ký tự trở lên", "lg_e4": "Mật khẩu cần từ 4 ký tự trở lên.", "lg_e2": "Chọn hoặc ghi lớp nhé.", "lg_note": "Cô xem được điểm và câu bạn viết. Tên 3 bạn xong nhiều nhiệm vụ nhất hiện ở trang chủ, ai mở web cũng thấy. Câu bạn đặt ở Ngữ pháp và bài viết thi thử hiện kèm tên cho các bạn cũng đã viết.", "e_none": "Chưa có tài khoản với tên và lớp này. Chưa đăng ký thì bấm Đăng ký nhé.", "e_exists": "Tên này đã có tài khoản trong lớp. Nếu là bạn thì chọn Đăng nhập, nếu trùng tên bạn khác thì ghi thêm họ hoặc tên đệm.", "e_cls": "Lớp này chưa có trong danh sách của cô.", "e_limit": "Hôm nay đăng ký nhiều quá rồi, mai thử lại nhé.", "lg_demo": "Bản xem thử: đăng nhập bằng Minh Anh, HSK4A, 123456, hoặc đăng ký một tên bất kỳ.", "wel_t": "Chào {n}!", "wel_s": "Tài khoản lớp {c} đã xong. Máy này nhớ sẵn, lần sau vào là học luôn.", "nv_login": "Đăng nhập để xem nhiệm vụ của lớp bạn.", "nv_count2": "Lớp {c}, đã xong {d}/{n} việc", "nv_empty_c": "Cô chưa giao việc mới cho lớp {c}.", "xh_join": "Đăng nhập để lên bảng xếp hạng", "send_nm": "Đăng nhập để gửi bài này cho cô", "xe_nm": "Đăng nhập để gửi bài và xem các bạn khác viết gì", "cm_nm": "Đăng nhập để gửi bài và xem các bạn khác viết gì", "cm_nm2": "Đăng nhập để gửi câu và xem các bạn khác viết gì", "nv_name": "Đăng nhập để được tính điểm", "nx_nm": "Đăng nhập để xem nhận xét của cô.", "nx_nmb": "Đăng nhập", "send_auth": "Phiên đăng nhập đã hết. Đăng nhập lại để gửi nhé.", "ds_m_lop": "Lớp học", "lp_sum": "{c} lớp, {n} học sinh", "lp_new": "Thêm lớp", "lp_new_l": "Tên lớp mới", "lp_new_ok": "Tạo lớp", "lp_new_h": "Học sinh đăng ký sẽ chọn lớp trong danh sách này.", "lp_none": "Chưa có lớp nào. Tạo lớp trước, học sinh đăng ký sẽ chọn lớp trong danh sách này.", "lp_made": "Đã tạo lớp {c}. Chép link đăng ký rồi gửi cho học sinh nhé.", "lp_n": "{n} học sinh", "lp_t": "{n} nhiệm vụ đang giao", "lp_give": "Giao nhiệm vụ cho lớp", "lp_link": "Chép link đăng ký", "lp_link_ok": "Đã chép. Gửi link này vào nhóm lớp, học sinh mở ra là đăng ký đúng lớp {c}.", "lp_link_no": "Máy chưa chép được, bạn bôi đen link này rồi chép nhé:", "lp_ren": "Đổi tên lớp", "lp_del": "Xoá lớp", "lp_del_q": "Xoá lớp {c}?", "lp_del_s": "{n} tài khoản học sinh và {t} nhiệm vụ của lớp cũng bị xoá. Điểm và bài viết đã nộp vẫn còn.", "lp_add": "Thêm học sinh", "lp_e0": "Chưa có học sinh nào đăng ký lớp này. Chép link đăng ký rồi gửi vào nhóm lớp nhé.", "lp_c_nv": "Nhiệm vụ", "lp_c_at": "Học gần nhất", "lp_ed": "Sửa", "lp_ed_t": "Sửa học sinh", "lp_ad_t": "Thêm học sinh vào {c}", "lp_pw": "Mật khẩu mới", "lp_pw_ph": "Để trống nếu không đổi", "lp_save": "Lưu", "lp_rm": "Xoá học sinh này", "lp_dup": "Đã có lớp tên này rồi.", "lp_dup2": "Trong lớp đã có bạn tên này.", "lp_no": "Đã nộp bài nhưng chưa đăng ký: {x}.", "lp_mv": "Điểm và bài viết cũ vẫn đi theo học sinh.", "ds_x_xh": "Xếp hạng", "lp_never": "chưa học", "acc_mv": "Cô vừa đổi thông tin của bạn", "lp_goi": "Lớp học sinh từng ghi khi nộp bài, bấm vào để tạo:", "nf_c": "Giao cho", "nf_c0": "Muốn giao riêng từng lớp thì thêm lớp ở mục Lớp học trước.", "nf_done": "Đã giao cho {c}. Học sinh thấy ngay ở trang chủ.", "nf_all": "Tất cả các lớp", "nf_b0": "Giao cho tất cả các lớp", "nf_b1": "Giao cho lớp {c}", "nf_bn": "Giao cho {n} lớp", "nl_n": "{n} nhiệm vụ đang giao"});
+Object.assign(T.en,{"lg_r": "Sign up", "lg_c0": "Choose your class", "lg_ch": "Can’t find your class? Ask your teacher.", "lg_np": "At least 4 characters", "lg_e4": "Use at least 4 characters for the password.", "lg_e2": "Choose or enter your class.", "lg_note": "Your teacher can see your scores and sentences. The 3 students with the most finished assignments appear on the home page, where anyone can see them. Sentences you post in Grammar and your mock test writing are shown with your name to classmates who have done theirs.", "e_none": "There’s no account with this name and class. New here? Choose Sign up.", "e_exists": "This name already has an account in this class. If it’s yours, choose Sign in. If not, add your family or middle name.", "e_cls": "This class isn’t on your teacher’s list.", "e_limit": "Too many sign-ups today. Please try again tomorrow.", "lg_demo": "Preview: sign in as Minh Anh, HSK4A, 123456, or sign up with any name.", "wel_t": "Welcome, {n}!", "wel_s": "Your account for {c} is ready. You’ll stay signed in on this device.", "nv_login": "Sign in to see your class’s assignments.", "nv_count2": "Class {c}, {d} of {n} done", "nv_empty_c": "No new assignments for {c}.", "xh_join": "Sign in to join the leaderboard", "send_nm": "Sign in to send this to your teacher", "xe_nm": "Sign in to submit this and see what your classmates wrote", "cm_nm": "Sign in to submit this and see what your classmates wrote", "cm_nm2": "Sign in to post this and see what your classmates wrote", "nv_name": "Sign in to earn points", "nx_nm": "Sign in to see your teacher’s feedback.", "nx_nmb": "Sign in", "send_auth": "You’ve been signed out. Sign in again to send it.", "ds_m_lop": "Classes", "lp_sum": "{c} {c|class|classes}, {n} {n|student|students}", "lp_new": "Add class", "lp_new_l": "New class name", "lp_new_ok": "Create class", "lp_new_h": "Students choose from this list when they sign up.", "lp_none": "No classes yet. Create one first, and students can choose it when they sign up.", "lp_made": "{c} is ready. Copy the sign-up link and send it to your students.", "lp_n": "{n} {n|student|students}", "lp_t": "{n} open {n|assignment|assignments}", "lp_give": "Assign work", "lp_link": "Copy sign-up link", "lp_link_ok": "Copied. Send it to your class group. It opens the sign-up form with {c} already selected.", "lp_link_no": "Couldn’t copy it for you. Select this link and copy it:", "lp_ren": "Rename class", "lp_del": "Delete class", "lp_del_q": "Delete {c}?", "lp_del_s": "This also deletes {n} student {n|account|accounts} and {t} {t|assignment|assignments} for this class. Submitted scores and writing stay in the list.", "lp_add": "Add student", "lp_e0": "No one has signed up for this class yet. Copy the sign-up link and send it to your class group.", "lp_c_nv": "Assignments", "lp_c_at": "Last active", "lp_ed": "Edit", "lp_ed_t": "Edit student", "lp_ad_t": "Add a student to {c}", "lp_pw": "New password", "lp_pw_ph": "Leave blank to keep the current one", "lp_save": "Save", "lp_rm": "Delete this student", "lp_dup": "There’s already a class with this name.", "lp_dup2": "There’s already a student with this name in the class.", "lp_no": "Submitted work but no account yet: {x}.", "lp_mv": "Past scores and writing stay with the student.", "ds_x_xh": "Ranking", "lp_never": "not yet", "acc_mv": "Your teacher updated your details", "lp_goi": "Classes students entered with their work. Tap one to create it:", "nf_c": "Assign to", "nf_c0": "To assign work class by class, add your classes under Classes first.", "nf_done": "Assigned to {c}. Students can see it on the home page now.", "nf_all": "All classes", "nf_b0": "Assign to all classes", "nf_b1": "Assign to {c}", "nf_bn": "Assign to {n} classes", "nl_n": "{n} open {n|assignment|assignments}", "nav_levels_x": "Tests"});
+Object.assign(T.zh,{"lg_r": "注册", "lg_c0": "请选择班级", "lg_ch": "找不到你的班级？告诉老师一声。", "lg_np": "至少 4 个字符", "lg_e4": "密码至少要 4 个字符。", "lg_e2": "请选择或填写班级。", "lg_note": "老师能看到你的分数和句子。完成任务最多的三个人，名字会显示在首页，打开网站的人都能看到。语法造句和模拟考试里写的内容，会和名字一起给也写过的同学看。", "e_none": "没有这个姓名和班级的账号。还没注册的话，请点“注册”。", "e_exists": "班里已经有这个名字的账号。如果是你，请点“登录”；如果是同名同学，请写上全名。", "e_cls": "老师的名单里没有这个班级。", "e_limit": "今天注册的人太多了，请明天再试。", "lg_demo": "预览版：可以用 Minh Anh, HSK4A, 123456 登录，也可以随便注册一个名字。", "wel_t": "{n}，欢迎你！", "wel_s": "{c} 班的账号建好了。这台设备会记住你，下次可以直接学习。", "nv_login": "登录后可以看到你们班的任务。", "nv_count2": "{c} 班，已完成 {d}/{n}", "nv_empty_c": "老师还没有给 {c} 班布置新任务。", "xh_join": "登录后可以上排行榜", "send_nm": "登录后把这次练习发给老师", "xe_nm": "登录后交上试卷，再看看同学们写了什么", "cm_nm": "登录后交上试卷，再看看同学们写了什么", "cm_nm2": "登录后发布句子，再看看同学们写了什么", "nv_name": "登录后才能得分", "nx_nm": "登录后可以看老师的评语。", "nx_nmb": "登录", "send_auth": "登录已过期，请重新登录再提交。", "ds_m_lop": "班级", "lp_sum": "{c} 个班，{n} 名学生", "lp_new": "添加班级", "lp_new_l": "新班级的名称", "lp_new_ok": "创建班级", "lp_new_h": "学生注册时从这个名单里选班级。", "lp_none": "还没有班级。先创建班级，学生注册时就能选。", "lp_made": "{c} 班建好了。复制注册链接发给学生吧。", "lp_n": "{n} 名学生", "lp_t": "{n} 个进行中的任务", "lp_give": "给这个班布置任务", "lp_link": "复制注册链接", "lp_link_ok": "已复制。发到班级群里，学生打开就能注册到 {c} 班。", "lp_link_no": "没有复制成功，请选中这个链接再复制：", "lp_ren": "改班级名称", "lp_del": "删除班级", "lp_del_q": "要删除 {c} 班吗？", "lp_del_s": "这个班的 {n} 个学生账号和 {t} 个任务也会删除。已提交的成绩和写作会保留。", "lp_add": "添加学生", "lp_e0": "还没有学生注册这个班。复制注册链接，发到班级群里吧。", "lp_c_nv": "任务", "lp_c_at": "最近学习", "lp_ed": "编辑", "lp_ed_t": "编辑学生", "lp_ad_t": "添加学生到 {c}", "lp_pw": "新密码", "lp_pw_ph": "不改就留空", "lp_save": "保存", "lp_rm": "删除这名学生", "lp_dup": "已经有这个名称的班级了。", "lp_dup2": "班里已经有这个名字的学生。", "lp_no": "交过作业但还没注册：{x}。", "lp_mv": "以前的成绩和写作还是跟着这名学生。", "ds_x_xh": "排行榜", "lp_never": "还没有", "acc_mv": "老师更新了你的信息", "lp_goi": "学生交作业时写过的班级，点一下就能创建：", "nf_c": "布置给", "nf_c0": "想分班布置任务，请先在“班级”里添加班级。", "nf_done": "已布置给 {c}，学生在首页能看到。", "nf_all": "所有班级", "nf_b0": "布置给所有班级", "nf_b1": "布置给 {c} 班", "nf_bn": "布置给 {n} 个班", "nl_n": "{n} 个进行中的任务"});
 /* Tài khoản = họ tên + lớp. Bài làm của mỗi tài khoản nằm ở khoá riêng 'hz:u/<tài khoản>/<mã bài>:…' */
 const akey=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
-/* Đăng nhập đang TẠM TẮT, ai vào cũng dùng được. Bật lại: đổi false thành true.
-   Khi tắt: học sinh ghi tên (không mật khẩu) thì điểm mới gửi về, không ghi tên thì điểm chỉ lưu trên máy */
-const CAN_LOGIN=false;
-let ACC=null;const uidOf=a=>akey(a.n)+'|'+akey(a.c).replace(/ /g,'');
-const uk=k=>ACC&&/^hsk\d-\d+:/.test(k)?'u/'+uidOf(ACC)+'/'+k:k;
+/* Đăng nhập đang BẬT: vào bài học, bài tập, thi thử phải có tài khoản. Học sinh tự đăng ký, cô quản lý ở Danh sách, mục Lớp học.
+   Tắt đi thì đổi true thành false (ai vào cũng dùng được, học sinh chỉ ghi tên), nhớ đổi cả CAN_DANG_NHAP trong Apps Script */
+const CAN_LOGIN=true;
+let ACC=null;const clsK=c=>akey(c).replace(/ /g,''),uidOf=a=>akey(a.n)+'|'+clsK(a.c);
+/* Bài làm và dấu nhiệm vụ của mỗi tài khoản nằm ở khoá riêng. u là mã gốc của tài khoản: cô đổi tên hay đổi lớp thì mã này vẫn giữ nguyên */
+const RIENG=/^((thi-)?hsk\d-\d+:|(xem|tk|log)$)/,uk=k=>ACC&&RIENG.test(k)?'u/'+ACC.u+'/'+k:k;
 const LS={get(k,d){try{const v=localStorage.getItem('hz:'+uk(k));return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('hz:'+uk(k),JSON.stringify(v))}catch(e){}}};
-{const a=LS.get('acc',null);if(CAN_LOGIN&&a&&a.n&&a.c&&a.k)ACC={n:String(a.n),c:String(a.c),k:String(a.k)}}
+{const a=LS.get('acc',null);if(CAN_LOGIN&&a&&a.n&&a.c&&a.k)ACC={n:String(a.n),c:String(a.c),k:String(a.k),u:String(a.u||uidOf(a))}}
 const accTag=()=>ACC?ACC.n+' ('+ACC.c+')':'';
 let LANG=LS.get('lang','vi');if(!T[LANG])LANG='vi';
 const t=(k,v)=>{let s=(T[LANG][k]??T.vi[k]??k);if(v&&s.includes('|'))s=s.replace(/\{(\w+)\|([^|{}]*)\|([^{}]*)\}/g,(m,x,a,b)=>+v[x]===1?a:b);if(v)for(const x in v)s=s.split('{'+x+'}').join(v[x]);return s};
@@ -1255,9 +1298,9 @@ function setLang(l){
   LANG=l;LS.set('lang',l);document.documentElement.lang=l==='zh'?'zh-CN':l;
   $$('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   $('#lang').setAttribute('aria-label',t('langlab'));
-  $$('#nav a').forEach(a=>{a.textContent=t('nav_'+a.dataset.r)});
+  $$('#nav a').forEach(a=>{const k='nav_'+a.dataset.r,x=T[LANG][k+'_x'];if(x)a.innerHTML=`<span class="dai1">${esc(t(k))}</span><span class="gon1">${esc(x)}</span>`;else a.textContent=t(k)});
   $('#footTxt').textContent=t('foot');document.title='灵芝老师 · '+t('ttl');$('header.top .logo').setAttribute('aria-label','灵芝老师, '+t('nav_home'));$('#footAdm').textContent=t('nav_list');
-  accSync();if(cur)render(cur,true);if(CAN_LOGIN&&$('#lgd').open)openLogin(WANT);
+  accSync();if(cur)render(cur,true);if(CAN_LOGIN&&$('#lgd').open&&$('#lgf'))openLogin(WANT);
 }
 $$('#lang button').forEach(b=>b.onclick=e=>{e.stopPropagation();const L=$('#lang');if(b.dataset.l!==LANG){L.classList.remove('open');setLang(b.dataset.l)}else L.classList.toggle('open')});
 document.addEventListener('click',()=>$('#lang').classList.remove('open'));
@@ -1265,7 +1308,8 @@ document.addEventListener('click',()=>$('#lang').classList.remove('open'));
 /* ---------- Điều hướng, nút quay lại, nhớ vị trí cuộn ---------- */
 let cur=null;const SCR={},STACK=[];
 function parse(h){h=(h||'').replace(/^#/,'');if(!h)return {v:'home',key:'home'};
-  let m=h.match(/^level-([a-z0-9]+)$/);if(m&&levelById(m[1]))return {v:'lessons',key:'bai-hoc'};
+  let m=h.match(/^dang-ky(?:-(.+))?$/);if(m){let c=m[1]||'';try{c=decodeURIComponent(c)}catch(e){}return {v:'home',key:'home',reg:1,c}}
+  m=h.match(/^level-([a-z0-9]+)$/);if(m&&levelById(m[1]))return {v:'lessons',key:'bai-hoc'};
   if(examById(h))return {v:'exam',id:h,key:h};if(h==='bai-hoc')return {v:'lessons',key:h};if(h==='bai-tap')h='review';if(h==='thi-thu')h='levels';m=h.match(/^thi-thu-(hsk\d)$/);if(m)return lvExams(m[1]).length?{v:'levels',lv:m[1],key:'levels-'+m[1]}:{v:'levels',key:'levels'};
   m=h.match(/^lesson-(.+?)(?:-(vocab|text|gram|quiz|wrong))?$/);if(m&&lessonById(m[1]))return {v:'lesson',id:m[1],tab:m[2],key:'lesson-'+m[1]};
   if(h==='danh-sach')return {v:'list',key:h};if(h==='nhan-xet')return {v:'nx',key:h};
@@ -1278,7 +1322,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-back]');if
 function route(){
   let r=parse(location.hash);
   if(r.v==='level'&&!lvOpen(r.id)){history.replaceState(null,'','#levels');r=parse('#levels')} /* trình độ đang khoá */
-  if(!ACC&&needAcc(r)){const w=location.hash;history.replaceState(null,'','#home');r=parse('#home');const op=()=>{if(ACC||$('#lgd').open)return;if(document.getElementById('mo'))setTimeout(op,120);else openLogin(w)};setTimeout(op,60)} /* đợi màn mở đầu chạy xong */
+  if(r.reg||(!ACC&&needAcc(r))){const w=r.reg?null:location.hash,c=r.c,rg=r.reg||!saved().length?1:0;history.replaceState(null,'','#home');r=parse('#home');const op=()=>{if(ACC||$('#lgd').open)return;if(document.getElementById('mo')){setTimeout(op,120);return} /* đợi màn mở đầu chạy xong */
+      const go=()=>{if(!ACC&&!$('#lgd').open)openLogin(w,rg,c?clsList().find(x=>clsK(x)===clsK(c))||(clsList().length?'':c.toLocaleUpperCase('vi')):'')};c&&!HM.d?loadHome().then(go):go()};setTimeout(op,60)}
   if(cur&&cur!==location.hash.replace(/^#/,''))saveScroll();
   $('#dlg').hidden=true; /* sang trang khác thì đóng hộp hỏi */
   if(r.v==='exam'&&cur&&parse('#'+cur).v!=='exam')try{sessionStorage.setItem('hz:xf',JSON.stringify([r.id,'#'+cur,scrollY]))}catch(e){}
@@ -1471,68 +1516,88 @@ function doorRun(href,img,rd){
   Promise.race([Promise.all([...d.querySelectorAll('img')].map(i=>i.decode().catch(()=>{}))),new Promise(r=>setTimeout(r,220))]).then(start);
 }
 addEventListener('load',()=>setTimeout(doorPre,1200));
-/* ---------- Tài khoản: giáo viên tạo, học sinh đăng nhập bằng tên + lớp + mật khẩu ---------- */
+/* ---------- Tài khoản: học sinh tự đăng ký hoặc cô thêm, đăng nhập bằng tên + lớp + mật khẩu ---------- */
 /* Mật khẩu được mã hoá một chiều ngay trên máy trước khi gửi đi, trang không lưu và không gửi mật khẩu gốc */
 async function pwHash(pw,u){const E=new TextEncoder(),k=await crypto.subtle.importKey('raw',E.encode(pw.normalize('NFC')),'PBKDF2',false,['deriveBits']);
   const b=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:E.encode('hoc-tieng-trung|'+u),iterations:150000},k,256);return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
 const srvUrl=()=>{const u=String(CFG.ketQuaUrl||'').trim();return /^https:\/\//.test(u)?u:''};
-async function accCall(d){await cfgP;const u=srvUrl();if(!u)return accLocal(d);
-  try{const x=await fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});return await x.json()}catch(e){return {ok:false,err:'net'}}}
-/* Bản xem thử không nối Google Sheet: chỉ có một tài khoản mẫu */
-async function accLocal(d){const D={n:'Học Sinh Mẫu',c:'HSK4'},u=uidOf(D);
-  if(d.type==='me')return d.token==='demo'?{ok:true,name:d.name,cls:d.cls}:{ok:false,err:'auth'};
-  if(uidOf({n:d.name,c:d.cls})!==u)return {ok:false,err:'none'};
-  return d.pw===await pwHash('123456',u)?{ok:true,name:D.n,cls:D.c,token:'demo'}:{ok:false,err:'wrong'}}
-const saved=()=>{const a=LS.get('accs',[]);return Array.isArray(a)?a.filter(x=>x&&x.n&&x.c&&x.k):[]};
-const forget=a=>LS.set('accs',saved().filter(x=>uidOf(x)!==uidOf(a)));
-/* WANT: trang học sinh định vào khi chưa đăng nhập, đăng nhập xong thì mở đúng trang đó */
+const accCall=d=>srvCall(d);
+const saved=()=>{const a=LS.get('accs',[]);return Array.isArray(a)?a.filter(x=>x&&x.n&&x.c&&x.k).map(x=>({n:x.n,c:x.c,k:x.k,u:x.u||uidOf(x)})):[]};
+const forget=a=>LS.set('accs',saved().filter(x=>x.u!==a.u));
+/* WANT: trang học sinh định vào khi chưa đăng nhập, đăng nhập xong thì mở đúng trang đó. LGD: những gì đang gõ trong ô nhỏ, r = đang ở mục Đăng ký */
 let WANT=null,LGD=null;
-const needAcc=r=>CAN_LOGIN&&(r.v==='lesson'||r.v==='review');
+const isCo=()=>!!LS.get('adm',''); /* máy đã nhập mã xem là máy của cô: vào bài không cần tài khoản */
+const needAcc=r=>CAN_LOGIN&&!isCo()&&(r.v==='lesson'||r.v==='exam');
 const avOf=n=>(String(n).split(' ').pop()[0]||'').toLocaleUpperCase('vi');
 const cleanTxt=s=>String(s||'').replace(/[()|]/g,' ').replace(/\s+/g,' ').trim();
 const tidyName=a=>a===a.toLocaleLowerCase('vi')||(/\s/.test(a)&&a===a.toLocaleUpperCase('vi'))?a.toLocaleLowerCase('vi').replace(/(^|\s)(\S)/g,(m,x,y)=>x+y.toLocaleUpperCase('vi')):a;
 const tidyCls=b=>cleanTxt(b).replace(/^lớp\s+/i,'').toLocaleUpperCase('vi');
-function openLogin(want){WANT=want||null;const D=$('#lgd');if(!LGD){const a=saved()[0];LGD=a?{n:a.n,c:a.c}:{n:String(LS.get('name','')||''),c:''}}
-  D.innerHTML=`<div class="lgh"><b id="lgtt">${esc(t('lg_t'))}</b><button type="button" id="lgx" aria-label="${esc(t('close'))}">✕</button></div>
+/* Ô Lớp: cô đã tạo danh sách lớp thì chọn trong danh sách, chưa có thì học sinh tự ghi */
+const clsList=()=>HM.d&&Array.isArray(HM.d.cls)?HM.d.cls:[];
+function clsField(v,reg){const L=clsList().slice(),k=clsK(v);if(!L.length)return `<input class="in" id="lgc" name="class" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" enterkeyhint="next" value="${esc(v)}" placeholder="${esc(t('lg_cp'))}">`;
+  if(k&&!reg&&!L.some(c=>clsK(c)===k))L.push(v);
+  return `<select class="in" id="lgc" name="class"><option value="">${esc(t('lg_c0'))}</option>${L.map(c=>`<option value="${esc(c)}"${clsK(c)===k?' selected':''}>${esc(c)}</option>`).join('')}</select>`}
+/* reg: 1 mở mục Đăng ký, 0 mở mục Đăng nhập, bỏ trống thì giữ nguyên. cl: lớp có sẵn trong link cô gửi */
+function openLogin(want,reg,cl){WANT=want||null;const D=$('#lgd');
+  if(!LGD){const a=saved()[0],m=LS.get('me',null)||{};LGD=a?{n:a.n,c:a.c,w:'',r:0}:{n:String(m.n||LS.get('name','')||''),c:String(m.c||''),w:'',r:0}}
+  if(reg!=null)LGD.r=reg?1:0;if(cl)LGD.c=cl;const R=LGD.r;
+  D.innerHTML=`<div class="lgh"><div class="ltabs lgm" id="lgtt">${['lg_t','lg_r'].map((k,i)=>`<button type="button" data-lm="${i}" aria-pressed="${R===i}"${R===i?' class="on"':''}>${esc(t(k))}</button>`).join('')}</div><button type="button" id="lgx" aria-label="${esc(t('close'))}">✕</button></div>
 <form class="lgf" id="lgf" novalidate>
 <label for="lgn">${esc(t('lg_n'))}</label><input class="in" id="lgn" name="username" type="text" autocomplete="username" autocapitalize="words" spellcheck="false" maxlength="40" enterkeyhint="next" value="${esc(LGD.n)}">
-<label for="lgc">${esc(t('lg_c'))}</label><input class="in" id="lgc" name="class" type="text" autocomplete="on" autocapitalize="characters" spellcheck="false" maxlength="16" enterkeyhint="next" value="${esc(LGD.c)}" placeholder="${esc(t('lg_cp'))}">
-<label for="lgw">${esc(t('lg_pw'))}</label><div class="pwr"><input class="in" id="lgw" name="password" type="password" autocomplete="current-password" maxlength="64" enterkeyhint="go"><button type="button" id="lgeye">${esc(t('lg_show'))}</button></div>
+<label for="lgc">${esc(t('lg_c'))}</label><div id="lgcb">${clsField(LGD.c,R)}</div><p class="hint" id="lgch" hidden>${esc(t('lg_ch'))}</p>
+<label for="lgw">${esc(t('lg_pw'))}</label><div class="pwr"><input class="in" id="lgw" name="password" type="password" autocomplete="${R?'new':'current'}-password" maxlength="64" enterkeyhint="go" value="${esc(LGD.w)}"${R?` placeholder="${esc(t('lg_np'))}"`:''}><button type="button" id="lgeye">${esc(t('lg_show'))}</button></div>
 <p class="nmh" id="lge" role="alert" hidden></p>
-<button class="btn" type="submit">${esc(t('lg_t'))}</button><p class="hint" id="lgdemo" hidden>${esc(t('lg_demo'))}</p></form>`;
-  const f=$('#lgf'),n=$('#lgn'),c=$('#lgc'),w=$('#lgw'),e=$('#lge'),sb=f.querySelector('[type=submit]');
+<button class="btn" type="submit">${esc(t(R?'lg_r':'lg_t'))}</button>${R?`<p class="hint">${esc(t('lg_note'))}</p>`:''}<p class="hint" id="lgdemo" hidden>${esc(t('lg_demo'))}</p></form>`;
+  const f=$('#lgf'),n=$('#lgn'),w=$('#lgw'),e=$('#lge'),C=()=>$('#lgc'),sb=f.querySelector('[type=submit]');
   /* tài khoản đã đăng nhập một lần trên máy này: không phải gõ lại mật khẩu */
-  const sv=()=>saved().find(x=>uidOf(x)===uidOf({n:cleanTxt(n.value),c:tidyCls(c.value)}));
-  const mark=()=>{const a=sv();w.placeholder=a?t('lg_sv'):'';$('#lgeye').hidden=!!a&&!w.value};mark();
+  const sv=()=>R?null:saved().find(x=>uidOf(x)===uidOf({n:cleanTxt(n.value),c:tidyCls(C().value)}));
+  const mark=()=>{const a=sv();if(!R)w.placeholder=a?t('lg_sv'):'';$('#lgeye').hidden=!!a&&!w.value;$('#lgch').hidden=!R||C().tagName!=='SELECT'};mark();
   cfgP.then(()=>{const h=$('#lgdemo');if(h)h.hidden=!!srvUrl()});
+  /* danh sách lớp lấy cùng dữ liệu trang chủ: có rồi thì đổi ô ghi tay thành ô chọn */
+  if(Date.now()-HM.at>6e4)loadHome(true).then(()=>{const c=C();if(!f.isConnected||!c||document.activeElement===c)return;const b=document.createElement('div');b.innerHTML=clsField(c.value||LGD.c,R);if(b.innerHTML!==$('#lgcb').innerHTML){$('#lgcb').innerHTML=b.innerHTML;mark()}});
   const bad=(i,k)=>{e.textContent=t(k);e.hidden=false;if(!i)return;i.focus();if(!RM.matches){i.classList.remove('shake');void i.offsetWidth;i.classList.add('shake')}};
-  f.oninput=()=>{LGD={n:n.value,c:c.value};e.hidden=true;mark()};
+  f.oninput=()=>{LGD={n:n.value,c:C().value,w:w.value,r:R};e.hidden=true;mark()};
+  D.querySelectorAll('[data-lm]').forEach(b=>b.onclick=()=>{if(+b.dataset.lm!==R)openLogin(WANT,+b.dataset.lm)});
   $('#lgeye').onclick=()=>{const on=w.type==='password';w.type=on?'text':'password';$('#lgeye').textContent=t(on?'lg_hide':'lg_show')};
-  $('#lgx').onclick=()=>D.close();D.onclick=ev=>{if(ev.target===D){const b=D.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)D.close()}};
-  f.onsubmit=async ev=>{ev.preventDefault();if(sb.disabled)return;const a=tidyName(cleanTxt(n.value)),b=tidyCls(c.value),old=w.value?null:sv();
-    if(a.length<2)return bad(n,'lg_e1');if(!b)return bad(c,'lg_e2');if(!w.value&&!old)return bad(w,'lg_e3');
+  lgDong(D);
+  f.onsubmit=async ev=>{ev.preventDefault();if(sb.disabled)return;const a=tidyName(cleanTxt(n.value)),c=C(),b=c.tagName==='SELECT'?c.value:tidyCls(c.value),old=w.value?null:sv(),U=uidOf({n:a,c:b});
+    if(a.length<2)return bad(n,'lg_e1');if(!b)return bad(c,'lg_e2');if(!w.value&&!old)return bad(w,'lg_e3');if(R&&w.value.length<4)return bad(w,'lg_e4');
     sb.disabled=true;sb.textContent=t('lg_wait');e.hidden=true;let j;
-    try{j=await accCall(old?{type:'me',name:old.n,cls:old.c,token:old.k}:{type:'login',name:a,cls:b,pw:await pwHash(w.value,uidOf({n:a,c:b}))})}catch(x){j=null}
-    if(!f.isConnected||!D.open)return;sb.disabled=false;sb.textContent=t('lg_t');
-    if(j&&j.ok){login({n:j.name,c:j.cls,k:old?old.k:j.token});return}
+    try{if(old)j=await accCall({type:'me',name:old.n,cls:old.c,token:old.k});
+      else{const o=tenCu();j=await accCall({type:R?'register':'login',name:a,cls:b,pw:await pwHash(w.value,U),...(R&&o.c&&cungNguoi(o.n,a)?{old:o.n+' ('+o.c+')'}:{})}); /* old: tên đã ghi khi nộp bài lúc chưa có tài khoản */
+        /* cô đã đổi tên hoặc lớp của bạn này: mã hoá lại mật khẩu theo mã gốc của tài khoản */
+        if(j&&j.err==='salt'&&j.su)j=await accCall({type:'login',name:a,cls:b,su:j.su,pw:await pwHash(w.value,j.su)})}}catch(x){j=null}
+    if(!f.isConnected||!D.open)return;sb.disabled=false;sb.textContent=t(R?'lg_r':'lg_t');
+    if(j&&j.ok){login({n:j.name,c:j.cls,k:old?old.k:j.token,u:j.id||(old&&old.u)},R);return}
     const k=j&&j.err;if(k==='auth'&&old){forget(old);mark()}
-    bad(k==='wrong'||k==='auth'?w:k==='none'?n:null,{none:'e_none',wrong:'e_wrong',lock:'e_lock',auth:'e_auth'}[k]||'e_net')};
-  if(!D.open)D.showModal();(LGD.n?(LGD.c?(sv()?sb:w):c):n).focus()}
-$('#lgd').addEventListener('close',()=>{WANT=null;$('#lgd').innerHTML=''});
-$('#lgBtn').onclick=()=>openLogin();
-document.addEventListener('click',e=>{if(e.target.closest('[data-login]')){openLogin();return}
+    bad(k==='wrong'||k==='auth'?w:k==='none'||k==='exists'||k==='name'?n:k==='cls'?c:null,{none:'e_none',wrong:'e_wrong',lock:'e_lock',auth:'e_auth',exists:'e_exists',cls:'e_cls',limit:'e_limit',name:'lg_e1'}[k]||'e_net')};
+  if(!D.open)D.showModal();(LGD.n?(LGD.c&&C().value?(sv()?sb:w):C()):n).focus()}
+/* đóng ô nhỏ: bấm ✕ hoặc bấm ra ngoài */
+function lgDong(D){$('#lgx').onclick=()=>D.close();D.onclick=ev=>{if(ev.target===D){const b=D.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)D.close()}}}
+$('#lgd').addEventListener('close',()=>{WANT=null;if(LGD)LGD.w='';$('#lgd').innerHTML=''});
+$('#lgBtn').onclick=()=>openLogin(null,0);
+document.addEventListener('click',e=>{if(e.target.closest('[data-login]')){openLogin(null,0);return}if(e.target.closest('[data-reg]')){openLogin(null,1);return}
   if(ACC||e.ctrlKey||e.metaKey||e.shiftKey)return;const a=e.target.closest('a[href^="#"]');if(!a)return;
-  const h=a.getAttribute('href');if(needAcc(parse(h))){e.preventDefault();e.stopPropagation();openLogin(h)}},true);
-/* Trước đây bài làm lưu chung trên máy theo tên đã nhập: đúng người đó đăng nhập thì chuyển vào tài khoản */
-function moveOld(){
-  const old=akey(LS.get('name',''));if(old&&old!==akey(ACC.n))return;
-  try{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^hz:hsk\d-\d+:/.test(k))ks.push(k)}
+  const h=a.getAttribute('href');if(needAcc(parse(h))){e.preventDefault();e.stopPropagation();openLogin(h,saved().length?0:1)}},true);
+/* Trước khi có tài khoản, bài làm lưu chung trên máy, có khi kèm tên đã ghi (Linh, sau này đăng ký là Trần Khánh Linh thì vẫn là một người).
+   Đúng người đó có tài khoản thì chuyển bài vào tài khoản. Máy chưa ghi tên ai thì chuyển cho tài khoản đầu tiên */
+const tenCu=()=>{const m=LS.get('me',null);return {n:String((m&&m.n)||LS.get('name','')||''),c:String((m&&m.c)||'')}};
+const cungNguoi=(a,b)=>{const A=akey(a).split(' '),B=akey(b).split(' ');return !!A[0]&&!!B[0]&&(A.every(x=>B.includes(x))||B.every(x=>A.includes(x)))};
+function moveOld(dau){const old=tenCu().n;if(old?!cungNguoi(old,ACC.n):!dau)return;
+  try{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith('hz:')&&RIENG.test(k.slice(3)))ks.push(k)}
     ks.forEach(k=>{const to='hz:'+uk(k.slice(3));if(localStorage.getItem(to)==null)localStorage.setItem(to,localStorage.getItem(k));localStorage.removeItem(k)});LS.set('name','')}catch(e){}}
+/* đổi người dùng: nạp lại dấu nhiệm vụ của đúng người, bỏ những gì đang nhớ của người trước */
+function accData(){for(const [o,k] of [[TK,'tk'],[XM,'xem']]){for(const x in o)delete o[x];Object.assign(o,LS.get(k,{})||{})}
+  [SENT,FIN,NEW1,OUT].forEach(x=>x.clear());for(const k in CMC)delete CMC[k];if(HM.d){HM.d.done=[];HM.d.me=null;(HM.d.top||[]).forEach(p=>{p.me=false})}HM.at=0}
 function clearViews(){for(const k in VIEWS)dropView(k);L=null;shownKey=null;for(const k in SCR)delete SCR[k];STACK.length=0;cur=null}
-function login(a){const w=WANT,home=parse(location.hash).v==='home';ACC={n:a.n,c:a.c,k:a.k};LS.set('acc',ACC);LS.set('accs',[ACC,...saved().filter(x=>uidOf(x)!==uidOf(ACC))].slice(0,20));
-  moveOld();LGD=null;$('#lgd').close();clearViews();accSync();HM.at=0;route();
+function login(a,moi){const w=WANT,home=parse(location.hash).v==='home',dau=!saved().length;ACC={n:a.n,c:a.c,k:a.k,u:a.u||uidOf(a)};LS.set('acc',ACC);LS.set('accs',[ACC,...saved().filter(x=>x.u!==ACC.u)].slice(0,20));
+  moveOld(dau);accData();LGD=null;$('#lgd').close();clearViews();accSync();route();if(moi)tstShow(`<b>${esc(t('wel_t',{n:a.n}))}</b><span>${esc(t('wel_s',{c:a.c}))}</span>`,7000);
   if(w){if(home)doorGo(w);else location.hash=w}}
-function logout(del){if(del&&ACC)forget(ACC);ACC=null;LS.set('acc',null);LGD=null;const r=parse(location.hash);clearViews();accSync();if(needAcc(r))history.replaceState(null,'','#home');route();scrollTo(0,0)}
+function logout(del){if(del&&ACC)forget(ACC);ACC=null;LS.set('acc',null);accData();LGD=null;const r=parse(location.hash);clearViews();accSync();if(needAcc(r))history.replaceState(null,'','#home');route();scrollTo(0,0)}
+/* Máy chủ báo tên và lớp hiện tại của tài khoản (cô vừa đổi), 0 là mật khẩu đã đổi hoặc tài khoản đã xoá. Đang làm bài thì để lần sau về trang chủ mới báo */
+function accFix(a){if(!ACC)return;
+  if(a===0){if(needAcc(parse(location.hash)))return;const o=ACC;forget(o);ACC=null;LS.set('acc',null);accData();LGD={n:o.n,c:o.c,w:'',r:0};clearViews();accSync();route();openLogin(null,0);const e=$('#lge');e.textContent=t('e_auth');e.hidden=false;return}
+  if(!a||(a.n===ACC.n&&a.c===ACC.c))return;ACC=Object.assign({},ACC,{n:a.n,c:a.c});LS.set('acc',ACC);LS.set('accs',[ACC,...saved().filter(x=>x.u!==ACC.u)]);accSync();drawHome();nxLoad(true);tstShow(`<b>${esc(t('acc_mv'))}</b><span>${esc(accTag())}</span>`,7000)}
 function accSync(){
   document.body.classList.toggle('no-acc',!ACC);$('#acc').hidden=!ACC;$('#lgBtn').hidden=!CAN_LOGIN||!!ACC;$('#lgBtn span').textContent=t('lg_t');$('#lgBtn').setAttribute('aria-label',t('lg_t'));accMenu(false);if(!ACC)return;
   const w=ACC.n.split(' ').pop();$('#accAv').textContent=avOf(ACC.n);$('#accN').textContent=w;
@@ -1666,18 +1731,17 @@ ${lvBar('rvf',cur,0,2)}${volBar(cur,2)}${!pick&&ls[0].bt?`<p class="lsbk">${esc(
 function bindReview(el){pickF(el,'rvf',f=>{rvFilter=f;LS.set('rvf',f);el.innerHTML=reviewHTML();progSync(el)})}
 
 /* ---------- Tên học sinh: không mật khẩu, chỉ để lên bảng xếp hạng và để cô biết ai đã làm ---------- */
-let ME=null;{const m=LS.get('me',null);if(m&&m.n)ME={n:String(m.n),c:String(m.c||'')}}
+let ME=null;{const m=LS.get('me',null);if(!CAN_LOGIN&&m&&m.n)ME={n:String(m.n),c:String(m.c||'')}}
 const whoTag=()=>ACC?accTag():ME?ME.n+' ('+ME.c+')':'';
 /* Bản xem thử (config.json để trống ketQuaUrl): dùng số liệu mẫu, không gửi đi đâu */
 const isDemo=()=>CFG.ketQuaUrl==='';
-async function srvCall(d){await cfgP;const u=srvUrl();if(!u)return isDemo()?demoSrv(d):{ok:false,err:'net'};
+async function srvCall(d){await cfgP;if(ACC&&!d.token&&d.name&&d.name===accTag())d=Object.assign({},d,{token:ACC.k});const u=srvUrl();if(!u)return isDemo()?demoSrv(d):{ok:false,err:'net'};
   try{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});return await r.json()}catch(e){return {ok:false,err:'net'}}}
 /* Ngày tính theo giờ Việt Nam, tuần bắt đầu thứ Hai. Cách tính phải giống hàm done_ và board_ trong Apps Script */
 const dayNo=x=>Math.floor((+new Date(x)+252e5)/864e5),weekOf=d=>d-((d+3)%7),dayIso=d=>new Date(d*864e5).toISOString().slice(0,10),isoDay=s=>Math.round(Date.parse(s+'T00:00:00Z')/864e5);
 const MONS='January,February,March,April,May,June,July,August,September,October,November,December'.split(','),dm=d=>{const s=dayIso(d);if(LANG==='en')return MONS[+s.slice(5,7)-1].slice(0,3)+' '+(+s.slice(8));return s.slice(8)+'/'+s.slice(5,7)};
 /* Điểm xếp hạng: mỗi nhiệm vụ cô giao, bạn nào làm xong thì được 1 điểm, tính vào ngày làm xong. Làm muộn vẫn tính. Giao riêng một lớp thì chỉ tính bạn lớp đó.
    Bài tập: lần nộp đầu tiên đủ điểm kể từ ngày giao. Các việc còn lại: lúc đánh dấu xong. Trả về [{id nhiệm vụ, k: bạn nào, name, at: lúc xong}] */
-const clsK=c=>akey(c).replace(/ /g,'');
 function doneOf(tasks,rows,ticks){const by=(A,f)=>{const m={};A.forEach(r=>{(m[r[f]]=m[r[f]]||[]).push(r)});return m},R=by(rows,'lesson'),K=by(ticks,'id'),M=new Map();
   tasks.forEach(x=>{const from=dayNo(x.t),c=clsK(x.c),ok=x.k!=='quiz'?[]:(R[x.l]||[]).filter(r=>dayNo(r.t)>=from&&(+r.s||0)>=(+x.min||0));
     ok.concat(K[x.id]||[]).forEach(r=>{const k=akey(r.name),id=x.id+'|'+k,at=+new Date(r.t),o=M.get(id);if(!k||!isFinite(at)||(c&&clsK(splitName(r.name).c)!==c))return;if(!o||at<o.at)M.set(id,{id:x.id,k,name:r.name,at})})});
@@ -1691,36 +1755,54 @@ function board(rows,done,wk){const P=new Map(),add=(name,t,p)=>{const day=dayNo(
 const xhCmp=(a,b)=>b.p-a.p||a.at-b.at||(a.k<b.k?-1:1);
 /* bài viết mẫu cho bản xem thử: [đề, câu, bạn thứ mấy, viết] */
 const DCM=[["hsk4-7",31,0,"刚开始工作的时候，我遇到了很多困难。","困难",2,"Câu rất tự nhiên."],["hsk4-7",32,0,"他的能力很强，什么问题都能解决。","能力",2],["hsk4-7",33,0,"我想多积累一些工作经验。","积累",2],["hsk4-7",34,0,"这种学习方法的效果特别好。","效果",2],["hsk4-7",35,0,"这件事使我很感动。","使",1.5,"Đúng rồi. Thử nói rõ hơn 这件事 là việc gì nhé."],["hsk4-7",31,1,"学中文有很多困难，可是我不放弃。","困难",2],["hsk4-7",32,1,"我的能力汉语不太好，要多练习。","能力",1,"Sai trật tự: phải là 我的汉语能力不太好."],["hsk4-7",33,1,"看书可以帮我们积累知识。","积累"],["hsk4-7",34,1,"吃药以后，效果很快就出来了。","效果"],["hsk4-7",35,1,"音乐使我的心情变好了。","使"],["hsk4-7",31,2,"如果你有困难，可以告诉我。","困难"],["hsk4-7",32,2,"这个工作需要很强的交流能力。","能力"],["hsk4-7",33,2,"他在这家公司积累了不少经验。","积累"],["hsk4-7",34,2,"每天听中文，效果很明显。","效果"],["hsk4-7",35,2,"老师的话使我明白了很多。","使"],["hsk4-7",31,4,"困难不可怕，可怕的是不努力。","困难"],["hsk4-7",32,4,"我相信你有这个能力。","能力"],["hsk4-7",33,4,"我每天学习十个新词。","积累"],["hsk4-7",34,4,"我喝了咖啡，可是没有效果，还是很困。","效果"],["hsk4-6",31,0,"我的体温正常，没有发烧。","体温",2],["hsk4-6",32,0,"经过治疗，奶奶的身体好多了。","治疗",2],["hsk4-6",33,0,"我感觉今天比昨天冷。","感觉",2],["hsk4-6",34,0,"请大家按时参加会议。","按时",2],["hsk4-6",35,0,"请你介绍一下公司的情况。","情况",2,"Rất tốt!"],["hsk4-6",31,1,"护士给我量了体温。","体温",2],["hsk4-6",32,1,"他在医院接受治疗。","治疗",2],["hsk4-6",33,1,"我感觉你今天很高兴。","感觉",1.5],["hsk4-6",34,1,"我每天按时起床。","按时",2],["hsk4-6",35,1,"这里的情况我不太了解。","情况",2],["hsk4-6",31,3,"他的体温有点儿高。","体温"],["hsk4-6",32,3,"医生说要马上治疗。","治疗"],["hsk4-6",33,3,"我感觉很累。","感觉"],["hsk4-6",34,3,"你要按时睡觉。","按时"],["hsk4-6",35,3,"现在情况怎么样？","情况"],["hsk4-5",31,0,"我们公司每个月聚餐一次。","聚餐",2],["hsk4-5",32,0,"请问，这个座位有人吗？","座位",2],["hsk4-5",33,0,"我们应该尊重老人。","尊重",2],["hsk4-5",34,0,"参加面试要穿正式的衣服。","正式",2],["hsk4-5",35,0,"他的年龄比我大三岁。","年龄",2],["hsk4-5",31,2,"昨天晚上我跟同事聚餐了。","聚餐",2],["hsk4-5",32,2,"图书馆里没有座位了。","座位",2],["hsk4-5",33,2,"你要学会尊重别人。","尊重",2],["hsk4-5",34,2,"这次会议非常正式。","正式",2],["hsk4-5",35,2,"问别人的年龄不太礼貌。","年龄",2],["thi-hsk3-1",66,0,"她一边笑一边给朋友打电话。","电话"],["thi-hsk3-1",66,2,"姐姐每天晚上都会给我打电话。","电话"],["thi-hsk3-1",66,4,"妈妈的电话来了，她高兴极了。","电话"],["thi-hsk3-1",67,1,"下班以后，她们常常在咖啡馆聊天儿。","聊天儿"],["thi-hsk3-1",67,3,"她们聊天儿聊得很开心。","聊天儿"],["thi-hsk3-1",67,0,"我最喜欢周末跟好朋友聊天儿。","聊天儿"],["thi-hsk3-1",68,2,"这家店环境不错，很适合看书。","环境"],["thi-hsk3-1",68,4,"我想找一个环境安静的地方学习。","环境"],["thi-hsk3-1",69,3,"她把脏衣服都放进洗衣机里了。","洗衣机"],["thi-hsk3-1",69,0,"有了洗衣机，洗衣服方便多了。","洗衣机"],["thi-hsk3-1",70,4,"放学的时候，他背着书包往家走。","放学"],["thi-hsk3-1",70,1,"他每天下午五点放学。","放学"],["thi-hsk3-1",70,3,"放学以后我们一起去打球吧。","放学"],["thi-hsk3-2",66,0,"检票的时候，请拿好您的身份证。","检票"],["thi-hsk3-2",66,2,"前面的人很多，大家都在排队检票。","检票"],["thi-hsk3-2",67,1,"假期的时候，我想跟朋友去看大海。","假期"],["thi-hsk3-2",67,3,"这个假期我们玩得很高兴。","假期"],["thi-hsk3-2",67,0,"假期太短了，我还没玩够呢。","假期"],["thi-hsk3-2",68,2,"我可以用信用卡买单吗？","信用卡"],["thi-hsk3-2",68,4,"她用信用卡买了一条新裙子。","信用卡"],["thi-hsk3-2",69,3,"我每天上班都会经过这家花店。","经过"],["thi-hsk3-2",69,0,"经过公园的时候，我看见很多人在跑步。","经过"],["thi-hsk3-2",70,4,"他把房间打扫得又干净又漂亮。","干净"],["thi-hsk3-2",70,1,"桌子擦干净了，我们可以吃饭了。","干净"],["thi-hsk4-3",65,0,"他拿着花向女朋友道歉。","道歉"],["thi-hsk4-3",65,2,"是我的错，我应该先道歉。","道歉"],["thi-hsk4-3",65,4,"弟弟把杯子打破了，赶快跟妈妈道歉。","道歉"],["thi-hsk4-3",66,1,"公司每个月都会聚餐一次。","聚餐"],["thi-hsk4-3",66,3,"好久没见，大家聚餐的时候聊了很多。","聚餐"],["thi-hsk4-3",67,2,"戴上这副眼镜，我看得清楚多了。","眼镜"],["thi-hsk4-3",67,4,"你看见我的眼镜了吗？我找了半天。","眼镜"],["thi-hsk4-3",68,3,"毕业那天，全家人都来了，我觉得特别幸福。","幸福"],["thi-hsk4-3",68,0,"和家人在一起就是最大的幸福。","幸福"],["thi-hsk4-3",69,4,"爸爸妈妈正在厨房里准备晚饭。","厨房"],["thi-hsk4-3",69,1,"厨房里传来了饺子的香味。","厨房"],["thi-hsk4-3",70,0,"对我影响最大的人是我的妈妈。她每天很早就起床，给全家人做早饭，然后去上班。虽然工作很累，但是她从来不生气。小时候我学习不好，她总是说：“慢慢来，不要着急。”现在我遇到困难的时候，常常想起她的这句话。我想成为像她那样有耐心的人。",""],["thi-hsk4-3",70,2,"我想介绍我的好朋友阿明。他很喜欢运动，每天早上六点就去跑步。以前我很懒，周末常常睡到中午。认识他以后，我也开始早起锻炼，身体越来越好，学习也更认真了。他让我明白，好习惯可以改变一个人。所以他对我的影响非常大，我很感谢他。",""],["thi-hsk4-4",65,1,"请帮我把这份材料打印两份。","打印"],["thi-hsk4-4",65,3,"打印机坏了，我去楼下打印。","打印"],["thi-hsk4-4",66,2,"扫码付钱又快又方便。","扫码"],["thi-hsk4-4",66,4,"请先扫码，然后在手机上点菜。","扫码"],["thi-hsk4-4",67,3,"他每周去健身房健身三次。","健身"],["thi-hsk4-4",67,0,"健身以后，我的身体好多了。","健身"],["thi-hsk4-4",67,2,"我想健身，可是总是没时间。","健身"],["thi-hsk4-4",68,4,"导游给我们介绍了这座城市的历史。","导游"],["thi-hsk4-4",68,1,"听了导游的介绍，我对故宫更感兴趣了。","导游"],["thi-hsk4-4",69,0,"我们应该从小养成节约用水的习惯。","节约"],["thi-hsk4-4",69,2,"洗完手要关好水龙头，节约每一滴水。","节约"],["thi-hsk4-4",70,1,"我最喜欢的地方是学校旁边的公园。公园不大，但是有很多树，还有一条小河。春天花都开了，空气里有香味。下课以后，我常常带一本书去那里，坐在椅子上看一会儿。有时候也和朋友一起散步、聊天儿。每次去那里，我都觉得很放松，所有的烦恼都没有了。",""],["thi-hsk4-4",70,3,"我最喜欢的地方是我奶奶家。她家在农村，房子前面有一个院子，院子里种了很多水果。每年夏天放假，我都会去那里住几天。早上可以听见鸟叫，晚上可以看见很多星星。奶奶做的菜特别好吃，我每次都吃得很饱。虽然那里没有城市方便，但是我觉得很幸福。",""],["thi-hsk5-1",71,2,"今天是周末，张华打车去博物馆看展览。路上堵车了，她等了很久，心里很着急。到了博物馆，她看到很多漂亮的画儿，看得非常认真。看完以后，她在商店里买了几件小礼物，准备送给朋友。离开以前，她站在博物馆门口拍了一张照片。虽然有点儿累，但是她觉得这一天过得很有意思。",""],["thi-hsk5-1",71,4,"张华一直想去博物馆，这个周末她终于有时间了。没想到路上车特别多，司机说还要等半个小时。她只好一边听音乐一边等。进了博物馆，她先看画儿，再看书法，每一件都很喜欢。最后她买了一个杯子做纪念，还请人帮她拍了照片。她打算下个月带妈妈再来一次。",""],["thi-hsk5-1",72,3,"我很同意“绿水青山就是金山银山”这句话。我的家乡有一条河，小时候我常常在河里游泳。后来，河边开了几家工厂，水变黑了，鱼也没有了，大家都很难过。这几年，工厂搬走了，人们在河边种了很多树，水又慢慢变清了。现在每到周末，很多人来这里散步、拍照，附近的小饭馆生意也越来越好。从这件事可以看出，环境好了，大家的生活才会好。保护环境不只是别人的事，我们每个人都能做一点儿小事，比如少用塑料袋、多坐公交车、不乱扔垃圾。只要大家一起努力，我们的家乡就会越来越美。",""],["thi-hsk5-2",71,4,"李明负责组织一次讲座。他先给王教授打电话，商量讲座的时间和题目。接着，他做好海报，贴在学校里，很多同学都停下来看。讲座那天，教室里坐满了人，李明上台介绍了王教授，大家都鼓掌欢迎。结束以后，他们一起拍了照片。李明虽然忙了好几天，但是看到同学们这么高兴，他觉得非常值得。",""],["thi-hsk5-2",71,1,"这个星期李明特别忙，因为他要办一场讲座。请教授、定时间、贴海报，每件事都是他自己做的。他本来有点儿担心没人来，没想到来的人比座位还多。王教授讲得很生动，大家问了很多问题。最后拍照的时候，李明笑得最开心。",""],["thi-hsk5-2",72,0,"我觉得花钱和存钱都很重要。刚工作的时候，我每个月都把工资花完，买衣服、吃饭、看电影，过得很开心。可是有一次我生病了，需要用钱，才发现自己一点儿钱都没有，只好跟父母借。从那以后，我开始存钱。现在，我每个月先存下一部分工资，剩下的再用来买自己喜欢的东西。这样，既不会过得太紧张，遇到问题的时候也不用害怕。有的人为了存钱，什么都不买，我觉得也没有必要。钱是为生活服务的，合理地花，也合理地存，才是最好的办法。",""],["thi-hsk6-1",81,1,"尊敬的老师：您好！我是二班的学生阮明英，我想参加学校组织的“丝绸之路”游学活动。我从小就喜欢历史，看过很多关于西安的书和电影，一直希望有机会亲眼看看兵马俑和古城墙。我的汉语还不错，平时也喜欢拍照片、写日记，可以帮大家记录这次活动。我做事认真，也愿意照顾别的同学。通过这次活动，我想更多地了解中国的历史和当地人的生活，也想练习口语。回来以后，我会给同学们介绍我的感受。希望老师能给我这次机会，谢谢您！",""],["thi-hsk6-1",82,2,"现在，很多同学写作业的时候都会先问AI。我也用过，它确实很方便，几秒钟就能告诉我答案。不过，我发现一个问题：如果只看答案，第二天我就忘了，考试的时候还是不会做。后来我换了一种方法。遇到难题，我先自己想，把想到的都写下来，然后再让AI检查，看看哪里不对，为什么不对。这样学到的东西，我记得更清楚。我认为，AI就像一位随时都在的老师，可是老师不能替学生学习。如果什么都让它做，我们的脑子就会越来越懒。学校也不用完全不让学生用AI，更重要的是教学生怎么用。总之，工具好不好，要看用它的人。先思考，再提问，AI才能真正帮助我们进步。",""],["thi-hsk6-2",81,3,"去年冬天，我第一次一个人坐火车去外地。到了火车站，我才发现手机不见了，车票和地址都在手机里，我急得差点儿哭了。这时，一位工作人员看见了，走过来问我怎么了。我把情况告诉他以后，他一边让我别着急，一边带我去刚才买水的地方找。原来，我付钱的时候把手机放在桌子上了，店里的阿姨一直帮我留着。最后，我顺利地上了火车。这件事让我明白，遇到困难不要慌，要先想清楚，也要勇敢地向别人求助。以后看到别人需要帮助，我也会主动去帮他们。",""],["thi-hsk6-2",82,4,"我最熟悉的比赛是我们学校每年春天的长跑比赛。它没有奖金，也不上电视，但是每年都有几百个人参加。去年，有一位同学跑到一半脚受伤了，大家都劝他休息，他却坚持慢慢走完了全程。他是最后一名，可是到终点的时候，掌声比给第一名的还要热烈。从他身上，我看到了什么是体育精神：不是一定要赢别人，而是不轻易放弃自己。对普通人来说，输和赢当然会影响心情，但是比赛结束以后，留下来的是健康的身体、一起努力的朋友，还有面对困难的勇气。赢了，不要骄傲；输了，也不要难过，找到原因，下次再来。这样看待比赛，我们才能真正享受运动的快乐。",""],["np-hsk4-1",1,0,"遇到任何问题，你都可以给我打电话。","任何"],["np-hsk4-1",1,2,"他是新来的，不认识任何人。","任何"],["np-hsk4-1",2,1,"要是明天不下雨，我们就去爬山。","要是……，就……"],["np-hsk4-1",2,3,"要是你累了，就先休息一会儿。","要是……，就……"],["np-hsk4-1",3,0,"随着天气变冷，感冒的人越来越多。","随着"],["np-hsk4-1",3,4,"随着年龄的增长，我越来越喜欢安静。","随着"],["np-hsk4-1",4,2,"我学中文，一方面是因为喜欢，另一方面是为了找工作。","一方面……，另一方面……"],["np-hsk4-1",4,1,"住在学校，一方面离教室近，另一方面房租也便宜。","一方面……，另一方面……"],["np-hsk4-2",1,0,"别担心，有问题问老师就是了。","×就是了"],["np-hsk4-2",1,3,"你想吃什么，告诉我就是了。","×就是了"],["np-hsk4-2",2,1,"这个房间不大，不过很干净。","……，不过……"],["np-hsk4-2",2,4,"中文有点儿难，不过很有意思。","……，不过……"],["np-hsk4-2",3,2,"她找到了工作，并租到了合适的房子。","并"],["np-hsk4-2",3,0,"事情并没有你想的那么难。","并"],["np-hsk4-2",4,3,"由于下大雨，今天的比赛改到了星期六。","由于"],["np-hsk4-2",4,1,"由于路上堵车，所以我迟到了。","由于"],["np-hsk4-3",1,0,"她不仅会唱歌，还会跳舞。","不仅/不光……，还/而且……"],["np-hsk4-3",1,2,"网上买东西不仅方便，而且便宜。","不仅/不光……，还/而且……"],["np-hsk4-3",2,1,"他太忙了，甚至没有时间吃午饭。","甚至"],["np-hsk4-3",2,4,"这个汉字很难，甚至有的中国人也不会写。","甚至"],["np-hsk4-3",3,3,"外面太热了，于是我们决定在家看电影。","……，于是……"],["np-hsk4-3",3,0,"手机没电了，于是我向同学借了充电器。","……，于是……"],["np-hsk4-4",1,2,"这么多菜，我一个人吃不了。","động từ + 得/不 + 了"],["np-hsk4-4",1,1,"明天我有考试，来不了你的生日晚会。","động từ + 得/不 + 了"],["np-hsk4-4",2,0,"今天别去了，天太晚了，再说外面还下雨。","再说"],["np-hsk4-4",2,3,"这件衣服太贵了，再说我已经有一件差不多的。","再说"],["np-hsk4-4",3,4,"骑车既省钱，又能锻炼身体。","既……，又/也……"],["np-hsk4-4",3,2,"他既会说英语，也会说汉语。","既……，又/也……"],["np-hsk4-4",4,1,"快点儿，再不走就来不及了。","来得及 / 来不及"],["np-hsk4-4",4,0,"电影八点开始，现在去还来得及。","来得及 / 来不及"],["np-hsk4-5",1,3,"我每天至少喝六杯水。","至少"],["np-hsk4-5",1,2,"从这儿到机场，至少要一个小时。","至少"],["np-hsk4-5",2,0,"我不想出去吃，家里有菜，再说外面太冷了。","再说"],["np-hsk4-5",2,4,"买这个手机吧，颜色好看，再说现在打折。","再说"],["np-hsk4-5",3,1,"吃完饭，我们各付各的。","各×各的"],["np-hsk4-5",3,2,"放学以后，大家各回各的家。","各×各的"],["np-hsk4-6",1,0,"昨天走了太多路，今天脚疼得厉害。","厉害"],["np-hsk4-6",1,3,"这次感冒很厉害，我休息了三天。","厉害"],["np-hsk4-6",2,2,"这件事没有什么好担心的。","(没)有什么(好)×的"],["np-hsk4-6",2,4,"考试已经结束了，还有什么好紧张的。","(没)有什么(好)×的"],["np-hsk4-6",3,1,"我平时不喝咖啡，偶尔喝一杯茶。","偶尔"],["np-hsk4-6",3,0,"他工作很忙，偶尔才回一次家。","偶尔"],["np-hsk4-6",4,3,"你把电话号码告诉我，我好联系你。","……，好……"],["np-hsk4-6",4,2,"早点儿睡吧，明天好早点儿起床。","……，好……"],["np-hsk4-7",1,0,"在学习方面，他帮了我很多。","在……方面"],["np-hsk4-7",1,4,"这家公司在管理方面做得很好。","在……方面"],["np-hsk4-7",2,1,"既然你已经决定了，就别再想了。","既然……就……"],["np-hsk4-7",2,2,"既然大家都到了，我们就开始吧。","既然……就……"],["np-hsk4-7",3,3,"拿我来说，每天早上都要喝一杯咖啡。","拿……来说"],["np-hsk4-7",3,0,"拿这次考试来说，听力比阅读难多了。","拿……来说"],["np-hsk4-7",4,2,"这个消息使大家都很高兴。","使"],["np-hsk4-7",4,1,"经常运动使他的身体越来越好。","使"]],DNM=['Minh Anh','Gia Huy','Thu Trang','Quốc Bảo','Khánh Linh'];
-const demoCm=(l,all)=>{const h=LS.get('dhide',{}),g=LS.get('dgr',{});return DCM.map(([e,n,p,x,w,s,note],i)=>Object.assign({id:'c'+i,lesson:e,n,w,name:DNM[p]+' (HSK4)',x,tx:x,t:new Date(Date.now()-864e5*(p*.6+(i%3)*.9)-36e5).toISOString(),s:s!=null?s:/^thi-/.test(e)&&e!=='thi-hsk4-3'?2:null,note:note||'',hide:!!h['c'+i]},g['c'+i])).concat(LS.get('dcau',[]).map(c=>Object.assign({},c,{hide:!!h[c.id]},g[c.id]))).filter(c=>(!l||c.lesson===l)&&(all||!c.hide)).sort((a,b)=>a.t<b.t?1:-1)};
-const DEMO={get(){const x=LS.get('demo',{});return {rows:x.rows||[],tasks:x.tasks||[],ticks:(x.ticks||[]).map(a=>a.t?a:Object.assign({t:new Date().toISOString()},a)),del:x.del||[]}},
-  rows(){const td=dayNo(Date.now()),wk=weekOf(td),R=[],S=[['Minh Anh',[1,1,1,1,0,1,1],[51,46,48]],['Gia Huy',[1,0,1,1,1,0,1],[49,44,40]],['Thu Trang',[1,1,0,1,1,1,0],[38,41,36]],['Quốc Bảo',[0,1,0,0,1,0,0],[33,30,29]],['Khánh Linh',[1,0,0,0,0,1,0],[27,31,25]]];
-    S.forEach(([n,d,c],i)=>{for(let w=0;w<5;w++)d.forEach((on,j)=>{const day=wk-7*w+j;if(!on||day>td||(w&&n==='Gia Huy'&&j>2)||(w>1&&(i*3+w*2+j)%4===0))return;const x=c[(j+w)%3],l=LESSONS[Math.max(0,LESSONS.length-1-(w<2&&n==='Khánh Linh'?0:(j+i)%2)-w)];R.push({t:new Date(day*864e5-252e5+(7.2+i*.4)*36e5).toISOString(),lesson:l.id,name:n+' (HSK4)',c:x,n:51,s:Math.round(x/51*100)/10,m:12+i})})});return R},
-  tasks(){const td=dayNo(Date.now()),l=latestL().id,at=new Date((td-1)*864e5).toISOString();return [{id:'m1',t:at,k:'vocab',l,tx:'',min:0,due:dayIso(td),c:''},{id:'m4',t:at,k:'gram',l,tx:'',min:0,due:dayIso(td+1),c:''},{id:'m2',t:at,k:'quiz',l,tx:'',min:8,due:dayIso(td+2),c:''},{id:'m3',t:at,k:'other',l:'',tx:'Đọc to đoạn văn Bài 7 ba lần, gửi ghi âm vào nhóm lớp',min:0,due:dayIso(td+4),c:''},...DEMO.old(td)]},
+/* học sinh mẫu ở hai lớp. map: cô đổi tên, đổi lớp trong bản xem thử thì tên trong số liệu mẫu cũng đổi theo */
+const DTEN=['Minh Anh','Gia Huy','Thu Trang','Quốc Bảo','Khánh Linh'],DCL={'Quốc Bảo':'HSK4B','Khánh Linh':'HSK4B'},dTag=n=>n+' ('+(DCL[n]||'HSK4A')+')',dMap=()=>{const m=(LS.get('demo',{})||{}).map||{};return n=>m[akey(n)]||n};
+const demoCm=(l,all)=>{const dm1=dMap(),h=LS.get('dhide',{}),g=LS.get('dgr',{});return DCM.map(([e,n,p,x,w,s,note],i)=>Object.assign({id:'c'+i,lesson:e,n,w,name:dm1(dTag(DNM[p])),x,tx:x,t:new Date(Date.now()-864e5*(p*.6+(i%3)*.9)-36e5).toISOString(),s:s!=null?s:/^thi-/.test(e)&&e!=='thi-hsk4-3'?2:null,note:note||'',hide:!!h['c'+i]},g['c'+i])).concat(LS.get('dcau',[]).map(c=>Object.assign({},c,{hide:!!h[c.id]},g[c.id]))).filter(c=>(!l||c.lesson===l)&&(all||!c.hide)).sort((a,b)=>a.t<b.t?1:-1)};
+const DEMO={get(){const x=LS.get('demo',{});return {rows:x.rows||[],tasks:x.tasks||[],ticks:(x.ticks||[]).map(a=>a.t?a:Object.assign({t:new Date().toISOString()},a)),del:x.del||[],acc:x.acc||null,cls:x.cls||null,map:x.map||{}}},
+  rows(){const dm1=dMap(),td=dayNo(Date.now()),wk=weekOf(td),R=[],S=[['Minh Anh',[1,1,1,1,0,1,1],[51,46,48]],['Gia Huy',[1,0,1,1,1,0,1],[49,44,40]],['Thu Trang',[1,1,0,1,1,1,0],[38,41,36]],['Quốc Bảo',[0,1,0,0,1,0,0],[33,30,29]],['Khánh Linh',[1,0,0,0,0,1,0],[27,31,25]]];
+    S.forEach(([n,d,c],i)=>{for(let w=0;w<5;w++)d.forEach((on,j)=>{const day=wk-7*w+j;if(!on||day>td||(w&&n==='Gia Huy'&&j>2)||(w>1&&(i*3+w*2+j)%4===0))return;const x=c[(j+w)%3],l=LESSONS[Math.max(0,LESSONS.length-1-(w<2&&n==='Khánh Linh'?0:(j+i)%2)-w)];R.push({t:new Date(day*864e5-252e5+(7.2+i*.4)*36e5).toISOString(),lesson:l.id,name:dm1(dTag(n)),c:x,n:51,s:Math.round(x/51*100)/10,m:12+i})})});return R},
+  tasks(){const td=dayNo(Date.now()),l=latestL().id,at=new Date((td-1)*864e5).toISOString();return [{id:'m1',t:at,k:'vocab',l,tx:'',min:0,due:dayIso(td),c:''},{id:'m4',t:at,k:'gram',l,tx:'',min:0,due:dayIso(td+1),c:'HSK4A'},{id:'m2',t:at,k:'quiz',l,tx:'',min:8,due:dayIso(td+2),c:''},{id:'m3',t:at,k:'other',l:'',tx:'Đọc to đoạn văn Bài 7 ba lần, gửi ghi âm vào nhóm lớp',min:0,due:dayIso(td+4),c:'HSK4A'},{id:'m5',t:at,k:'other',l:'',tx:'Chép 5 từ mới vào vở, chụp ảnh gửi vào nhóm lớp',min:0,due:dayIso(td+3),c:'HSK4B'},...DEMO.old(td)]},
   old(td){return [3,5,7,10,12,14,17,19,22,24,27,29,31,34].map((b,j)=>{const k=['vocab','quiz','gram','quiz','text','quiz','wrong'][j%7];return {id:'o'+j,t:new Date((td-b)*864e5+72e5).toISOString(),k,l:LESSONS[Math.max(0,LESSONS.length-1-Math.ceil(b/9))].id,tx:'',min:k==='quiz'?7:0,due:dayIso(td-b+2),c:''}})},
-  ticks(){const td=dayNo(Date.now()),R=[],M={m1:[0,1,2],m4:[0,2],m3:[0]};DEMO.tasks().forEach((x,j)=>{if(x.k==='quiz')return;['Minh Anh','Gia Huy','Thu Trang','Quốc Bảo','Khánh Linh'].forEach((n,i)=>{const day=dayNo(x.t)+(M[x.id]?0:(i+j)%3);
-    if(day>td||(M[x.id]?!M[x.id].includes(i):(i*3+j*7)%10>=[10,8,7,4,3][i]))return;R.push({id:x.id,name:n+' (HSK4)',t:new Date(Math.min(day*864e5+(12.2+i*.3)*36e5,Date.now()-(i+1)*6e5)).toISOString()})})});return R}};
+  ticks(){const dm1=dMap(),td=dayNo(Date.now()),R=[],M={m1:[0,1,2],m4:[0,2],m3:[0],m5:[3]};DEMO.tasks().forEach((x,j)=>{if(x.k==='quiz')return;['Minh Anh','Gia Huy','Thu Trang','Quốc Bảo','Khánh Linh'].forEach((n,i)=>{const day=dayNo(x.t)+(M[x.id]?0:(i+j)%3);
+    if(day>td||(M[x.id]?!M[x.id].includes(i):(i*3+j*7)%10>=[10,8,7,4,3][i]))return;R.push({id:x.id,name:dm1(dTag(n)),t:new Date(Math.min(day*864e5+(12.2+i*.3)*36e5,Date.now()-(i+1)*6e5)).toISOString()})})});return R}};
 const demoEx=()=>{const K={3:60,4:64,5:70,6:80},A={'Minh Anh':.95,'Gia Huy':.88,'Thu Trang':.78,'Quốc Bảo':.61,'Khánh Linh':.57},M=new Map();demoCm('',1).forEach(c=>{const k=c.lesson+'|'+c.name,n=K[c.lesson.charAt(7)];if(!/^thi-/.test(c.lesson)||!/^c\d/.test(c.id)||M.has(k))return;const x=Math.round(n*(A[splitName(c.name).n]||.7)-(c.lesson.slice(-1)==='4'?2:0));M.set(k,{t:c.t,lesson:c.lesson,name:c.name,c:x,n,s:Math.round(x/n*100)/10,m:Math.round(n*1.1)})});return [...M.values()]};
-async function demoSrv(d){await new Promise(r=>setTimeout(r,250));const x=DEMO.get(),sv=()=>LS.set('demo',x),rows=[...DEMO.rows(),...demoEx(),...x.rows],tasks=()=>[...DEMO.tasks(),...x.tasks].filter(a=>!x.del.includes(a.id));
+/* tài khoản và lớp của bản xem thử, nằm trong máy này. Học sinh mẫu dùng mật khẩu 123456 */
+const dAcc=x=>x.acc||(x.acc=DTEN.map((n,i)=>({n,c:DCL[n]||'HSK4A',t:new Date(Date.now()-864e5*(40-i)).toISOString(),last:new Date(Date.now()-864e5*i-36e5*3).toISOString(),h:''}))),dCls=x=>x.cls||(x.cls=['HSK4A','HSK4B','HSK5'].map(c=>({c,t:''}))),dId=a=>a.id||uidOf(a),dTok=a=>'d|'+dId(a)+'|'+(a.h||'mau').slice(0,9);
+async function demoAcc(d,x,sv){const A=dAcc(x),C=dCls(x),u=uidOf({n:d.name||'',c:d.cls||''}),out=a=>({t:a.t,n:a.n,c:a.c,u:uidOf(a),last:a.last}),card=a=>({ok:true,name:a.n,cls:a.c,id:dId(a),token:dTok(a)}),at=c=>C.find(y=>clsK(y.c)===clsK(c)),
+    rtg=f=>{DTEN.map(dTag).forEach(o=>{const n=f(x.map[akey(o)]||o);if(n)x.map[akey(o)]=n});[x.rows,x.ticks].forEach(L=>L.forEach(r=>{r.name=f(r.name)||r.name}));LS.set('dcau',LS.get('dcau',[]).map(r=>Object.assign(r,{name:f(r.name)||r.name})))},all=()=>({ok:true,cls:C.map(y=>({c:y.c,t:y.t})),acc:A.map(out),tasks:[...DEMO.tasks(),...x.tasks].filter(a=>!x.del.includes(a.id)).map(a=>Object.assign({},a,{c:x.tc&&x.tc[a.id]!=null?x.tc[a.id]:a.c}))});
+  if(d.type==='me'){const a=A.find(y=>dTok(y)===d.token);return a?card(a):{ok:false,err:'auth'}}
+  if(d.type==='login'){const a=A.find(y=>uidOf(y)===u)||A.find(y=>dId(y)===u);if(!a)return {ok:false,err:'none'};if(dId(a)!==u&&d.su!==dId(a))return {ok:false,err:'salt',su:dId(a)};if(d.pw!==(a.h||await pwHash('123456',dId(a))))return {ok:false,err:'wrong'};a.last=new Date().toISOString();sv();return card(a)}
+  if(d.type==='register'){const c=at(d.cls);if(!c)return {ok:false,err:'cls'};if(A.some(y=>uidOf(y)===u))return {ok:false,err:'exists'};const a={n:d.name,c:c.c,t:new Date().toISOString(),last:new Date().toISOString(),h:d.pw};A.push(a);sv();return card(a)}
+  if(d.type==='accounts'){let n=0;d.list.forEach(y=>{const o=A.find(z=>uidOf(z)===uidOf({n:y.name,c:y.cls}));if(o){o.h=y.pw;o.id=''}else{n++;A.push({n:y.name,c:y.cls,t:new Date().toISOString(),last:'',h:y.pw})}});sv();return {ok:true,added:n,changed:d.list.length-n}}
+  if(d.type==='delacc'){x.acc=A.filter(y=>uidOf(y)!==d.u);sv();return {ok:true}}
+  if(d.type==='accedit'){const a=A.find(y=>uidOf(y)===d.u);if(!a)return {ok:false,err:'none'};if(u!==d.u&&A.some(y=>uidOf(y)===u))return {ok:false,err:'dup'};const o=akey(accN(a)),id=dId(a),n=d.name+' ('+d.cls+')';a.n=d.name;a.c=d.cls;if(d.pw){a.h=d.pw;a.id=''}else{if(!a.h)a.h=await pwHash('123456',id);a.id=id===u?'':id}rtg(y=>akey(y)===o?n:null);sv();return {ok:true,u}}
+  if(d.type==='classadd'){if(at(d.c))return {ok:false,err:'dup'};C.push({c:d.c,t:new Date().toISOString()});sv();return all()}
+  if(d.type==='classren'){const c=at(d.c),k=clsK(d.c);if(clsK(d.to)!==k&&at(d.to))return {ok:false,err:'dup'};if(c)c.c=d.to;for(const a of A)if(clsK(a.c)===k){const id=dId(a);if(!a.h)a.h=await pwHash('123456',id);a.c=d.to;a.id=id===uidOf(a)?'':id}x.tc=x.tc||{};all().tasks.forEach(y=>{if(clsK(y.c)===k)x.tc[y.id]=d.to});rtg(y=>{const m=splitName(y);return clsK(m.c)===k?m.n+' ('+d.to+')':null});sv();return all()}
+  if(d.type==='classdel'){const k=clsK(d.c);all().tasks.forEach(y=>{if(y.c&&clsK(y.c)===k)x.del.push(y.id)});x.cls=C.filter(y=>clsK(y.c)!==k);x.acc=A.filter(y=>clsK(y.c)!==k);sv();return Object.assign(all(),{cls:x.cls,acc:x.acc.map(out)})}
+  return null}
+async function demoSrv(d){await new Promise(r=>setTimeout(r,250));const x=DEMO.get(),sv=()=>LS.set('demo',x),ra=await demoAcc(d,x,sv);if(ra)return ra;
+  const who=d.token?dAcc(x).find(a=>dTok(a)===d.token)||0:null;if(who===0&&d.type!=='home')return {ok:false,err:'auth'};if(d.token)d=Object.assign({},d,{name:who?accN(who):''});
+  const rows=[...DEMO.rows(),...demoEx(),...x.rows],tasks=()=>[...DEMO.tasks(),...x.tasks].filter(a=>!x.del.includes(a.id)).map(a=>x.tc&&x.tc[a.id]!=null?Object.assign({},a,{c:x.tc[a.id]}):a);
   const td=dayNo(Date.now()),wk=weekOf(td),me=akey(d.name),tks=()=>[...DEMO.ticks(),...x.ticks];
-  if(d.type==='home'){const T=tasks(),dn=doneOf(T,rows,tks()),b=board(rows,dn,wk),i=b.findIndex(p=>p.k===me),f=p=>({name:p.name,p:p.p,d:p.d,me:!!me&&p.k===me});return {ok:true,demo:1,v:5,week:dayIso(wk),n:b.length,top:b.slice(0,3).map(f),prev:board(rows,dn,wk-7).slice(0,1).map(f),me:me&&i>=0?{rank:i+1,p:b[i].p,d:b[i].d}:null,tasks:T.filter(a=>liveT(a,td)&&a.id[0]!=='o'),done:me?dn.filter(a=>a.k===me).map(a=>a.id):[]}}
+  if(d.type==='home'){const T=tasks(),dn=doneOf(T,rows,tks()),b=board(rows,dn,wk),i=b.findIndex(p=>p.k===me),f=p=>({name:p.name,p:p.p,d:p.d,me:!!me&&p.k===me});return {ok:true,demo:1,v:5,week:dayIso(wk),n:b.length,top:b.slice(0,3).map(f),prev:board(rows,dn,wk-7).slice(0,1).map(f),me:me&&i>=0?{rank:i+1,p:b[i].p,d:b[i].d}:null,tasks:T.filter(a=>liveT(a,td)&&a.id[0]!=='o'),done:me?dn.filter(a=>a.k===me).map(a=>a.id):[],cls:dCls(x).map(c=>c.c),acc:who===null?undefined:who?{n:who.n,c:who.c,id:dId(who)}:0}}
   const put=A=>{let C=LS.get('dcau',[]);A.forEach(([n,w,x])=>{if(!x)return;C=C.filter(c=>!(c.lesson===d.lesson&&c.n===n&&akey(c.name)===me));C.push({id:'u'+Math.random().toString(36).slice(2,9),lesson:d.lesson,n,w,name:d.name,x,tx:x,t:new Date().toISOString(),s:null,note:''})});LS.set('dcau',C.slice(-90))},oth=()=>demoCm(d.lesson).filter(c=>akey(c.name)!==me);
   if(d.type==='cau'){put([[d.n,d.w,d.t]]);return {ok:true,demo:1,list:oth().filter(c=>c.n===d.n)}}
   if(d.type==='result')put((d.wr||[]).map(w=>[w.n,w.w,w.t]));
   if(d.type==='result'){x.rows.push({t:new Date().toISOString(),lesson:d.lesson,name:d.name,c:d.correct,n:d.total,s:d.score,m:d.mins});x.rows=x.rows.slice(-60);sv();return {ok:true}}
   if(d.type==='comments')return {ok:true,demo:1,list:oth()};
-  if(d.type==='mywr'){const all=d.lesson==='*',C=demoCm('',1),own=C.filter(c=>akey(c.name)===me&&(all||wrBase(c.lesson)===d.lesson)),mau=all&&(!own.length||!whoTag()),O=mau?C.filter(c=>/^Minh Anh /.test(c.name)):own;if(mau){const S=LS.get('nxs',{})||{},k=akey(d.name);if(!S[k]){S[k]={};O.forEach(c=>{const r={l:c.lesson,n:c.n,x:c.tx,s:c.s,note:c.note};if(c.lesson!=='hsk4-7')S[k][nxKey(r)]=nxSig(r)});LS.set('nxs',S)}}return {ok:true,mau:mau?1:0,list:O.map(c=>({l:c.lesson,n:c.n,w:c.w,x:c.tx,t:c.t,s:c.s,note:c.note}))}}
+  if(d.type==='mywr'){const all=d.lesson==='*',C=demoCm('',1),own=C.filter(c=>akey(c.name)===me&&(all||wrBase(c.lesson)===d.lesson)),mau=all&&(!own.length||!whoTag()),O=mau&&!CAN_LOGIN?C.filter(c=>/^Minh Anh /.test(c.name)):own;if(mau){const S=LS.get('nxs',{})||{},k=akey(d.name);if(!S[k]){S[k]={};O.forEach(c=>{const r={l:c.lesson,n:c.n,x:c.tx,s:c.s,note:c.note};if(c.lesson!=='hsk4-7')S[k][nxKey(r)]=nxSig(r)});LS.set('nxs',S)}}return {ok:true,mau:mau?1:0,list:O.map(c=>({l:c.lesson,n:c.n,w:c.w,x:c.tx,t:c.t,s:c.s,note:c.note}))}}
   if(d.type==='grade'){const g=LS.get('dgr',{});g[d.id]={s:d.s===''||d.s==null?null:+d.s,note:d.note||''};LS.set('dgr',g);return {ok:true}}
   if(d.type==='publish'){const p=LS.get('dpub',[]).filter(a=>a!==d.lesson);if(d.on)p.push(d.lesson);LS.set('dpub',p);return {ok:true,pub:p}}
   if(d.type==='hide'){const h=LS.get('dhide',{});h[d.id]=d.on?1:0;LS.set('dhide',h);return {ok:true}}
-  if(d.type==='list')return {ok:true,rows,wr:demoCm('',1),pub:LS.get('dpub',[]),acc:[],tasks:tasks(),ticks:tks()};
-  if(d.type==='taskadd'){x.tasks.push({id:'d'+Date.now().toString(36),t:new Date().toISOString(),k:d.k,l:d.l,tx:d.tx,min:+d.min||0,due:d.due,c:d.c});sv();return {ok:true,tasks:tasks()}}
+  if(d.type==='list')return {ok:true,rows,wr:demoCm('',1),pub:LS.get('dpub',[]),acc:dAcc(x).map(a=>({t:a.t,n:a.n,c:a.c,u:uidOf(a),last:a.last})),cls:dCls(x),tasks:tasks(),ticks:tks()};
+  if(d.type==='taskadd'){(d.cs||[d.c]).forEach((c,i)=>x.tasks.push({id:'d'+(Date.now()+i).toString(36),t:new Date().toISOString(),k:d.k,l:d.l,tx:d.tx,min:+d.min||0,due:d.due,c}));sv();return {ok:true,tasks:tasks()}}
   if(d.type==='taskdel'){x.del.push(d.id);sv();return {ok:true,tasks:tasks()}}
   if(d.type==='tick'){const o=x.ticks.find(a=>a.id===d.id&&akey(a.name)===me);x.ticks=x.ticks.filter(a=>a!==o);if(d.on)x.ticks.push(o||{id:d.id,name:d.name,t:new Date().toISOString()});sv();return {ok:true}}
   if(d.type==='board')return {ok:true,pub:false};return {ok:true}}
 
 /* Ô nhỏ hỏi tên và lớp */
 let NMCB=null;
-function openName(cb){NMCB=cb||null;const D=$('#lgd'),m=ME||{n:'',c:levelById((examById(parse(location.hash).id)||latestL()).level).name};
+function openName(cb){if(CAN_LOGIN){openLogin(null,saved().length?0:1);return}NMCB=cb||null;const D=$('#lgd'),m=ME||{n:'',c:levelById((examById(parse(location.hash).id)||latestL()).level).name};
   D.innerHTML=`<div class="lgh"><b id="lgtt">${esc(t('nm_t'))}</b><button type="button" id="lgx" aria-label="${esc(t('close'))}">✕</button></div><p class="nmp">${esc(t('nm_p'))}</p>
 <form class="lgf" id="nmf" novalidate><label for="lgn">${esc(t('lg_n'))}</label><input class="in" id="lgn" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="40" enterkeyhint="next" value="${esc(m.n)}">
 <label for="lgc">${esc(t('lg_c'))}</label><input class="in" id="lgc" name="class" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" enterkeyhint="done" value="${esc(m.c)}" placeholder="${esc(t('lg_cp'))}">
@@ -1733,6 +1815,73 @@ function openName(cb){NMCB=cb||null;const D=$('#lgd'),m=ME||{n:'',c:levelById((e
     if(cb2)cb2();else loadHome(true)};
   if(!D.open)D.showModal();n.focus()}
 
+/* ---------- Lửa quanh tên 3 bạn đầu bảng xếp hạng ----------
+   Một khung vẽ WebGL2 nằm sau chữ, đo chỗ từng cái tên (.xf) rồi vẽ lửa bốc lên quanh đó: hạng 1 cháy to nhất, có tàn lửa.
+   Chỉ chạy khi đang nhìn thấy bảng. Máy bật giảm chuyển động hoặc máy yếu thì giữ một hình lửa đứng yên, máy không có WebGL2 thì tên vẫn hiện như thường */
+const LUA=(()=>{
+  let cv=null,gl=null,U={},el=null,R=[],W=0,H=0,D=1,k0=1,raf=0,run=false,seen=false,T=20+Math.random()*60,t0=0,last=0,io=null,ro=null,hong=0,ql=1,acc=0,cnt=0,khoa='',yen=false;
+  /* hạng 1, 2, 3: [lửa cao mấy px, lan hai bên, lan xuống, độ sáng, số tàn lửa] */
+  const HANG=[[58,27,17,1,9],[41,22,14,.94,4],[31,18,12,.88,0]];
+  const VS='#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+  const FS=`#version 300 es
+precision highp float;uniform float uD,uT,uK;uniform vec4 uB,uG,uE;uniform vec2 uF;out vec4 o;
+float h1(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
+float rg(vec2 p){return 1.-abs(2.*ns(p)-1.);}
+void main(){
+  vec2 p=gl_FragCoord.xy/uD,a=uB.xy,b=uB.zw,n=(a+b)*.5; /* a, b: góc dưới trái và góc trên phải của chữ, y hướng lên */
+  float t=uT,ch=uG.x*uK,z=uE.x,h=(p.y-b.y)/uG.x,w=clamp(h+.3,0.,1.7);
+  vec2 q=p;q.x=n.x+(p.x-n.x)*(1.+.16*max(h,0.)*(1.-.35*h)); /* lên cao thì lửa chụm vào giữa */
+  float s1=ns(vec2(p.x*.019+z,p.y*.016-t*.98))-.5,s2=ns(vec2(p.x*.052-z,p.y*.034-t*1.85))-.5;
+  q.x+=(s1*46.+s2*22.)*w*(.30+uG.x*.0115);
+  float r1=rg(vec2(q.x*.043+z,q.y*.0125-t*1.02)),r2=rg(vec2(q.x*.092+z*2.,q.y*.022-t*1.75)),r3=ns(vec2(q.x*.2,q.y*.05-t*2.8));
+  float g=(.09+.50*pow(r1,2.4)+.60*pow(r2,2.6)*(.30+.70*r1)+.13*r3)*(.62+.52*sin(3.1416*clamp((p.x-a.x)/(b.x-a.x),0.,1.)));
+  vec2 v=q-clamp(q,a,b);
+  float dn=max(-v.y,0.)/(uG.z*(.7+.6*r2)),m=length(vec2(abs(v.x)/(uG.y*(.80+.24*r2)*(1.-.22*dn)),max(v.y,0.)/(ch*g)+dn)),e=1.-m;
+  float l=e*(.78+.34*ns(vec2(q.x*.07+z,q.y*.045-t*1.45))+.2*ns(vec2(q.x*.17,q.y*.09-t*2.5)))*uG.w;
+  float al=smoothstep(0.,clamp(fwidth(e)*1.5,.07,.4),e)*(dn>.001?smoothstep(.95,.05,dn):1.); /* phía dưới chữ nhạt dần, không viền */
+  l=mix(l,max(l,.34),smoothstep(0.,.5,dn));
+  vec3 k=mix(vec3(.60,.07,.07),vec3(.83,.15,.08),smoothstep(.01,.13,l));
+  k=mix(k,vec3(.935,.37,.08),smoothstep(.11,.30,l));k=mix(k,vec3(.98,.61,.13),smoothstep(.28,.52,l));
+  k=mix(k,vec3(1.,.81,.34),smoothstep(.50,.80,l));k=mix(k,vec3(1.,.93,.66),smoothstep(.80,1.12,l));
+  vec2 y0=p-clamp(p,a,b);float dd=length(y0*vec2(1.,y0.y>0.?.74:1.2)); /* hơi nóng hắt ra giấy */
+  float G=exp(-dd*dd/(uG.x*uG.x*.30))*.19*uK*(1.-al)*smoothstep(0.,22.,uE.w-abs(p.x-n.x))*smoothstep(0.,10.,p.y-uF.x)*smoothstep(0.,20.,uF.y-p.y);
+  float s=0.;for(int i=0;i<9;i++){if(float(i)>=uE.y)break;float j=float(i)*7.31+z,y=t*(.26+.14*h1(vec2(j,1.)))+h1(vec2(j,2.)),c=fract(y),d=floor(y); /* tàn lửa */
+    vec2 f=vec2(mix(a.x,b.x,h1(vec2(j,d+3.)))+sin(c*6.+j)*9.*c+(h1(vec2(j,d+5.))-.5)*34.*c,b.y+8.+c*uG.x*1.25);
+    float x=length((p-f)*vec2(1.,.72)),r=2.1-1.3*c;s=max(s,smoothstep(r,r-1.1,x)*smoothstep(0.,.1,c)*smoothstep(1.,.55,c));}
+  s*=1.-al;vec3 C=mix(k*al+vec3(.96,.52,.17)*G,vec3(.88,.27,.06),s);
+  o=vec4(C,max(al+G,s))*smoothstep(0.,.25,uK)*smoothstep(uE.z,uE.z-14.,p.y);} /* tắt dần trước khi chạm chữ ở trên */`;
+  function init(){cv=document.createElement('canvas');cv.className='lua';cv.setAttribute('aria-hidden','true');
+    gl=cv.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false,powerPreference:'low-power'});if(!gl)throw 0;const P=gl.createProgram();
+    for(const [k,c] of [[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const x=gl.createShader(k);gl.shaderSource(x,c);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));gl.attachShader(P,x)}
+    gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(P));gl.useProgram(P);['uD','uT','uK','uB','uG','uE','uF'].forEach(n=>{U[n]=gl.getUniformLocation(P,n)});
+    gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(P,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+    gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);cv.addEventListener('webglcontextlost',e=>{e.preventDefault();die()});
+    io=new IntersectionObserver(E=>{seen=E[E.length-1].isIntersecting;go()});ro=new ResizeObserver(()=>place())}
+  function die(){hong=1;stop();if(cv)cv.remove();if(el)el.classList.remove('chay')}
+  /* đo chỗ các tên; lên cao nhất tới đâu thì xem data-tren (khoảng trống phía trên bảng, px) */
+  function place(){if(!el||!el.isConnected||hong)return;const N=[...el.querySelectorAll('.xf')],o=el.getBoundingClientRect();if(!N.length||!o.width)return;
+    const px=30+30*k0;let x0=1e9,x1=0,y1=0,y0=1e9;R=N.map((n,i)=>{const r=n.getBoundingClientRect(),h=(n.getClientRects()[0]||r).height;x0=Math.min(x0,r.left-o.left);y0=Math.min(y0,r.top-o.top);x1=Math.max(x1,r.right-o.left);y1=Math.max(y1,r.bottom-o.top);return {i,x:r.left-o.left,y:r.top-o.top,w:r.width,h:r.height,c:h*.24}});
+    const X=Math.max(x0-px,-24),tr=-Math.floor(Math.max(y0-76*k0,-(+el.dataset.tren||0)));W=Math.ceil(x1+px-X);H=Math.ceil(y1+30+tr);D=Math.min(Math.min(devicePixelRatio||1,2)*ql,Math.sqrt(9e5/(W*H)));
+    cv.style.cssText=`left:${X}px;top:${-tr}px;width:${W}px;height:${H}px`;cv.width=Math.round(W*D);cv.height=Math.round(H*D);
+    R.forEach(b=>{b.a=[b.x-X+3,H-(b.y+tr+b.h-b.c)];b.b=[b.x-X+b.w-3,H-(b.y+tr+b.c)]});draw()}
+  function draw(){gl.viewport(0,0,cv.width,cv.height);gl.disable(gl.SCISSOR_TEST);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.enable(gl.SCISSOR_TEST);gl.uniform1f(U.uD,D);gl.uniform1f(U.uT,T);
+    /* bén lửa lần lượt: hạng 3 trước, hạng 1 sau cùng */
+    R.forEach(b=>{const g=HANG[b.i]||HANG[2],f=k0;let k=RM.matches?1:Math.max(0,Math.min(1,(T-t0-(R.length-1-b.i)*.32)/.85));k=k*k*(3-2*k);if(!k)return;
+      const m=26+30*f,lo=b.a[1]-g[2]*f-16,hi=b.b[1]+g[0]*f*1.6;gl.scissor(Math.floor((b.a[0]-m)*D),Math.floor(lo*D),Math.ceil((b.w+2*m)*D),Math.ceil((hi-lo)*D));
+      gl.uniform1f(U.uK,k);gl.uniform4f(U.uB,b.a[0],b.a[1],b.b[0],b.b[1]);gl.uniform4f(U.uG,g[0]*f,g[1]*f,g[2]*f,g[3]);gl.uniform4f(U.uE,b.i*31.7+3.1,f<1?g[4]/2:g[4],H,b.w/2+m-3);gl.uniform2f(U.uF,lo,hi);gl.drawArrays(gl.TRIANGLES,0,3)})}
+  /* máy yếu: giảm độ nét hai lần, vẫn chậm thì cho lửa đứng yên */
+  function tick(n){if(!run)return;raf=requestAnimationFrame(tick);const ms=n-last;if(ms<30)return;last=n;T+=Math.min(ms,60)/1000;draw();
+    if(ms<400){acc+=ms;if(++cnt>=45){const m=acc/cnt;acc=cnt=0;if(m>58&&T-t0>2){if(ql>.55){ql*=.7;place()}else{yen=true;stop()}}}}}
+  function stop(){run=false;cancelAnimationFrame(raf)}
+  function go(){const w=!!el&&el.isConnected&&seen&&!document.hidden&&!hong&&!yen&&!RM.matches;if(w===run)return;if(w){run=true;acc=cnt=0;last=performance.now();raf=requestAnimationFrame(tick)}else stop()}
+  document.addEventListener('visibilitychange',go);
+  /* box: khung chứa các tên .xf theo thứ tự hạng 1, 2, 3; co: cỡ lửa (1 là trang chủ). Vẫn là những bạn đó thì lửa cháy tiếp, không nhóm lại từ đầu */
+  return {on(box,co){if(hong||!box||!box.querySelector('.xf'))return;try{if(!cv)init()}catch(e){die();return}
+      el=box;k0=co||1;const k=k0+[...el.querySelectorAll('.xf')].map(x=>x.textContent).join('|');if(k!==khoa){khoa=k;t0=T}el.append(cv);el.classList.add('chay');place();io.disconnect();ro.disconnect();io.observe(cv);ro.observe(el);
+      if(document.fonts&&document.fonts.status!=='loaded')document.fonts.ready.then(()=>{if(el===box)place()})}}
+})();
+
 /* ---------- Trang chủ: nhiệm vụ cô giao và bảng xếp hạng tuần ---------- */
 const HM={d:(h=>h&&h.v>=5?h:null)(LS.get('hm',null)),at:0,busy:null,bad:''},TK=LS.get('tk',{})||{};
 const lname=l=>levelById(l.level).name+' '+t('lesson_n',{n:l.n});
@@ -1743,7 +1892,8 @@ function bestSince(x){const from=dayNo(x.t),Q=LS.get(x.l+':quiz',null),L=LS.get(
 /* Nhiệm vụ tự đánh dấu: XM ghi học sinh đã xem / nghe tới đâu, {bài:{v:{từ:ngày},s:{câu:ngày},t:{số bài khóa:ngày},g:{điểm ngữ pháp:ngày}}}. Chỉ tính từ ngày cô giao trở đi */
 const XM=LS.get('xem',{})||{},SENT=new Set(),FIN=new Set(),NEW1=new Set();
 const xmN=(l,k,from)=>Object.values((XM[l]||{})[k]||{}).filter(d=>d>=from).length;
-const isMine=x=>!x.c||!whoTag()||!ME||akey(x.c).replace(/ /g,'')===akey(ME.c).replace(/ /g,'');
+/* việc giao riêng một lớp thì chỉ học sinh lớp đó thấy. Cô (máy có mã xem) thấy hết */
+const isMine=x=>{const w=ACC||ME;return !x.c||(w?clsK(x.c)===clsK(w.c):!CAN_LOGIN||isCo())};
 const myTasks=()=>(HM.d&&HM.d.tasks||[]).filter(x=>x&&x.id&&(x.k==='other'||lessonById(x.l))&&isMine(x));
 const nvSrv=x=>!!(HM.d&&HM.d.done||[]).includes(x.id);
 /* làm được mấy phần: [đã làm, cần làm]; null là chưa có gì để làm */
@@ -1768,9 +1918,9 @@ function nvAuto(){if(!HM.d)return;const N=myTasks().filter(x=>!TK[x.id]&&!nvSrv(
 /* đang ở trang bài mà chưa tải danh sách nhiệm vụ thì tải, tối đa 10 phút một lần */
 function nvLoad(){const n=Date.now();if(n-HM.at>6e5&&n-(HM.tr||0)>6e5){HM.tr=n;loadHome()}}
 let tstT=0;
-function nvToast(N){let el=$('#tst');if(!el){el=document.createElement('div');el.id='tst';el.className='tst';el.setAttribute('role','status');document.body.appendChild(el);el.onclick=()=>{el.hidden=true}}
-  el.innerHTML=`<i lang="zh-CN" aria-hidden="true">好</i><div><b>${esc(whoTag()?t('nv_pt',{n:N.length}):t('nv_done1'))}</b><span>${esc(N.map(nvTitle).join(', '))}</span>${whoTag()?'':`<button class="lnk" type="button" data-nm>${esc(t('nv_name'))}</button>`}</div>`;
-  el.hidden=false;animIn(el,'tin');clearTimeout(tstT);tstT=setTimeout(()=>{el.hidden=true},whoTag()?5500:9000)}
+function tstShow(h,ms){let el=$('#tst');if(!el){el=document.createElement('div');el.id='tst';el.className='tst';el.setAttribute('role','status');document.body.appendChild(el);el.onclick=()=>{el.hidden=true}}
+  el.innerHTML=`<i lang="zh-CN" aria-hidden="true">好</i><div>${h}</div>`;el.hidden=false;animIn(el,'tin');clearTimeout(tstT);tstT=setTimeout(()=>{el.hidden=true},ms)}
+const nvToast=N=>tstShow(`<b>${esc(whoTag()?t('nv_pt',{n:N.length}):t('nv_done1'))}</b><span>${esc(N.map(nvTitle).join(', '))}</span>${whoTag()||isCo()?'':`<button class="lnk" type="button" data-nm>${esc(t('nv_name'))}</button>`}`,whoTag()?5500:9000);
 /* dòng nhiệm vụ ở đầu mỗi mục của trang bài, và dấu ✓ ở những từ, bài khóa đã xong */
 const nvOf=(l,k)=>{const A=myTasks().filter(x=>x.l===l&&x.k===k);return A.find(x=>!nvDone(x))||A.find(x=>FIN.has(x.id))||null};
 function nvStrip(){const el=$('#nvp');if(!el||!L)return;const x=nvOf(L.id,L.tab),dn=!!x&&nvDone(x),tx=x?dn?t('nv_sdone'):nvProg(x):'';
@@ -1781,10 +1931,11 @@ const nvTitle=x=>{const l=lessonById(x.l);return x.k==='other'?x.tx:t('nv_'+x.k,
 const nvTab={text:'text',quiz:'quiz',vocab:'vocab',gram:'gram',wrong:'wrong',other:'vocab'};
 function dueTxt(s){if(!s)return {x:'',c:''};const d=isoDay(s),td=dayNo(Date.now());if(d<td)return {x:t('due_over',{d:dm(d)}),c:' late'};if(d===td)return {x:t('due_0'),c:' soon'};if(d===td+1)return {x:t('due_1'),c:''};return {x:t('due_n',{w:t('wd').split(',')[(d+3)%7],d:dm(d)}),c:''}}
 const stamps=(d,lab)=>`<span class="tem" role="img" aria-label="${esc(t('hm_days',{n:d.reduce((a,b)=>a+b,0)}))}">${d.map(v=>`<i${v?' class="on"':''}></i>`).join('')}</span>`;
-function nvHTML(){const L=myTasks();
-  const lt=latestL();if(!L.length)return `<p class="hmo">${esc(t('nv_empty'))} <a href="#lesson-${lt.id}-${lt.ex?'quiz':'vocab'}">${esc(t('nv_empty_a',{b:lname(lt)}))}</a></p>`;
+function nvHTML(){const L=myTasks(),co=!ACC&&isCo();
+  if(CAN_LOGIN&&!ACC&&!co)return `<div class="hmo nvlg"><p>${esc(t('nv_login'))}</p><div class="cta"><button class="btn" type="button" data-login>${esc(t('lg_t'))}</button><button class="btn ghost" type="button" data-reg>${esc(t('lg_r'))}</button></div></div>`;
+  const lt=latestL();if(!L.length)return `<p class="hmo">${esc(ACC?t('nv_empty_c',{c:ACC.c}):t('nv_empty'))} <a href="#lesson-${lt.id}-${lt.ex?'quiz':'vocab'}">${esc(t('nv_empty_a',{b:lname(lt)}))}</a></p>`;
   const A=L.map(x=>({x,dn:nvDone(x)})).sort((a,b)=>a.dn-b.dn||String(a.x.due||'9').localeCompare(String(b.x.due||'9'))||String(a.x.t).localeCompare(String(b.x.t)));
-  return `<p class="hmc">${esc(t('nv_count',{d:A.filter(a=>a.dn).length,n:A.length}))}</p><ul class="nvl">${A.map(({x,dn})=>{const l=lessonById(x.l),self=x.k==='other',due=dueTxt(x.due),nt=[];
+  return `<p class="hmc">${esc(t(ACC?'nv_count2':'nv_count',{c:ACC?ACC.c:'',d:A.filter(a=>a.dn).length,n:A.length}))}</p><ul class="nvl">${A.map(({x,dn})=>{const l=lessonById(x.l),self=x.k==='other',due=dueTxt(x.due),nt=co?[x.c?t('acc_c',{c:x.c}):t('nf_call')]:[];
     if(!dn){const g=nvProg(x);if(g)nt.push(g);if(x.k!=='other'&&x.tx)nt.push(x.tx)}
     const seal='<i lang="zh-CN" aria-hidden="true">好</i>';
     return `<li class="nv${dn?' dn':''}" data-nv="${esc(x.id)}">${self?`<button class="nvk" type="button" data-tk="${esc(x.id)}" aria-pressed="${dn}" aria-label="${esc(t(dn?'nv_un':'nv_mark')+': '+nvTitle(x))}">${seal}</button>`:`<span class="nvk au" role="img" aria-label="${esc(t(dn?'nv_ok':'nv_wait'))}">${seal}</span>`}
@@ -1793,31 +1944,34 @@ ${l&&!dn?`<a class="nva" href="#lesson-${l.id}-${nvTab[x.k]}">${esc(t('nv_go_'+(
 /* đổi "Bài mới nhất" và hai nút ở đầu trang chủ sang bài lớp đang học */
 function heroSync(){const v=VIEWS.home,lt=latestL(),n=t('lesson_n',{n:lt.n}),w=v&&v.el.querySelector('.when'),A=v?v.el.querySelectorAll('.cta a[data-door]'):[];if(!w||A.length<2)return;
   w.href=A[0].href='#lesson-'+lt.id+'-vocab';w.querySelector('b').textContent=levelById(lt.level).name+' '+n;w.querySelector('.zs').textContent=lt.short;A[0].textContent=t('cta_learn',{b:n});A[1].href=lt.ex?'#lesson-'+lt.id+'-quiz':'#bai-tap'}
+const XTREN=22; /* lửa hạng 1 được bốc lên quá mép trên của bảng bao nhiêu px */
 function xhHTML(){const d=HM.d,wk=weekOf(dayNo(Date.now())),now=d.week===dayIso(wk),top=now?d.top||[]:[],cl=new Set(top.map(p=>akey(splitName(p.name).c))).size>1,who=whoTag();
-  const nm=p=>{const s=splitName(p.name);return `${esc(s.n)}${cl&&s.c?` <small>${esc(s.c)}</small>`:''}${p.me?` <small>(${esc(t('wr_you'))})</small>`:''}`};
   let h=`<p class="hmc">${esc(t('xh_wk',{a:dm(wk),b:dm(wk+6)}))}</p>`;
-  if(top.length)h+=`<div class="xhh" aria-hidden="true"><span class="tem">${t('wds').split(',').map(x=>`<i>${esc(x)}</i>`).join('')}</span></div><ol class="xhl">${top.map((p,i)=>`<li class="xh${p.me?' me':''}"><span class="xr" lang="zh-CN" aria-hidden="true">${'一二三'[i]}</span><span class="xn">${nm(p)}</span>${stamps(p.d||[])}<span class="xp"><b>${p.p}</b> ${esc(t('xh_pt'))}</span></li>`).join('')}</ol>`;
+  if(top.length)h+=`<div class="xhh" aria-hidden="true"><span class="tem">${t('wds').split(',').map(x=>`<i>${esc(x)}</i>`).join('')}</span></div><ol class="xhl" data-tren="${XTREN}">${top.map((p,i)=>{const s=splitName(p.name),x=[cl?s.c:'',p.me?t('wr_you'):''].filter(Boolean).join(', ');return `<li class="xh xh${i+1}${p.me?' me':''}"><span class="xr" lang="zh-CN" aria-hidden="true">${'一二三'[i]}</span><span class="xn"><span class="xf${s.n.length>13?' dai':''}">${esc(s.n)}</span></span><span class="x2">${stamps(p.d||[])}${x?`<small class="xc">${esc(x)}</small>`:''}</span><span class="xp"><b>${p.p}</b> ${esc(t('xh_pt'))}</span></li>`}).join('')}</ol>`;
   else h+=`<p class="hmo">${esc(t(myTasks().length?'xh_empty':'xh_empty0'))}</p>`;
   const mine=now?d.me:null;
-  h+=`<p class="xme">${!who?`<button class="lnk" type="button" data-nm>${esc(t('xh_join'))}</button>`:`${esc(mine?t('xh_me',{r:mine.rank,n:d.n,p:mine.p}):top.length?t('xh_me0'):'')}${ACC?'':` <button class="lnk" type="button" data-nm>${esc(t('xh_ren',{n:ME.n}))}</button>`}`}</p>`;
+  h+=`<p class="xme">${!who?isCo()?'':`<button class="lnk" type="button" data-nm>${esc(t('xh_join'))}</button>`:`${esc(mine?t('xh_me',{r:mine.rank,n:d.n,p:mine.p}):top.length?t('xh_me0'):'')}${ACC?'':` <button class="lnk" type="button" data-nm>${esc(t('xh_ren',{n:ME.n}))}</button>`}`}</p>`;
   h+=`<p class="xhno">${esc(t('xh_how'))}${d.prev&&d.prev[0]&&now?' '+esc(t('xh_prev',{n:splitName(d.prev[0].name).n,p:d.prev[0].p})):''}</p>`;
   return h}
 function drawHome(){const N=$('#hmN'),R=$('#hmR');if(!N)return;const fk=document.activeElement&&N.contains(document.activeElement)&&document.activeElement.dataset.tk;const sec=$('#hmS');sec.hidden=HM.bad==='type';
   if(!HM.d){const w=`<p class="hmo">${HM.bad?`${esc(t('hm_err'))} <button class="lnk" type="button" data-hr>${esc(t('ds_reload'))}</button>`:esc(t('hm_wait'))}</p>`;N.innerHTML=w;R.innerHTML=w;return}
-  N.innerHTML=nvHTML();R.innerHTML=xhHTML();if(NEW1.size&&!N.closest('[hidden]')){NEW1.forEach(id=>animIn(N.querySelector(`[data-nv="${CSS.escape(id)}"] .nvk`),'dau'));NEW1.clear()}$('#hmD').hidden=!HM.d.demo;if(fk){const b=N.querySelector(`[data-tk="${CSS.escape(fk)}"]`);if(b)b.focus({preventScroll:true})}}
+  N.innerHTML=nvHTML();R.innerHTML=xhHTML();LUA.on(R.querySelector('.xhl'));if(NEW1.size&&!N.closest('[hidden]')){NEW1.forEach(id=>animIn(N.querySelector(`[data-nv="${CSS.escape(id)}"] .nvk`),'dau'));NEW1.clear()}$('#hmD').hidden=!HM.d.demo;if(fk){const b=N.querySelector(`[data-tk="${CSS.escape(fk)}"]`);if(b)b.focus({preventScroll:true})}}
 function loadHome(force){nxLoad();if(HM.busy)return HM.busy;if(!force&&Date.now()-HM.at<45000)return Promise.resolve();
-  return HM.busy=srvCall({type:'home',name:whoTag()}).then(j=>{HM.busy=null;if(j&&j.ok&&Array.isArray(j.top)){HM.d=j;HM.at=Date.now();HM.bad='';LS.set('hm',j);if(!j.demo&&nowBy(j.tasks))heroSync();nvAuto()}else HM.bad=j&&j.err==='type'?'type':'net';setAdmin();drawHome()})}
+  const who=whoTag();return HM.busy=srvCall({type:'home',name:who}).then(j=>{HM.busy=null;if(who!==whoTag())return loadHome(true); /* vừa đổi người trong lúc chờ */if(j&&j.ok&&Array.isArray(j.top)){HM.d=j;HM.at=Date.now();HM.bad='';LS.set('hm',j);if(!j.demo&&nowBy(j.tasks))heroSync();nvAuto()}else HM.bad=j&&j.err==='type'?'type':'net';setAdmin();drawHome();if(j&&j.ok&&ACC&&j.acc!==undefined)accFix(j.acc)})}
 const homeExtra=()=>`<section class="sec hm" id="hmS"><div id="hmX"></div><div class="hmg"><div><div class="hmh"><h2 class="h2">${esc(t('nv_h'))}</h2><a class="hma" href="#danh-sach" data-nvm>${esc(t('nv_give'))}</a></div><div id="hmN"></div></div><div><div class="hmh"><h2 class="h2">${esc(t('xh_h'))}</h2></div><div id="hmR"></div></div></div><p class="xhno" id="hmD" hidden>${esc(t('hm_demo'))}</p></section>`;
 document.addEventListener('click',e=>{const k=e.target.closest('[data-tk]');if(k){const id=k.dataset.tk,on=k.getAttribute('aria-pressed')!=='true';TK[id]=on?1:0;LS.set('tk',TK);const li=k.closest('.nv');
     k.setAttribute('aria-pressed',on);li.classList.toggle('dn',on);animIn(k,'dau');if(whoTag()){SENT[on?'add':'delete'](id);srvCall({type:'tick',id,name:whoTag(),on:on?1:0}).then(j=>{if(j&&j.ok)tkHome();else SENT.delete(id)})}setTimeout(()=>{if(!$('#hmN')||$('#hmN').closest('[hidden]'))return;drawHome()},on&&!RM.matches?650:0);
-    if(on&&!whoTag()&&(+LS.get('nmno',0)||0)<2)setTimeout(()=>{if(!$('#lgd').open)openName()},900);return}
+    if(on&&!CAN_LOGIN&&!whoTag()&&(+LS.get('nmno',0)||0)<2)setTimeout(()=>{if(!$('#lgd').open)openName()},900);return}
   if(e.target.closest('[data-nm]')){openName();return}
   if(e.target.closest('[data-hr]')){HM.bad='';drawHome();loadHome(true);return}
   if(e.target.closest('[data-nvm]')){DS.m='nv';LS.set('dsm','nv')}});
 
 /* ---------- Trang Danh sách: giao nhiệm vụ, xem ai học đều ---------- */
-const NVF={k:'quiz',l:'',min:'0',due:'',c:'',tx:''};
-const pplOf=(days,cls)=>{const from=dayNo(Date.now())-days,M=new Map();[...(DS.rows||[]),...(DS.ticks||[])].forEach(r=>{if(r.t&&dayNo(r.t)<from)return;const k=akey(r.name);if(!k||(cls&&akey(splitName(r.name).c).replace(/ /g,'')!==akey(cls).replace(/ /g,'')))return;M.set(k,r.name)});return M};
+const NVF={k:'quiz',l:'',min:'0',due:'',cs:[],tx:''}; /* cs: các lớp được giao, để trống là tất cả */
+/* học sinh của lớp: mọi tài khoản, thêm những bạn chưa đăng ký nhưng mấy ngày gần đây có học */
+const accN=a=>a.n+' ('+a.c+')';
+const pplOf=(days,cls)=>{const from=dayNo(Date.now())-days,c=clsK(cls),M=new Map(),ok=n=>!c||clsK(splitName(n).c)===c;(DS.acc||[]).forEach(a=>{if(ok(accN(a)))M.set(akey(accN(a)),accN(a))});
+  [...(DS.rows||[]),...(DS.ticks||[])].forEach(r=>{if(r.t&&dayNo(r.t)<from)return;const k=akey(r.name);if(k&&!M.has(k)&&ok(r.name))M.set(k,r.name)});return M};
 function delNv(id,box){const x=(DS.tasks||[]).find(y=>y.id===id);if(!x)return;const n=doneOf([x],DS.rows||[],DS.ticks||[]).length;dlg(t(n?'nl_ask1':'nl_ask',{x:nvTitle(x),n}),t('ac_rm'),t('cancel'),async()=>{const j=await dsCall({type:'taskdel',id}).catch(()=>null);if(j&&j.ok){DS.tasks=j.tasks||[];HM.at=0;if(DS.m==='nv')drawNv(box)}else alertBox(t('wr_save_err'))},()=>{})}
 const outBtn=()=>LS.get('adm','')?`<p><button class="lnk" type="button" data-ds="out">${esc(t('ds_out'))}</button></p>`:'';
 
@@ -1829,12 +1983,18 @@ function postResult(meta,res,cb,wr){if(OUT.has(meta.id))return;OUT.add(meta.id);
   if(!u||name.length<2){OUT.delete(meta.id);res.sent='';cb&&cb();return}
   res.sent='sending';cb&&cb();
   const body={type:'result',lesson:meta.id,title:meta.ttl||levelById(meta.level).name+' · Bài '+meta.n+' · '+meta.zh,name,token,correct:res.correct,total:res.total,score:res.score,mins:res.minutes,wr:wr||[]};
-  srvCall(body).then(j=>{OUT.delete(meta.id);res.sent=j&&j.ok?'ok':j&&j.err==='auth'?'auth':'err';cb&&cb();if(res.sent!=='ok')return;return loadHome(true).then(()=>{const m=HM.d&&HM.d.me;if(m){res.rk=[m.p,m.rank];cb&&cb()}})})})}
-const sendStHTML=r=>!r?'':!r.sent?(!whoTag()&&(srvUrl()||isDemo())?`<button class="lnk" type="button" id="sendNm">${esc(t('send_nm'))}</button>`:''):r.sent==='sending'?esc(t('send_ing')):r.sent==='ok'?`<span class="sok">${esc(t('send_ok'))}</span>${r.rk?` <span>${esc(t('send_rank',{p:r.rk[0],r:r.rk[1]}))}</span>`:''}`:`<span class="serr">${esc(t(r.sent==='auth'?'send_auth':'send_err'))}</span> <button class="lnk" type="button" id="sendRe">${esc(t('send_retry'))}</button>`;
+  srvCall(body).then(j=>{OUT.delete(meta.id);res.sent=j&&j.ok?'ok':j&&j.err==='auth'?'auth':'err';if(res.sent==='auth')res.tk=ACC?ACC.k.slice(-8):'';cb&&cb();if(res.sent!=='ok')return;return loadHome(true).then(()=>{const m=HM.d&&HM.d.me;if(m){res.rk=[m.p,m.rank];cb&&cb()}})})})}
+const guiLai=r=>!!(r&&r.sent==='auth'&&ACC&&r.tk!==ACC.k.slice(-8));
+const sendStHTML=r=>!r?'':!r.sent?(!whoTag()&&(srvUrl()||isDemo())?`<button class="lnk" type="button" id="sendNm">${esc(t('send_nm'))}</button>`:''):r.sent==='sending'?esc(t('send_ing')):r.sent==='ok'?`<span class="sok">${esc(t('send_ok'))}</span>${r.rk?` <span>${esc(t('send_rank',{p:r.rk[0],r:r.rk[1]}))}</span>`:''}`:`<span class="serr">${esc(t(r.sent==='auth'?'send_auth':'send_err'))}</span> ${r.sent==='auth'?`<button class="lnk" type="button" data-relog>${esc(t('lg_t'))}</button>`:`<button class="lnk" type="button" id="sendRe">${esc(t('send_retry'))}</button>`}`;
+/* phiên đăng nhập hết giữa chừng: đăng nhập lại ngay tại trang đang mở, bài chưa gửi sẽ tự gửi lại */
+document.addEventListener('click',e=>{if(!e.target.closest('[data-relog]')||!ACC)return;const o=ACC,h=location.hash;forget(o);LGD={n:o.n,c:o.c,w:'',r:0};openLogin(h,0)});
 const DS={rows:null,wr:[],pub:[],f:LS.get('dsf',''),s:LS.get('dss','name'),m:LS.get('dsm','nv'),xk:LS.get('dsx','w'),xs:LS.get('dsxs','p'),xo:0,op:null,nf:0,cl:null};
 function listHTML(){return `<section class="sec"><div class="crumb">${backBtn()}<button class="lnk dsrl" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>
 <div class="ph"><h1>${esc(t('ds_a'))} <span class="it">${esc(t('ds_b'))}</span></h1></div><div id="dsBody" style="margin-top:18px"></div></section>`}
 const keyForm=msg=>`<form class="dskey" id="dsKey"><label for="dsk">${esc(t('ds_key_l'))}</label><div class="cta"><input class="nm2" id="dsk" type="password" autocomplete="current-password" maxlength="80" placeholder="${esc(t('ds_key_ph'))}" required><button class="btn" type="submit">${esc(t('ds_key_btn'))}</button></div>${msg?`<p class="nmh">${esc(msg)}</p>`:''}<p class="mute">${esc(t('ds_key_note'))}</p></form>`;
+const setList=j=>['rows','wr','pub','acc','tasks','ticks','cls'].forEach(k=>{if(k in j||!Array.isArray(DS[k]))DS[k]=Array.isArray(j[k])?j[k]:[]});
+/* sửa lớp hay học sinh xong: lấy lại danh sách rồi vẽ, không xoá trắng màn hình */
+async function reList(box){const j=await dsCall({type:'list'}).catch(()=>null);if(j&&j.ok)setList(j);HM.at=0;drawList(box)}
 async function loadList(el,force){const box=el.querySelector('#dsBody');if(!box)return;await cfgP;
   const u=srvUrl();
   if(!u&&!isDemo()){box.innerHTML=`<p class="mute">${esc(t('ds_need'))}</p>`;return}
@@ -1844,36 +2004,56 @@ async function loadList(el,force){const box=el.querySelector('#dsBody');if(!box)
   box.innerHTML=`<p class="mute">${esc(t('ds_loading'))}</p>`;
   try{const j=await srvCall({type:'list',key});
     if(!j||!j.ok){if(j&&j.err==='key'){LS.set('adm','');setAdmin();box.innerHTML=keyForm(t('ds_bad'));return}throw new Error('x')}
-    DS.rows=Array.isArray(j.rows)?j.rows:[];DS.wr=Array.isArray(j.wr)?j.wr:[];DS.pub=Array.isArray(j.pub)?j.pub:[];DS.acc=Array.isArray(j.acc)?j.acc:[];DS.tasks=Array.isArray(j.tasks)?j.tasks:[];DS.ticks=Array.isArray(j.ticks)?j.ticks:[];setAdmin();drawList(box)}
+    setList(j);setAdmin();drawList(box)}
   catch(e){box.innerHTML=`<p class="mute">${esc(t('ds_err'))}</p><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button>`}}
 /* Tên gửi về Sheet có dạng "Họ tên (Lớp)": tách ra để lọc theo lớp */
 const splitName=s=>{s=String(s||'').trim();const m=s.match(/^(.*\S)\s*\(([^()]+)\)$/);return m?{n:m[1],c:m[2].trim()}:{n:s,c:''}};
-const clsPass=r=>DS.cl==null||nkey(splitName(r.name).c)===DS.cl;
-function clsBar(list){const M=new Map();list.forEach(r=>{const c=splitName(r.name).c;if(!M.has(nkey(c)))M.set(nkey(c),c)});
+const clsPass=r=>DS.cl==null||clsK(splitName(r.name).c)===DS.cl;
+/* các lớp đang có, viết theo đúng danh sách của cô */
+const clsNames=()=>{const M=new Map();[...(DS.cls||[]),...(DS.acc||[])].forEach(x=>{const k=clsK(x.c);if(k&&!M.has(k))M.set(k,x.c)});return M};
+function clsBar(list,more){const N=clsNames(),M=new Map();list.map(r=>splitName(r.name).c).concat(more||[]).forEach(c=>{const k=clsK(c);if(!M.has(k))M.set(k,N.get(k)||c)});
   if(DS.cl!=null&&!M.has(DS.cl))DS.cl=null;if(M.size<2)return '';
   const it=[...M.entries()].sort((a,b)=>(a[0]===''?1:0)-(b[0]===''?1:0)||a[1].localeCompare(b[1],'vi',{numeric:true}));
   return `<div class="dsort" id="dsCls" style="flex-wrap:wrap;margin-top:8px">${esc(t('ds_c_cls'))}: <button type="button" data-cl="*"${DS.cl==null?' class="on"':''}>${esc(t('all'))}</button>${it.map(([k,c])=>`<button type="button" data-cl="${esc(k)}"${DS.cl===k?' class="on"':''}>${esc(c||t('ds_no_cls'))}</button>`).join('')}</div>`}
 const nkey=s=>String(s||'').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');
 const sc10=x=>{const v=Math.round((+x||0)*10)/10;return String(v)};
 const when=s=>{const d=new Date(s);if(isNaN(d))return '';const p=n=>String(n).padStart(2,'0');return (LANG==='en'?MONS[d.getMonth()].slice(0,3)+' '+d.getDate()+', ':p(d.getDate())+'/'+p(d.getMonth()+1)+' ')+p(d.getHours())+':'+p(d.getMinutes())};
-function drawAcc(box,msg,txt){const L=(DS.acc||[]).map(a=>Object.assign({name:a.n+' ('+a.c+')'},a)),cbar=clsBar(L),A=L.filter(clsPass).sort((a,b)=>a.c.localeCompare(b.c,'vi',{numeric:true})||a.n.localeCompare(b.n,'vi'));
-  box.innerHTML=modeBar()+`<form class="acform" id="acF"><label for="acT">${esc(t('ac_add'))}</label><p class="mute">${esc(t('ac_h'))}</p><textarea id="acT" spellcheck="false" autocomplete="off" placeholder="${esc(t('ac_ph'))}">${esc(txt||'')}</textarea><div class="row"><button class="btn" type="submit">${esc(t('ac_btn'))}</button><span id="acM2" role="status">${esc(msg||'')}</span></div></form>`+cbar+`<div class="dstool"><span class="sum">${esc(t('ac_sum',{n:A.length}))}</span><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>`+
-  (A.length?`<div class="dstw"><table class="dst"><thead><tr><th class="i">#</th><th>${esc(t('ds_c_name'))}</th><th>${esc(t('ds_c_cls'))}</th><th class="b">${esc(t('ac_reg'))}</th><th class="b">${esc(t('ac_last'))}</th><th></th></tr></thead><tbody>${A.map((a,i)=>`<tr><td class="i">${i+1}</td><td class="n">${esc(a.n)}</td><td>${esc(a.c)}</td><td class="b">${esc(when(a.t))}</td><td class="b">${esc(when(a.last)||'–')}</td><td><div class="acts"><button class="lnk" type="button" data-ap="${esc(a.u)}">${esc(t('ac_pw'))}</button><button class="lnk" type="button" data-ad="${esc(a.u)}">${esc(t('ac_rm'))}</button></div></td></tr>`).join('')}</tbody></table></div>`:`<p class="mute" style="margin-top:12px">${esc(t('ac_none'))}</p>`)+`<p><button class="lnk" type="button" data-ds="out">${esc(t('ds_out'))}</button></p>`}
-/* Đọc danh sách dán vào: mỗi dòng "Họ tên, Lớp, Mật khẩu" hoặc 3 cột chép từ Google Sheet */
-async function saveAccs(box){const T=$('#acT').value,M=$('#acM2'),bt=$('#acF .btn');if(bt.disabled)return;const ok=[],bad=[];
-  T.split(/\r?\n/).forEach((l,i)=>{if(!l.trim())return;const p=l.includes('\t')?l.split('\t'):l.split(/[,;，]/),n=tidyName(cleanTxt(p[0])),c=tidyCls(p[1]),w=p.slice(2).join(l.includes('\t')?'\t':',').trim();if(n.length<2||!c||w.length<4)bad.push([i+1,l]);else ok.push({n,c,w})});
-  const say=(a,c)=>[(a||c)?t('ac_ok',{a,c}):'',bad.length?t('ac_bad',{l:bad.map(b=>b[0]).join(', ')}):''].filter(Boolean).join(' ');
-  if(!ok.length){M.textContent=bad.length?say(0,0):t('ac_ph');return}
-  bt.disabled=true;M.textContent=t('wr_saving');let a=0,c=0;
-  try{for(let i=0;i<ok.length;i+=50){const list=[];for(const x of ok.slice(i,i+50))list.push({name:x.n,cls:x.c,pw:await pwHash(x.w,uidOf(x))});
-      const j=await dsCall({type:'accounts',list});if(!j||!j.ok)throw 0;a+=j.added;c+=j.changed}
-    const j=await dsCall({type:'list'});if(j&&j.ok)DS.acc=j.acc||[];if(DS.m==='acc')drawAcc(box,say(a,c),bad.map(b=>b[1]).join('\n'))}
-  catch(e){bt.disabled=false;M.textContent=t('wr_save_err')}}
-function delAcc(u,box){const a=(DS.acc||[]).find(x=>x.u===u);if(!a)return;
-  dlg(t('ac_ask',{n:a.n+' ('+a.c+')'}),t('ac_rm'),t('cancel'),async()=>{let j=null;try{j=await dsCall({type:'delacc',u})}catch(e){}if(j&&j.ok){DS.acc=DS.acc.filter(x=>x.u!==u);if(DS.m==='acc')drawAcc(box)}else alertBox(t('wr_save_err'))},()=>{})}
-/* ---------- Trang Danh sách của cô: 3 mục Nhiệm vụ, Bảng xếp hạng, Ôn tập ----------
-   DS.m: mục đang mở (nv, xh, on). DS.f: bài hoặc đề đang xem. DS.op: bạn đang mở bài viết để chấm */
-const dsMode=()=>{const m={dd:'xh',mc:'on',wr:'on'}[DS.m]||DS.m;return m==='xh'||m==='on'||(m==='acc'&&CAN_LOGIN)?m:'nv'};
+/* ----- Lớp học: mỗi lớp một hàng, bấm vào thì học sinh của lớp hiện ngay bên dưới ----- */
+function lopOf(){const M=new Map();(DS.cls||[]).forEach(x=>M.set(clsK(x.c),{k:clsK(x.c),c:x.c,A:[]}));(DS.acc||[]).forEach(a=>{const k=clsK(a.c);if(!M.has(k))M.set(k,{k,c:a.c,A:[]});M.get(k).A.push(a)});
+  return [...M.values()].sort((a,b)=>a.c.localeCompare(b.c,'vi',{numeric:true}))}
+const nvCon=()=>{const td=dayNo(Date.now());return (DS.tasks||[]).filter(x=>x.due?isoDay(x.due)>=td:liveT(x,td))}; /* nhiệm vụ còn hạn */
+const goc=()=>isDemo()?'https://gatebygate.github.io/-/':location.origin+location.pathname;
+function drawLop(box,msg){const L=lopOf(),T=nvCon(),D={},LA=new Map(),n=L.reduce((a,x)=>a+x.A.length,0),add=DS.ln||!L.length,co0=new Set(L.map(x=>x.k)),goi=add?[...new Map([...(DS.rows||[]),...(DS.ticks||[])].map(r=>splitName(r.name).c).filter(c=>c&&!co0.has(clsK(c))).map(c=>[clsK(c),c.toLocaleUpperCase('vi')])).values()].sort().slice(0,8):[];
+  if(L.length===1&&DS.lo===undefined)DS.lo=L[0].k;
+  doneOf(T,DS.rows||[],DS.ticks||[]).forEach(d=>{D[d.k]=(D[d.k]||0)+1});[...(DS.rows||[]),...(DS.ticks||[])].forEach(r=>{const k=akey(r.name),x=+new Date(r.t);if(x>(LA.get(k)||0))LA.set(k,x)});
+  const hang=x=>{const op=DS.lo===x.k,C=T.filter(y=>!y.c||clsK(y.c)===x.k),A=x.A.slice().sort((a,b)=>a.n.localeCompare(b.n,'vi')),co=new Set(A.map(a=>akey(accN(a)))),la=op?[...pplOf(60,x.c)].filter(([k])=>!co.has(k)).map(p=>first(p[1])):[];
+    return `<section class="lp${op?' op':''}"><h3><button type="button" data-lo="${esc(x.k)}" aria-expanded="${op}"><b>${esc(x.c)}</b><span>${esc(t('lp_n',{n:A.length}))}</span><span>${esc(t('lp_t',{n:C.length}))}</span><i aria-hidden="true">▾</i></button></h3>${op?`<div class="lpb"><div class="lpa"><button class="btn c-vao" type="button" data-lg="${esc(x.c)}">${esc(t('lp_give'))}</button><button class="btn ghost" type="button" data-lc="${esc(x.c)}">${esc(t('lp_link'))}</button><span><button class="lnk" type="button" data-la="${esc(x.c)}">${esc(t('lp_add'))}</button><button class="lnk" type="button" data-lr="${esc(x.c)}">${esc(t('lp_ren'))}</button><button class="lnk" type="button" data-ld="${esc(x.c)}">${esc(t('lp_del'))}</button></span></div><div class="lpm" id="lpM" role="status">${msg?`<p class="ok">${esc(msg)}</p>`:''}</div>
+${A.length?`<div class="dstw"><table class="dst lpt"><thead><tr><th class="i">#</th><th>${esc(t('ds_c_name'))}</th><th class="k">${esc(t('lp_c_nv'))}</th><th>${esc(t('lp_c_at'))}</th><th></th></tr></thead><tbody>${A.map((a,i)=>{const k=akey(accN(a)),at=Math.max(LA.get(k)||0,+new Date(a.last)||0);return `<tr><td class="i">${i+1}</td><td class="n">${esc(a.n)}</td><td class="k">${C.length?`<b>${D[k]||0}/${C.length}</b>`:'–'}</td><td>${esc(at?cmDay(at):t('lp_never'))}</td><td><button class="lnk" type="button" data-le="${esc(a.u)}">${esc(t('lp_ed'))}</button></td></tr>`}).join('')}</tbody></table></div>`:`<p class="lp0">${esc(t('lp_e0'))}</p>`}${la.length?`<p class="onm">${esc(t('lp_no',{x:la.join(', ')}))}</p>`:''}</div>`:''}</section>`};
+  box.innerHTML=`${modeBar()}${L.length?`<div class="dstool nvh"><span class="sum">${esc(t('lp_sum',{c:L.length,n}))}</span>${add?'':`<button class="btn ghost" type="button" data-ln="1">${esc(t('lp_new'))}</button>`}</div>`:`<p class="lp0">${esc(t('lp_none'))}</p>`}${add?`<form class="lpf" id="lpF"><label for="lpN">${esc(t('lp_new_l'))}</label><div class="row"><input class="in" id="lpN" type="text" maxlength="16" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${esc(t('lg_cp'))}"><button class="btn" type="submit">${esc(t('lp_new_ok'))}</button>${L.length?`<button class="btn ghost" type="button" data-ln="0">${esc(t('cancel'))}</button>`:''}</div>${L.length?`<p class="mute">${esc(t('lp_new_h'))}</p>`:''}${goi.length?`<p class="mute">${esc(t('lp_goi'))}</p><div class="chs">${goi.map(c=>`<button type="button" data-lq="${esc(c)}">${esc(c)}</button>`).join('')}</div>`:''}<p class="nmh" id="lpE" role="alert" hidden></p></form>`:''}${L.length?`<div class="lps">${L.map(hang).join('')}</div>`:''}${outBtn()}`}
+const lopErr=j=>t({dup:'lp_dup',cls:'lg_e2',type:'nf_old'}[j&&j.err]||'wr_save_err');
+async function lopAdd(box){const i=$('#lpN'),e=$('#lpE'),b=$('#lpF .btn'),c=tidyCls(i.value);if(b.disabled)return;if(!clsK(c)){e.textContent=t('lg_e2');e.hidden=false;i.focus();return}
+  b.disabled=true;const j=await dsCall({type:'classadd',c}).catch(()=>null);if(j&&j.ok){setList(j);DS.ln=0;DS.lo=clsK(c);HM.at=0;if(dsMode()==='lop')drawLop(box,t('lp_made',{c}))}else{b.disabled=false;e.textContent=lopErr(j);e.hidden=false}}
+async function lopLink(c){const u=goc()+'#dang-ky-'+encodeURIComponent(clsK(c)),ok=await copyTx(u),M=$('#lpM');if(M)M.innerHTML=`<p class="${ok?'ok':''}">${esc(t(ok?'lp_link_ok':'lp_link_no',{c}))}</p><p class="lpu">${esc(u)}</p>`}
+function lopRen(c,box){formBox(t('lp_ren'),[{k:'c',l:t('lg_c'),v:c,m:16}],t('lp_save'),async v=>{const to=tidyCls(v.c);if(!clsK(to))return ['c',t('lg_e2')];if(to===c)return;
+    const j=await dsCall({type:'classren',c,to}).catch(()=>null);if(!j||!j.ok)return ['c',lopErr(j)];if(DS.lo===clsK(c))DS.lo=clsK(to);if(DS.cl===clsK(c))DS.cl=clsK(to);NVF.cs=NVF.cs.map(x=>x===c?to:x);await reList(box)})}
+function lopDel(c,box){const k=clsK(c),n=(DS.acc||[]).filter(a=>clsK(a.c)===k).length,x=(DS.tasks||[]).filter(y=>y.c&&clsK(y.c)===k).length;
+  dlg(t('lp_del_q',{c}),t('lp_del'),t('cancel'),async()=>{const j=await dsCall({type:'classdel',c}).catch(()=>null);if(!j||!j.ok){alertBox(lopErr(j));return}setList(j);if(DS.lo===k)DS.lo='';if(DS.cl===k)DS.cl=null;NVF.cs=NVF.cs.filter(y=>clsK(y)!==k);HM.at=0;if(dsMode()==='lop')drawLop(box)},()=>{},{sub:n||x?t('lp_del_s',{n,t:x}):''})}
+/* sửa một học sinh (có a) hoặc thêm học sinh vào lớp c */
+function hsBox(box,a,c){const L=[...clsNames().values()];
+  formBox(a?t('lp_ed_t'):t('lp_ad_t',{c}),[{k:'n',l:t('lg_n'),v:a?a.n:''},...(a?[{k:'c',l:t('lg_c'),v:a.c,o:L}]:[]),{k:'w',l:t(a?'lp_pw':'lg_pw'),v:'',p:t(a?'lp_pw_ph':'lg_np'),m:64}],t(a?'lp_save':'lp_add'),async v=>{
+    const n=tidyName(cleanTxt(v.n)),cl=a?v.c:c,w=v.w.trim();if(n.length<2)return ['n',t('lg_e1')];if(w?w.length<4:!a)return ['w',t(w?'lg_e4':'lg_e3')];const u=uidOf({n,c:cl});
+    if(!a&&(DS.acc||[]).some(x=>x.u===u))return ['n',t('lp_dup2')];const pw=w?await pwHash(w,u):'';
+    const j=await dsCall(a?{type:'accedit',u:a.u,name:n,cls:cl,pw}:{type:'accounts',list:[{name:n,cls:cl,pw}]}).catch(()=>null);if(!j||!j.ok)return ['n',t(j&&j.err==='dup'?'lp_dup2':j&&j.err==='type'?'nf_old':'wr_save_err')];
+    if(a)DS.lo=clsK(cl);await reList(box)},a?{sub:t('lp_mv'),alt:t('lp_rm'),onAlt:()=>dlg(t('ac_ask',{n:accN(a)}),t('ac_rm'),t('cancel'),async()=>{const j=await dsCall({type:'delacc',u:a.u}).catch(()=>null);if(j&&j.ok){DS.acc=DS.acc.filter(x=>x.u!==a.u);if(dsMode()==='lop')drawLop(box)}else alertBox(t('wr_save_err'))},()=>{})}:null)}
+/* Ô nhỏ có vài dòng nhập. F: [{k: tên dòng, l: nhãn, v: giá trị, o: danh sách để chọn, p: chữ mờ, m: dài nhất}]. ok(v) trả về [dòng sai, lời báo] nếu có lỗi */
+function formBox(ttl,F,btn,ok,x){const D=$('#lgd');x=x||{};
+  D.innerHTML=`<div class="lgh"><b id="lgtt">${esc(ttl)}</b><button type="button" id="lgx" aria-label="${esc(t('close'))}">✕</button></div><form class="lgf" id="fbx" novalidate>${F.map(f=>`<label for="f_${f.k}">${esc(f.l)}</label>${f.o?`<select class="in" id="f_${f.k}">${f.o.map(o=>`<option value="${esc(o)}"${clsK(o)===clsK(f.v)?' selected':''}>${esc(o)}</option>`).join('')}</select>`:`<input class="in" id="f_${f.k}" type="text" autocomplete="off" spellcheck="false" maxlength="${f.m||40}" value="${esc(f.v)}" placeholder="${esc(f.p||'')}">`}`).join('')}<p class="nmh" id="lge" role="alert" hidden></p><button class="btn" type="submit">${esc(btn)}</button>${x.sub?`<p class="hint">${esc(x.sub)}</p>`:''}${x.alt?`<button class="lnk" type="button" id="fbA">${esc(x.alt)}</button>`:''}</form>`;
+  const f=$('#fbx'),e=$('#lge'),b=f.querySelector('[type=submit]');lgDong(D);f.oninput=()=>{e.hidden=true};if(x.alt)$('#fbA').onclick=()=>{D.close();x.onAlt()};
+  f.onsubmit=async ev=>{ev.preventDefault();if(b.disabled)return;b.disabled=true;const v={};F.forEach(y=>{v[y.k]=$('#f_'+y.k).value});const er=await ok(v);if(!f.isConnected)return;b.disabled=false;if(!er){D.close();return}e.textContent=er[1];e.hidden=false;const i=$('#f_'+er[0]);if(i)i.focus()};
+  if(!D.open)D.showModal();$('#f_'+F[0].k).focus()}
+/* ---------- Trang Danh sách của cô: 4 mục Nhiệm vụ, Bảng xếp hạng, Ôn tập, Lớp học ----------
+   DS.m: mục đang mở (nv, xh, on, lop). DS.lo: lớp đang mở. DS.f: bài hoặc đề đang xem. DS.op: bạn đang mở bài viết để chấm */
+const dsMode=()=>{const m={dd:'xh',mc:'on',wr:'on'}[DS.m]||DS.m;return m==='xh'||m==='on'||(m==='lop'&&CAN_LOGIN)?m:'nv'};
 const okF=f=>lessonById(f)||examById(f),isCm=f=>/^(thi|np)-/.test(f),wrBase=l=>String(l||'').replace(/^np-/,'');
 const fmtS=x=>x==null||x===''?'':(LANG==='en'?String(x):String(x).replace('.',','));
 const s1=x=>fmtS(sc10(x)),first=n=>splitName(n).n;
@@ -1887,8 +2067,8 @@ const waitOf=(G,f)=>{let n=0;(f?[G.get(f)||new Map()]:[...G.values()]).forEach(B
 const waitXl=(G,v)=>{let n=0;G.forEach((B,f)=>{if(/^thi-/.test(f)&&okF(f).level===v)n+=waitOf(G,f)});return n};
 const waitLv=(G,v)=>{let n=0;lvEx(v).forEach(l=>{if(G.has(l.id))n+=waitOf(G,l.id)});return n};
 const badge=n=>n?`<small class="cho" title="${esc(t('on_wait',{n}))}" aria-label="${esc(t('on_wait',{n}))}">${n}</small>`:'';
-const modeBar=G=>{const m=dsMode();return `<div class="dsh"><div class="filters dsmode">${['nv','xh','on',...(CAN_LOGIN?['acc']:[])].map(k=>`<button type="button" data-m="${k}" aria-pressed="${k===m}"${k===m?' class="on"':''}>${esc(t('ds_m_'+k))}<span data-bd="${k}">${k==='on'?badge(waitOf(G||wrGroup())):''}</span></button>`).join('')}</div><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>`};
-function drawList(box){const m=dsMode();DS.m=m;if(m==='nv')drawNv(box);else if(m==='xh')drawXh(box);else if(m==='acc')drawAcc(box);else drawOn(box)}
+const modeBar=G=>{const m=dsMode();return `<div class="dsh"><div class="filters dsmode">${['nv','xh','on',...(CAN_LOGIN?['lop']:[])].map(k=>`<button type="button" data-m="${k}" aria-pressed="${k===m}"${k===m?' class="on"':''}>${k==='xh'?`<span class="dai1">${esc(t('ds_m_xh'))}</span><span class="gon1">${esc(t('ds_x_xh'))}</span>`:esc(t('ds_m_'+k))}<span data-bd="${k}">${k==='on'?badge(waitOf(G||wrGroup())):''}</span></button>`).join('')}</div><button class="btn ghost" type="button" data-ds="reload">${esc(t('ds_reload'))}</button></div>`};
+function drawList(box){const m=dsMode();DS.m=m;if(m==='nv')drawNv(box);else if(m==='xh')drawXh(box);else if(m==='lop')drawLop(box);else drawOn(box)}
 
 /* ----- Ôn tập: điểm từng bạn, bấm nút ở cuối hàng để chấm bài viết ngay bên dưới ----- */
 function drawOn(box){const f=okF(DS.f)?DS.f:latestL().id,x=examById(f),l=lessonById(f),inL=(DS.rows||[]).filter(r=>r.lesson===f),cbar=clsBar([...inL,...(DS.wr||[]).filter(r=>wrBase(r.lesson)===f)]),G=wrGroup(),W=G.get(f)||new Map(),P=new Map();
@@ -1898,7 +2078,7 @@ function drawOn(box){const f=okF(DS.f)?DS.f:latestL().id,x=examById(f),l=lessonB
     const sn=splitName(nice?nice.name:p.name);return {k:p.k,name:sn.n,cls:sn.c,last,best:p.list.reduce((a,b)=>!a||+b.s>+a.s?b:a,null),n:p.list.length,w:W.get(p.k)}});
   const by={name:(a,b)=>a.name.localeCompare(b.name,'vi'),recent:(a,b)=>String((b.last||{}).t||(b.w||{}).t||'').localeCompare(String((a.last||{}).t||(a.w||{}).t||'')),score:(a,b)=>(b.best?+b.best.s:-1)-(a.best?+a.best.s:-1)||a.name.localeCompare(b.name,'vi')},so=by[DS.s]?DS.s:'name';L.sort(by[so]);
   if(DS.op&&!(L.find(p=>p.k===DS.op)||{}).w)DS.op=null;
-  const sub=L.filter(p=>p.last),avg=sub.length?sub.reduce((a,p)=>a+(+p.last.s||0),0)/sub.length:0,hasC=L.some(p=>p.cls),miss=l?[...pplOf(60)].filter(([k,n])=>!P.has(k)&&clsPass({name:n})).map(p=>first(p[1])):[];
+  const sub=L.filter(p=>p.last),avg=sub.length?sub.reduce((a,p)=>a+(+p.last.s||0),0)/sub.length:0,hasC=L.some(p=>p.cls),CS=new Set([...P.values()].map(p=>clsK(splitName(p.name).c))),miss=l?[...pplOf(60)].filter(([k,n])=>!P.has(k)&&clsPass({name:n})&&(DS.cl!=null||CS.has(clsK(splitName(n).c)))).map(p=>first(p[1])):[];
   DS.hw=[...W.values()].some(p=>p.Q.length); // bài không có phần viết câu thì cột Bài viết để dấu –
   const chip=(id,tx)=>`<button type="button" data-f="${id}" aria-pressed="${id===f}"${id===f?' class="on"':''}>${esc(tx)}<span data-bd="${id}">${badge(waitOf(G,id))}</span></button>`;
   /* Thi thử: chỉ hiện các cấp độ, bấm cấp nào thì đề của cấp đó mới hiện ra ngay bên dưới, bấm lại thì gập vào */
@@ -1944,12 +2124,12 @@ const hmin=m=>{m=Math.round(m);const h=Math.floor(m/60);return h?m%60?t('hm_hm',
 const XKS=['d','w','m','a','c'],xkNow=()=>XKS.includes(DS.xk)?DS.xk:'w';
 function drawXh(box){const td=dayNo(Date.now()),k=xkNow(),R=xhRange(),mov=k==='d'||k==='w'||k==='m';
   box.innerHTML=`${modeBar()}<div class="xkb"><div class="xks" role="group" aria-label="${esc(t('xk_lab'))}">${XKS.map(x=>`<button type="button" data-xk="${x}" aria-pressed="${k===x}"${k===x?' class="on"':''}>${esc(t('xk_'+x))}</button>`).join('')}</div>
-${k==='c'?`<form class="xkc" id="xkC"><label>${esc(t('xk_from'))}<input type="date" name="a" min="2020-01-01" max="${dayIso(td)}" value="${dayIso(R.a)}"></label><label>${esc(t('xk_to'))}<input type="date" name="b" min="2020-01-01" max="${dayIso(td)}" value="${dayIso(R.b)}"></label></form>`:`<div class="xkm">${mov?`<button type="button" class="sxb" data-xo="1" aria-label="${esc(t('xk_prev'))}">←</button>`:''}<b>${esc(R.x)}</b>${mov?`<button type="button" class="sxb" data-xo="-1" aria-label="${esc(t('xk_next'))}"${DS.xo?'':' disabled'}>→</button>`:''}</div>`}</div><div id="xhT">${xhTable(R)}</div>${outBtn()}`}
+${k==='c'?`<form class="xkc" id="xkC"><label>${esc(t('xk_from'))}<input type="date" name="a" min="2020-01-01" max="${dayIso(td)}" value="${dayIso(R.a)}"></label><label>${esc(t('xk_to'))}<input type="date" name="b" min="2020-01-01" max="${dayIso(td)}" value="${dayIso(R.b)}"></label></form>`:`<div class="xkm">${mov?`<button type="button" class="sxb" data-xo="1" aria-label="${esc(t('xk_prev'))}">←</button>`:''}<b>${esc(R.x)}</b>${mov?`<button type="button" class="sxb" data-xo="-1" aria-label="${esc(t('xk_next'))}"${DS.xo?'':' disabled'}>→</button>`:''}</div>`}</div><div id="xhT">${xhTable(R)}</div>${outBtn()}`;LUA.on(box.querySelector('#xhT'),.62)}
 function xhTable(R){const td=dayNo(Date.now()),all=DS.rows||[],tk=DS.ticks||[],cbar=clsBar([...all,...tk]),K=DS.xs==='d'||DS.xs==='m'?DS.xs:'p',B=rankOf(all.filter(clsPass),doneOf(DS.tasks||[],all,tk).filter(clsPass),R.a,R.b).sort(xhSort(K)),has=new Set(B.map(p=>p.k)),idle=[...pplOf(60)].filter(([k,n])=>!has.has(k)&&clsPass({name:n})).map(p=>first(p[1])),hasC=B.some(p=>splitName(p.name).c);
   const n=R.b-R.a+1,wk=xkNow()==='w',strip=n>1&&n<=31,nd=Math.max(1,Math.min(R.b,td)-R.a+1);
   const days=p=>wk?stamps(Array.from({length:7},(_,i)=>p.D.has(R.a+i)?1:0)):strip?`<span class="dsd" role="img" aria-label="${esc(t('hm_days',{n:p.d}))}">${Array.from({length:n},(_,i)=>`<i${p.D.has(R.a+i)?' class="on"':R.a+i>td?' class="ch"':''}></i>`).join('')}</span>`:'';
   return `${cbar}${B.length?`<div class="dstool"><span class="sum">${esc(t('dd_sum',{a:B.length,n:B.length+idle.length}))}</span><span class="dsort">${esc(t('ds_sort'))}: ${['p','d','m'].map(k=>`<button type="button" data-xs="${k}"${K===k?' class="on"':''}>${esc(t('xr_'+k))}</button>`).join('')}</span></div>
-${B.some(p=>p.p)?'':`<p class="xhn0">${esc(t((DS.tasks||[]).length?'xh_no1':'xh_no2'))}</p>`}<div class="dstw"><table class="dst xhb${K==='m'||n===1?' xhtm':''}"><thead><tr><th class="r">${esc(t('xc_r'))}</th><th>${esc(t('ds_c_name'))}</th>${wk||strip?`<th class="g">${wk?`<span class="tem">${t('wds').split(',').map(x=>`<i>${esc(x)}</i>`).join('')}</span>`:`<span class="dax"><i>${esc(dm(R.a))}</i><i>${esc(dm(R.b))}</i></span>`}</th>`:''}${n>1?`<th class="k nd">${esc(t('xc_d'))}</th>`:''}<th class="k b xsn">${esc(t('xc_n'))}</th><th class="k b tgi">${esc(t('xc_m'))}</th><th class="k p">${esc(t('xc_p'))}</th></tr></thead><tbody>${B.map((p,i)=>`<tr${i<3&&(K!=='p'||p.p)?` class="t${i+1}"`:''}><td class="r">${K==='p'&&!p.p?'–':i+1}</td><td class="n">${esc(first(p.name))}${hasC?`<small>${esc(splitName(p.name).c||t('ds_no_cls'))}</small>`:''}</td>${wk||strip?`<td class="g">${days(p)}</td>`:''}${n>1?`<td class="k nd">${p.d}/${nd}</td>`:''}<td class="k b xsn">${p.n}</td><td class="k b tgi">${esc(hmin(p.m))}</td><td class="k p"><b>${p.p}</b></td></tr>`).join('')}</tbody></table></div>`:`<p class="mute" style="margin:18px 0 0">${esc(t('xh_none'))}</p>`}
+${B.some(p=>p.p)?'':`<p class="xhn0">${esc(t((DS.tasks||[]).length?'xh_no1':'xh_no2'))}</p>`}<div class="dstw"><table class="dst xhb${K==='m'||n===1?' xhtm':''}"><thead><tr><th class="r">${esc(t('xc_r'))}</th><th>${esc(t('ds_c_name'))}</th>${wk||strip?`<th class="g">${wk?`<span class="tem">${t('wds').split(',').map(x=>`<i>${esc(x)}</i>`).join('')}</span>`:`<span class="dax"><i>${esc(dm(R.a))}</i><i>${esc(dm(R.b))}</i></span>`}</th>`:''}${n>1?`<th class="k nd">${esc(t('xc_d'))}</th>`:''}<th class="k b xsn">${esc(t('xc_n'))}</th><th class="k b tgi">${esc(t('xc_m'))}</th><th class="k p">${esc(t('xc_p'))}</th></tr></thead><tbody>${B.map((p,i)=>`<tr${i<3&&(K!=='p'||p.p)?` class="t${i+1}"`:''}><td class="r">${K==='p'&&!p.p?'–':i+1}</td><td class="n">${i<3&&K==='p'&&p.p?`<span class="xf">${esc(first(p.name))}</span>`:esc(first(p.name))}${hasC?`<small>${esc(splitName(p.name).c||t('ds_no_cls'))}</small>`:''}</td>${wk||strip?`<td class="g">${days(p)}</td>`:''}${n>1?`<td class="k nd">${p.d}/${nd}</td>`:''}<td class="k b xsn">${p.n}</td><td class="k b tgi">${esc(hmin(p.m))}</td><td class="k p"><b>${p.p}</b></td></tr>`).join('')}</tbody></table></div>`:`<p class="mute" style="margin:18px 0 0">${esc(t('xh_none'))}</p>`}
 ${idle.length?`<p class="onm">${esc(t('xh_idle',{n:idle.length,x:idle.join(', ')}))}</p>`:''}<p class="mute xhn">${esc(t('xh_how2'))}</p>`}
 
 async function dsCall(payload){const j=await srvCall(Object.assign({key:LS.get('adm','')},payload));if(j&&j.err==='net')throw 0;return j}
@@ -1968,35 +2148,36 @@ async function pubWr(el,on){const f=okF(DS.f)?DS.f:latestL().id,box=el.querySele
 /* bài nào giao được loại nhiệm vụ nào */
 const nvCan=(k,l)=>k==='quiz'||k==='wrong'?!!l.ex:k==='text'?!!l.texts:k==='gram'?!!l.grammar:true;
 const nvOpts=(k,cur)=>LEVELS.slice().reverse().flatMap(unitsOf).map(v=>{const A=lvLessons(v.id).filter(l=>nvCan(k,l));if(!A[0]?.sgk)A.reverse();return A.length?`<optgroup label="${v.name}">${A.map(l=>`<option value="${l.id}"${l.id===cur?' selected':''}>${esc(lname(l)+' '+l.zh)}</option>`).join('')}</optgroup>`:''}).join('');
-function drawNv(box,msg){if(!lessonById(NVF.l))NVF.l=latestL().id;const cls=[...new Set((DS.rows||[]).map(r=>splitName(r.name).c).filter(Boolean))].sort(),td=dayNo(Date.now()),op=(v,x,s)=>`<option value="${esc(v)}"${String(s)===String(v)?' selected':''}>${esc(x)}</option>`,T=(DS.tasks||[]).slice().sort((a,b)=>String(b.t).localeCompare(String(a.t))),late=x=>x.due?isoDay(x.due)<td:!liveT(x,td),DN={},A=T.filter(x=>!late(x)),Z=T.filter(late),open=DS.nf||!T.length;
-  const form=`<form class="nvf" id="nvF"><h3>${esc(t('nf_h'))}</h3><div class="g">
+function drawNv(box,msg){if(!lessonById(NVF.l))NVF.l=latestL().id;const cls=lopOf().map(x=>x.c),cbar=clsBar([],[...cls,...(DS.tasks||[]).map(x=>x.c).filter(Boolean)]),td=dayNo(Date.now()),op=(v,x,s)=>`<option value="${esc(v)}"${String(s)===String(v)?' selected':''}>${esc(x)}</option>`,T=(DS.tasks||[]).filter(x=>DS.cl==null||!x.c||clsK(x.c)===DS.cl).sort((a,b)=>String(b.t).localeCompare(String(a.t))),late=x=>x.due?isoDay(x.due)<td:!liveT(x,td),DN={},A=T.filter(x=>!late(x)),Z=T.filter(late),open=DS.nf||!(DS.tasks||[]).length;NVF.cs=NVF.cs.filter(c=>cls.includes(c));
+  const form=`<form class="nvf" id="nvF"><h3>${esc(t('nf_h'))}</h3><div class="nvc" role="group" aria-labelledby="nvCl"><b id="nvCl">${esc(t('nf_c'))}</b><div class="chs">${['',...cls].map(c=>`<button type="button" data-nc="${esc(c)}">${esc(c||t('nf_all'))}</button>`).join('')}</div>${cls.length?'':`<p class="mute">${esc(t('nf_c0'))}</p>`}</div><div class="g">
 <label>${esc(t('nf_k'))}<select name="k">${['quiz','vocab',...(LESSONS.some(l=>l.texts)?['text']:[]),'gram','wrong','other'].map(k=>op(k,t('nk_'+k),NVF.k)).join('')}</select></label>
 <label data-if="l">${esc(t('nf_l'))}<select name="l">${nvOpts(NVF.k,NVF.l)}</select></label>
 <label data-if="min">${esc(t('nf_min'))}<select name="min">${op(0,t('nf_min0'),NVF.min)}${[5,6,7,8,9,10].map(n=>op(n,t('nf_minn',{n}),NVF.min)).join('')}</select></label>
 <label>${esc(t('nf_due'))}<input name="due" type="date" min="${dayIso(td)}" value="${esc(NVF.due)}"></label>
-<label>${esc(t('nf_c'))}<input name="c" type="text" maxlength="16" list="nvC" autocomplete="off" placeholder="${esc(t('nf_call'))}" value="${esc(NVF.c)}"></label><datalist id="nvC">${cls.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>
 <label class="w"><span id="nvTl"></span><input name="tx" type="text" maxlength="160" autocomplete="off" value="${esc(NVF.tx)}"></label></div>
-<div class="row"><button class="btn c-vao" type="submit">${esc(t('nf_ok'))}</button>${T.length?`<button class="btn ghost" type="button" data-nf="0">${esc(t('cancel'))}</button>`:''}<span class="mute" id="nvH"></span><span id="nvM" role="status"></span></div></form>`;
-  doneOf(T,DS.rows||[],DS.ticks||[]).forEach(d=>{(DN[d.id]=DN[d.id]||new Map()).set(d.k,d.name)});
-  const item=x=>{const l=lessonById(x.l),P=pplOf(30,x.c),dn=DN[x.id]||new Map();
-    const no=[...P].filter(([k])=>!dn.has(k)).map(p=>first(p[1])),ok=[...dn.values()].map(first),due=dueTxt(x.due),n=ok.length+no.length;
-    return `<li><div class="nvt"><b>${esc(nvTitle(x))}</b>${l?` <span class="zs">${esc(l.short)}</span>`:''}<p>${esc([due.x||t(late(x)?'due_old':'due_none'),x.k==='quiz'&&x.min?t('nv_min',{m:sc10(x.min)}):'',x.c?t('acc_c',{c:x.c}):t('nf_call'),x.k!=='other'?x.tx:''].filter(Boolean).map(s=>String(s).replace(/[.。]$/,'')).join(LANG==='zh'?'。':'. '))}</p>
+<div class="row"><button class="btn c-vao" type="submit">${esc(t('nf_ok'))}</button>${(DS.tasks||[]).length?`<button class="btn ghost" type="button" data-nf="0">${esc(t('cancel'))}</button>`:''}<span class="mute" id="nvH"></span><span id="nvM" role="status"></span></div></form>`;
+  doneOf(T,DS.rows||[],DS.ticks||[]).filter(clsPass).forEach(d=>{(DN[d.id]=DN[d.id]||new Map()).set(d.k,d.name)});
+  const item=x=>{const l=lessonById(x.l),P=[...pplOf(30,x.c)].filter(p=>clsPass({name:p[1]})),dn=DN[x.id]||new Map();
+    const no=P.filter(([k])=>!dn.has(k)).map(p=>first(p[1])),ok=[...dn.values()].map(first),due=dueTxt(x.due),n=ok.length+no.length;
+    return `<li><div class="nvt">${cls.length?`<span class="lop${x.c?'':' chung'}">${esc(x.c||t('all'))}</span>`:''}<b>${esc(nvTitle(x))}</b>${l?` <span class="zs">${esc(l.short)}</span>`:''}<p>${esc([due.x||t(late(x)?'due_old':'due_none'),x.k==='quiz'&&x.min?t('nv_min',{m:sc10(x.min)}):'',cls.length?'':t('nf_call'),x.k!=='other'?x.tx:''].filter(Boolean).map(s=>String(s).replace(/[.。]$/,'')).join(LANG==='zh'?'。':'. '))}</p>
 ${ok.length?`<p class="ok">${esc(t('nl_ok1',{x:ok.join(', ')}))}</p>`:''}${no.length?`<p>${esc(t('nl_no1',{x:no.join(', ')}))}</p>`:''}</div><div class="nvg">${n?`<span><b>${ok.length}/${n}</b> ${esc(t('nl_dn'))}</span><span class="bar${ok.length===n?' full':''}"><span style="width:${Math.round(ok.length/n*100)}%"></span></span>`:''}</div><button class="lnk" type="button" data-nd="${esc(x.id)}">${esc(t('ac_rm'))}</button></li>`};
-  box.innerHTML=`${modeBar()}<div class="dstool nvh"><span class="sum">${esc(A.length?t('nl_n',{n:A.length}):t('nl_none'))}${msg?` <b class="ok" role="status">${esc(msg)}</b>`:''}</span>${open?'':`<button class="btn c-vao" type="button" data-nf="1">${esc(t('nf_h'))}</button>`}</div>${open?form:''}${A.length?`<ul class="nvm">${A.map(item).join('')}</ul>`:''}${Z.length?`<details class="nvx"${A.length?'':' open'}><summary>${esc(t('nl_old',{n:Z.length}))}</summary><ul class="nvm">${Z.map(item).join('')}</ul></details>`:''}${outBtn()}`;
+  box.innerHTML=`${modeBar()}<div class="dstool nvh"><span class="sum">${esc(A.length?t('nl_n',{n:A.length}):t('nl_none'))}${msg?` <b class="ok" role="status">${esc(msg)}</b>`:''}</span>${open?'':`<button class="btn c-vao" type="button" data-nf="1">${esc(t('nf_h'))}</button>`}</div>${open?form:''}${cbar}${A.length?`<ul class="nvm">${A.map(item).join('')}</ul>`:''}${Z.length?`<details class="nvx"${A.length?'':' open'}><summary>${esc(t('nl_old',{n:Z.length}))}</summary><ul class="nvm">${Z.map(item).join('')}</ul></details>`:''}${outBtn()}`;
   const f=$('#nvF');if(!f)return;const sy=()=>{const k=f.k.value;f.querySelector('[data-if=min]').hidden=k!=='quiz';f.querySelector('[data-if=l]').hidden=k==='other';if(f.l.dataset.k!==k){const c=f.l.value||NVF.l;f.l.innerHTML=nvOpts(k,nvCan(k,lessonById(c))?c:latestL().id);f.l.dataset.k=k}$('#nvTl').textContent=t(k==='other'?'nf_tx1':'nf_tx');$('#nvH').textContent=t('nf_au_'+k);f.tx.placeholder=t(k==='other'?'nf_txp1':'nf_txp')};
-  sy();f.oninput=()=>{sy();for(const k in NVF)NVF[k]=f[k].value;$('#nvM').textContent=''};
+  const chs=()=>{f.querySelectorAll('[data-nc]').forEach(b=>{const c=b.dataset.nc,on=c?NVF.cs.includes(c):!NVF.cs.length;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});const n=NVF.cs.length;f.querySelector('[type=submit]').textContent=!cls.length?t('nf_ok'):n?t(n>1?'nf_bn':'nf_b1',{n,c:NVF.cs[0]}):t('nf_b0')};chs();
+  f.querySelector('.chs').onclick=e=>{const b=e.target.closest('[data-nc]');if(!b)return;const c=b.dataset.nc;NVF.cs=!c?[]:NVF.cs.includes(c)?NVF.cs.filter(x=>x!==c):[...NVF.cs,c];chs();$('#nvM').textContent=''};
+  sy();f.oninput=()=>{sy();for(const k in NVF)if(f[k])NVF[k]=f[k].value;$('#nvM').textContent=''};
   f.onsubmit=async e=>{e.preventDefault();const b=f.querySelector('.btn'),M=$('#nvM');if(b.disabled)return;const k=f.k.value,tx=f.tx.value.trim();if(k==='other'&&!tx){M.textContent=t('nf_need');f.tx.focus();return}
-    b.disabled=true;M.textContent=t('wr_saving');const j=await dsCall({type:'taskadd',k,l:k==='other'?'':f.l.value,tx,min:k==='quiz'?+f.min.value:0,due:f.due.value,c:tidyCls(f.c.value)}).catch(()=>null);
-    if(j&&j.ok){DS.tasks=j.tasks||[];NVF.tx='';DS.nf=0;HM.at=0;if(dsMode()==='nv')drawNv(box,t('nf_done'))}else{b.disabled=false;M.textContent=t(j&&j.err==='type'?'nf_old':'wr_save_err')}}}
+    b.disabled=true;M.textContent=t('wr_saving');const j=await dsCall({type:'taskadd',k,l:k==='other'?'':f.l.value,tx,min:k==='quiz'?+f.min.value:0,due:f.due.value,cs:NVF.cs.length?NVF.cs:[''],c:NVF.cs[0]||''}).catch(()=>null);
+    if(j&&j.ok){DS.tasks=j.tasks||[];NVF.tx='';DS.nf=0;HM.at=0;DS.cl=null;const c=NVF.cs.map(x=>LANG==='zh'?x+' 班':t('acc_c',{c:x})).join(', ')||t('nf_all');if(dsMode()==='nv')drawNv(box,t('nf_done',{c:LANG==='vi'?c.charAt(0).toLocaleLowerCase('vi')+c.slice(1):c}))}else{b.disabled=false;M.textContent=t(j&&j.err==='type'?'nf_old':'wr_save_err')}}}
 
 function bindList(el){const box=()=>el.querySelector('#dsBody'),wait={},save=a=>{const id=a.closest('.wrc').dataset.id;if(wait[id]){clearTimeout(wait[id][0]);delete wait[id];gradeWr(el,id,null,a.value.trim())}},flush=()=>Object.values(wait).forEach(w=>save(w[1]));
   /* vẽ lại xong thì trả con trỏ về đúng nút vừa bấm */
   const draw=b=>{flush();const k=b&&['m','lv','f','s','xk','xo','xs','cl'].find(x=>b.dataset[x]!=null),v=k&&b.dataset[k];drawList(box());const n=k&&box().querySelector(`[data-${k}="${CSS.escape(v)}"]:not([disabled])`);if(n)n.focus({preventScroll:true})};
-  el.addEventListener('submit',e=>{const f=e.target;if(f.id==='acF'){e.preventDefault();saveAccs(box())}else if(f.id==='xkC')e.preventDefault();
+  el.addEventListener('submit',e=>{const f=e.target;if(f.id==='lpF'){e.preventDefault();lopAdd(box())}else if(f.id==='xkC')e.preventDefault();
     else if(f.id==='dsKey'){e.preventDefault();const v=(f.querySelector('#dsk').value||'').trim();if(!v)return;LS.set('adm',v);DS.rows=null;loadList(el,true)}});
   el.addEventListener('input',e=>{const a=e.target;if(!a.matches('textarea.note'))return;noteFit(a);const id=a.closest('.wrc').dataset.id;if(wait[id])clearTimeout(wait[id][0]);wait[id]=[setTimeout(()=>save(a),900),a]});
   el.addEventListener('change',e=>{const a=e.target;if(a.matches('textarea.note')){save(a);return}
-    const f=a.closest('#xkC');if(f&&f.a.value>='2020'&&f.b.value>='2020'){DS.xa=f.a.value;DS.xb=f.b.value;el.querySelector('#xhT').innerHTML=xhTable(xhRange())}});
+    const f=a.closest('#xkC');if(f&&f.a.value>='2020'&&f.b.value>='2020'){DS.xa=f.a.value;DS.xb=f.b.value;const T=el.querySelector('#xhT');T.innerHTML=xhTable(xhRange());LUA.on(T,.62)}});
   addEventListener('pagehide',flush);
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset,bx=box();
     if(D.nd)delNv(D.nd,bx);
@@ -2004,8 +2185,15 @@ function bindList(el){const box=()=>el.querySelector('#dsBody'),wait={},save=a=>
     else if(D.xk){DS.xk=D.xk;DS.xo=0;LS.set('dsx',D.xk);draw(b)}
     else if(D.xo){DS.xo=Math.max(0,(DS.xo||0)+ +D.xo);draw(b)}
     else if(D.xs){DS.xs=D.xs;LS.set('dsxs',D.xs);draw(b)}
-    else if(D.ad)delAcc(D.ad,bx);
-    else if(D.ap){const a=DS.acc.find(x=>x.u===D.ap),x=$('#acT');x.value=(x.value.trim()?x.value.replace(/\s*$/,'\n'):'')+a.n+', '+a.c+', ';x.scrollIntoView({block:'center'});x.focus();x.setSelectionRange(x.value.length,x.value.length)}
+    else if(D.lo!=null){const op=DS.lo===D.lo,y=b.getBoundingClientRect().top;DS.lo=op?'':D.lo;drawLop(bx);const n=bx.querySelector(`[data-lo="${CSS.escape(D.lo)}"]`);if(n){scrollBy(0,n.getBoundingClientRect().top-y);n.focus({preventScroll:true})}}
+    else if(D.ln!=null){DS.ln=+D.ln;drawLop(bx);const n=DS.ln?$('#lpN'):bx.querySelector('[data-ln]');if(n)n.focus()}
+    else if(D.lg){DS.m='nv';DS.nf=1;DS.cl=null;NVF.cs=[D.lg];LS.set('dsm','nv');drawList(bx);const n=bx.querySelector('#nvF select');bx.scrollIntoView({block:'nearest'});if(n)n.focus({preventScroll:true})}
+    else if(D.lq){$('#lpN').value=D.lq;lopAdd(bx)}
+    else if(D.lc)lopLink(D.lc);
+    else if(D.la)hsBox(bx,null,D.la);
+    else if(D.lr)lopRen(D.lr,bx);
+    else if(D.ld)lopDel(D.ld,bx);
+    else if(D.le){const a=(DS.acc||[]).find(x=>x.u===D.le);if(a)hsBox(bx,a)}
     else if(D.m){DS.m=D.m;DS.op=null;LS.set('dsm',D.m);draw(b)}
     else if(D.op){const same=DS.op===D.op&&!D.go,y=b.closest('tr.onr')?b.getBoundingClientRect().top:null;flush();DS.op=same?null:D.op;drawList(bx);const tr=bx.querySelector(`tr.onr[data-pk="${CSS.escape(D.op)}"]`),n=tr&&tr.querySelector('[data-op]');if(!n)return;
       if(D.go||(same&&y==null))tr.scrollIntoView({block:'start',behavior:RM.matches?'auto':'smooth'});else scrollBy(0,n.getBoundingClientRect().top-y);n.focus({preventScroll:true})}
@@ -2033,7 +2221,7 @@ function fbLoad(id){const who=whoTag(),c=FB[id]&&FB[id].who===who?FB[id]:(FB[id]
    NX.L: mọi câu học sinh đã viết (câu gửi gần nhất), kèm điểm và nhận xét. Câu cô vừa chấm hoặc vừa sửa mà học sinh chưa xem là câu "mới".
    Báo ở 2 chỗ: dòng ở trang chủ (luôn còn đó để xem lại) và thẻ nhỏ ở góc màn hình (không hiện khi đang thi, đang làm bài) */
 const NX={who:'',at:0,L:null,busy:0,err:0,mau:0,fresh:new Set(),io:null,mk:0},NXW=12e4;
-const nxWho=()=>whoTag()||(isDemo()?'Minh Anh (HSK4)':'');
+const nxWho=()=>whoTag()||(isDemo()&&!CAN_LOGIN?'Minh Anh (HSK4A)':'');
 const nxKey=r=>r.l+'|'+r.n,nxOk=r=>r.s!=null||!!r.note;
 const nxH=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.codePointAt(0),16777619);return (h>>>0).toString(36)},nxSig=r=>nxH(r.s+'|'+(r.note||'')+'|'+fbN(r.x));
 const nxAll=()=>(NX.L||[]).filter(r=>nxOk(r)&&okF(wrBase(r.l)));
@@ -2318,11 +2506,11 @@ async function openExam(id,el){
     const c=pt.reduce((a,x)=>a+x[2],0),n=pt.reduce((a,x)=>a+x[3],0),h=HSK30[m.level].p;
     st.res={pt,n:sum('n'),d:sum('d'),...(SX.includes('v')&&!WQ.length?{v:sum('v')}:{}),correct:c,total:n,score:Math.round(c/n*100)/10,minutes:Math.max(1,Math.round((h[1][1]*60-Math.max(0,st.left.d)+(h[2]?h[2][1]*60-Math.max(0,st.left.v):0)+durs.reduce((a,b)=>a+b,0))/60)),at:Date.now()};
     st.st='done';save();send();result();scrollTo(0,0);
-    if(!whoTag()&&(srvUrl()||isDemo()))setTimeout(()=>{if(!whoTag()&&!$('#lgd').open&&location.hash.includes(id))openName(send)},1500)}
+    if(!CAN_LOGIN&&!whoTag()&&(srvUrl()||isDemo()))setTimeout(()=>{if(!whoTag()&&!$('#lgd').open&&location.hash.includes(id))openName(send)},1500)}
   const wlab=n=>Q[n].w||t('xk_es');
   function send(){postResult({id,level:m.level,ttl:exName(m)},st.res,()=>{save();const b=$e('#xsend');if(b&&X===me){b.innerHTML=sendH();wire();loadCm()}},WQ.map(n=>({n,w:wlab(n),t:own(n)})))}
   const sendH=()=>sendStHTML(Object.assign({},st.res,{rk:null})).replace(esc(t('send_nm')),esc(t(WQ.length?'xe_nm':'send_nm')));
-  function wire(){const a=$e('#sendRe'),b=$e('#sendNm');if(a)a.onclick=send;if(b)b.onclick=()=>openName(send)}
+  function wire(){if(guiLai(st.res)){send();return}const a=$e('#sendRe'),b=$e('#sendNm');if(a)a.onclick=send;if(b)b.onclick=()=>openName(send)}
 
   /* ----- Bài viết của các bạn: mỗi bạn một bình luận dưới từng câu, nộp bài rồi mới xem được ----- */
   const cm=cmOf(id);
@@ -2794,13 +2982,13 @@ Reply ONLY with JSON in this exact shape:
     Q.qs.forEach(q=>{if(q.wr)return;total++;per[q.part][1]++;if(Q.picks[q.i]===q.ans){correct++;per[q.part][0]++}else wrong.push(Object.assign({},q,{pick:Q.picks[q.i]??null}))});
     const score=Math.round(correct/total*100)/10,minutes=Q.startedAt?Math.max(1,Math.round((Date.now()-Q.startedAt)/60000)):1;
     Q.submitted=true;Q.res={correct,total,score,minutes,per,at:Date.now()};save();logRes(meta.id,Q.res);sendNow();
-    if(!whoTag()&&(srvUrl()||isDemo())&&(+LS.get('nmno',0)||0)<2)setTimeout(()=>{if(!whoTag()&&!$('#lgd').open&&Q.submitted&&location.hash.includes(meta.id))openName(sendNow)},1900);
+    if(!CAN_LOGIN&&!whoTag()&&(srvUrl()||isDemo())&&(+LS.get('nmno',0)||0)<2)setTimeout(()=>{if(!whoTag()&&!$('#lgd').open&&Q.submitted&&location.hash.includes(meta.id))openName(sendNow)},1900);
     R={qs:wrong,done:[]};S.set('review',R);renderReview();nvAuto();
     $('#qnav').hidden=true;paint(true);
     [1,2,3,4,5].forEach(p=>{SCR['L:'+o.id+':quiz:'+p]=null});o.QP=1;S.set('qpage',1);$$('#pages .pg').forEach(d=>{d.hidden=d.dataset.pg!=='1'});upd();
     scrollTo(0,$('#lbar').offsetTop);
   }
-  function sendSt(){const el=$('#sendSt');if(!el)return;el.innerHTML=sendStHTML(Q.res);const b=el.querySelector('#sendRe');if(b)b.onclick=sendNow;const m=el.querySelector('#sendNm');if(m)m.onclick=()=>openName(sendNow)}
+  function sendSt(){const el=$('#sendSt');if(!el)return;if(guiLai(Q.res)){sendNow();return}el.innerHTML=sendStHTML(Q.res);const b=el.querySelector('#sendRe');if(b)b.onclick=sendNow;const m=el.querySelector('#sendNm');if(m)m.onclick=()=>openName(sendNow)}
   function sendNow(){if(!Q.res)return;postResult(meta,Q.res,()=>{save();sendSt()},wrOf(Q))}
   o.resend=()=>{if(!Q.submitted||!Q.res||Q.res.sent==='ok')return false;sendNow();return true};
   function paint(fx){
@@ -2811,7 +2999,7 @@ Reply ONLY with JSON in this exact shape:
       if(!ok){ex.hidden=false;ex.className='exp';ex.innerHTML=expWrong(q,pick);if(q.ev)box.querySelector('.cx').innerHTML=ctxHTML(q,true)}});
     fbLoad(meta.id);const r=Q.res,nw=r.total-r.correct;
     $('#result').innerHTML=`<div class="res card"><div><div class="mute" style="font-size:14px">${esc(t('your_score'))}</div><div class="big">${r.score.toFixed(1)}<small> / 10</small></div></div><div><div class="mute">${esc(t('res_line',{c:r.correct,t:r.total,m:r.minutes}))}</div><div class="mute" style="font-size:14px;margin-top:4px">${PG.filter(p=>r.per[p]&&r.per[p][1]).map(p=>`${esc(pgName(p))} ${r.per[p][0]}/${r.per[p][1]}`).join(', ')}</div><div class="sendst" id="sendSt">${sendStHTML(r)}</div><div class="mute" style="font-size:13px;margin-top:8px">${esc(t('res_note'))}</div></div><div class="acts">${nw?`<button class="btn" id="goWrong">${esc(t('review_n',{n:nw}))}</button>`:''}</div></div>`;
-    const g=$('#goWrong');if(g)g.onclick=()=>{SCR[o.skey()]=scrollY;showTab('wrong')};
+    sendSt();const g=$('#goWrong');if(g)g.onclick=()=>{SCR[o.skey()]=scrollY;showTab('wrong')};
     if(fx&&!RM.matches){const rc=$('#result .res');animIn(rc);const big=$('#result .big');const tgt=r.score,t0=performance.now(),D=1100;
       const tick=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);big.firstChild.nodeValue=(tgt*e).toFixed(1);if(k<1)requestAnimationFrame(tick);else if(tgt>=8)confetti()};
       big.firstChild.nodeValue='0.0';requestAnimationFrame(tick)}
