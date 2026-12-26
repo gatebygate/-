@@ -907,6 +907,11 @@ tr.onr{scroll-margin-top:calc(var(--hh,0px) + 12px)}tr.onr.dgm td{border-bottom-
 .xrc .bwz{margin:6px 0 4px}.xch .xci{vertical-align:baseline}
 @media(min-width:960px){.rb .xb1{grid-template-columns:46px minmax(0,1fr) 560px}}
 @media(max-width:600px){.x3 .opts.bpo.n3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.x3 .opt.bp{padding:4px 4px 0}.x3 .opt.bp img{height:23vw}.xcp{grid-template-columns:minmax(0,1fr)}.xpo.x3p img{height:24vw}.xe3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.xe3 img{display:block;width:100%;height:74px;max-width:none}.xcp .bcg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rb .bcg .opt:not(.s):not(.bp){padding:6px 8px}}
+
+/* ---------- Nút Thoát khi đang thi, hộp hỏi 3 nút ---------- */
+.xrow .xout{flex:none;padding:0 16px;margin-right:4px}
+#dlgAlt[hidden],#dlgSub[hidden]{display:none}#dlg p#dlgSub{margin:-8px 0 16px;font-size:16px;line-height:1.5;color:var(--mute)}#dlg:has(#dlgAlt:not([hidden])) #dlgMsg{font-size:19px;font-weight:700}
+@media(max-width:620px){.xrow .xout{order:-3;margin:0;min-height:36px;padding:0 12px}.xrow .xst{order:-2;width:auto;flex:1;justify-content:flex-end;margin:0;gap:16px}.xrow::before{content:"";order:-1;width:100%;height:7px}#dlg:has(#dlgAlt:not([hidden])) .btn{flex:1 1 auto}}
 </style>
 </head>
 <body>
@@ -958,7 +963,7 @@ setTimeout(het,4700);
 <div id="pBody"><img id="pImg" alt=""><div class="pzr"><div id="pZh"></div><button class="spk pspk" id="pSpk" data-say="" aria-label="Nghe"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button></div><div id="pMean"><div class="py" id="pPy"></div><div id="pVi" style="font-size:18px"></div><div id="pEx"></div></div><div class="mute" style="font-size:13px" id="pHint"></div></div>
 <div class="nav2"><button class="btn ghost" id="pPrev"></button><button class="btn" id="pSay" style="font-weight:700"></button><button class="btn ghost" id="pNext"></button></div>
 </div>
-<div id="dlg" class="card" hidden><p id="dlgMsg"></p><div class="acts"><button class="btn" id="dlgYes"></button><button class="btn ghost" id="dlgNo"></button></div></div>
+<div id="dlg" class="card" hidden><p id="dlgMsg"></p><p id="dlgSub" hidden></p><div class="acts"><button class="btn" id="dlgYes"></button><button class="btn ghost" id="dlgAlt" hidden></button><button class="btn ghost" id="dlgNo"></button></div></div>
 <dialog id="lgd" aria-labelledby="lgtt"></dialog>
 <audio id="aud" preload="none"></audio>
 
@@ -1185,6 +1190,9 @@ Object.assign(T.vi,{"vol_bar": "Chọn quyển", "vol_r": "Bài {a}–{b}", "vol
 Object.assign(T.en,{"vol_bar": "Choose a book", "vol_r": "Lessons {a}–{b}", "vol_s": "{n} lessons, {w} words", "vol_x": "{n} lessons with exercises", "vol_0": "No exercises yet", "ls_book4": "Vocabulary, texts and grammar from the textbook {b}, with its original recordings.", "tx_all": "Play all", "one_by_one": "One at a time"});
 Object.assign(T.zh,{"vol_bar": "选择上册或下册", "vol_r": "第{a}–{b}课", "vol_s": "{n} 课，{w} 个生词", "vol_x": "{n} 课有练习", "vol_0": "还没有练习", "ls_book4": "生词、课文和语法来自教材《{b}》，录音是教材原声。"});
 Object.assign(T.vi,{"xk_p3": "Chọn 1 trong 3 tranh", "xk_p3_d": "Nghe câu ngắn rồi chọn tranh đúng.", "xk_qa": "Nghe câu hỏi", "xk_qa_d": "Nghe câu hỏi rồi chọn câu trả lời đúng.", "xk_sen": "Nghe câu", "xk_sen_d": "Nghe câu và câu hỏi rồi chọn đáp án đúng.", "xk_picr": "Đọc câu chọn tranh", "xk_picr_d": "Đọc câu rồi chọn tranh phù hợp.", "xk_rep": "Ghép hỏi đáp", "xk_rep_d": "Chọn câu trả lời cho từng câu.", "xk_comp": "Chọn bộ phận chữ", "xk_comp_d": "Chọn bộ phận còn thiếu để thành chữ đúng.", "xe_pas": "Đạt khi điểm trung bình các phần từ 60 trở lên. Từ HSK 3, phần viết chưa tính vì cần cô chấm.", "xe_pas1": "Đạt khi điểm nghe và đọc trung bình từ 60 trở lên.", "xe_pas2": "Đạt khi điểm nghe, đọc và viết trung bình từ 60 trở lên.", "xe_pas3": "Đạt khi điểm nghe và đọc trung bình từ 60 trở lên. Phần viết chưa tính vì cần cô chấm.", "xe_off": "HSK1 đề 1, HSK2 đề 1 và HSK3 đề 3 là đề mẫu chính thức. Đề mẫu các cấp khác tải ở {a}, mục HSK3.0, Sample Questions.", "xe_r4b": "Nộp xong có điểm và lời giải từng câu.", "xe_done2": "Nghe {a}, đọc {b}, viết {c}"});Object.assign(T.en,{"xk_p3": "Choose from three pictures", "xk_p3_d": "Listen and choose the right picture.", "xk_qa": "Questions and answers", "xk_qa_d": "Listen to each question and choose the right answer.", "xk_sen": "Sentences", "xk_sen_d": "Listen to a sentence and a question, then choose the correct answer.", "xk_picr": "Match sentences and pictures", "xk_picr_d": "Read each sentence and choose the matching picture.", "xk_rep": "Match questions and answers", "xk_rep_d": "Choose the reply that goes with each sentence.", "xk_comp": "Complete the character", "xk_comp_d": "Choose the missing part of each character.", "xe_pas": "You pass with an average of 60 or more across all parts. From HSK 3 up, Writing isn’t included because your teacher grades it.", "xe_pas1": "You pass with an average of 60 or more in Listening and Reading.", "xe_pas2": "You pass with an average of 60 or more in Listening, Reading and Writing.", "xe_pas3": "You pass with an average of 60 or more in Listening and Reading. Writing isn’t included because your teacher grades it.", "xe_off": "HSK1 Test 1, HSK2 Test 1 and HSK3 Test 3 are official sample tests. For the other levels, download them from {a} (HSK3.0 menu, Sample Questions).", "xe_r4b": "After you submit, you’ll see your scores and an explanation for every question.", "xe_done2": "Listening {a}, Reading {b}, Writing {c}"});Object.assign(T.zh,{"xk_p3": "三选一：选图片", "xk_p3_d": "听句子，选出正确的图片。", "xk_qa": "听问题", "xk_qa_d": "听问题，选出正确的回答。", "xk_sen": "听句子", "xk_sen_d": "听句子和问题，选出正确答案。", "xk_picr": "读句子选图片", "xk_picr_d": "读句子，选出匹配的图片。", "xk_rep": "选出对应的回答", "xk_rep_d": "为每个句子选出合适的回答。", "xk_comp": "选部件", "xk_comp_d": "选出汉字缺少的部件。", "xe_pas": "各部分平均 60 分及以上为通过。从 HSK 3 起，写作要由老师批改，所以不计算在内。", "xe_pas1": "听力和阅读平均 60 分及以上为通过。", "xe_pas2": "听力、阅读和书写平均 60 分及以上为通过。", "xe_pas3": "听力和阅读平均 60 分及以上为通过。写作要由老师批改，所以不计算在内。", "xe_off": "HSK1 第1套、HSK2 第1套和 HSK3 第3套是官方样卷。其他等级的样卷可以在{a}的 HSK3.0 菜单里下载。", "xe_r4b": "交卷后可以看到分数和每题解析。", "xe_done2": "听力 {a}，阅读 {b}，书写 {c}"});
+Object.assign(T.vi,{"xo_out": "Thoát", "xo_q": "Lưu bài trước khi thoát?", "xo_sub": "Lưu thì lần sau vào làm tiếp từ chỗ này. Không lưu thì bài làm lần này bị xoá.", "xo_save": "Lưu và thoát", "xo_drop": "Không lưu", "xe_r3": "Muốn nghỉ giữa chừng thì bấm Thoát rồi chọn lưu bài, lần sau vào làm tiếp từ chỗ đó."});
+Object.assign(T.en,{"xo_out": "Exit", "xo_q": "Save your work before you leave?", "xo_sub": "If you save, you can pick up here next time. If you don’t, this attempt will be deleted.", "xo_save": "Save and exit", "xo_drop": "Don’t save", "xe_r3": "Need a break? Press Exit and choose to save. Next time you can pick up where you stopped."});
+Object.assign(T.zh,{"xo_out": "退出", "xo_q": "退出前要保存吗？", "xo_sub": "保存的话，下次可以接着做；不保存，这次做的就没有了。", "xo_save": "保存并退出", "xo_drop": "不保存", "xe_r3": "中途想休息，就点“退出”并保存，下次可以接着做。"});
 /* Tài khoản = họ tên + lớp. Bài làm của mỗi tài khoản nằm ở khoá riêng 'hz:u/<tài khoản>/<mã bài>:…' */
 const akey=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
 /* Đăng nhập đang TẠM TẮT, ai vào cũng dùng được. Bật lại: đổi false thành true.
@@ -1272,6 +1280,8 @@ function route(){
   if(r.v==='level'&&!lvOpen(r.id)){history.replaceState(null,'','#levels');r=parse('#levels')} /* trình độ đang khoá */
   if(!ACC&&needAcc(r)){const w=location.hash;history.replaceState(null,'','#home');r=parse('#home');const op=()=>{if(ACC||$('#lgd').open)return;if(document.getElementById('mo'))setTimeout(op,120);else openLogin(w)};setTimeout(op,60)} /* đợi màn mở đầu chạy xong */
   if(cur&&cur!==location.hash.replace(/^#/,''))saveScroll();
+  $('#dlg').hidden=true; /* sang trang khác thì đóng hộp hỏi */
+  if(r.v==='exam'&&cur&&parse('#'+cur).v!=='exam')try{sessionStorage.setItem('hz:xf',JSON.stringify([r.id,'#'+cur,scrollY]))}catch(e){}
   const h=location.hash||'#home',tt=x=>/^#thi-thu(-|$)/.test(x||'');if(tt('#'+(cur||''))&&tt(h))SCR[r.key]=scrollY; /* đổi cấp ở trang Thi thử thì đứng yên tại chỗ, nút quay lại về thẳng trang trước */
   if(tt(STACK[STACK.length-1])&&tt(h))STACK[STACK.length-1]=h;else if(STACK[STACK.length-1]!==h)STACK.push(h);
   cur=h.replace(/^#/,'');render(cur,false,r);
@@ -1280,6 +1290,7 @@ function saveScroll(){const k=scrollKey();if(k)SCR[k]=scrollY}
 function scrollKey(){if(!cur)return null;const r=parse('#'+cur);return r.v==='lesson'&&L&&L.id===r.id?L.skey():r.key}
 function restore(k,top){const y=k&&SCR[k]!=null?SCR[k]:(top||0);scrollTo(0,y);if(Math.abs(scrollY-y)>2)requestAnimationFrame(()=>{if(Math.abs(scrollY-y)>2)scrollTo(0,y)})}
 addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#dlg').hidden)$('#dlgNo').click()});
 /* Thanh trên cùng cố định */
 {const hdr=$('header.top');if(hdr){const setHH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');setHH();if('ResizeObserver' in window)new ResizeObserver(setHH).observe(hdr);else addEventListener('resize',setHH);
   const st=()=>hdr.classList.toggle('stuck',scrollY>8);st();addEventListener('scroll',st,{passive:true})}}
@@ -2145,7 +2156,8 @@ function confetti(){
     if(k<1)requestAnimationFrame(step);else c.remove()};
   requestAnimationFrame(step);
 }
-function dlg(msg,yes,no,onYes,onNo){$('#dlgMsg').textContent=msg;$('#dlgYes').textContent=yes;$('#dlgNo').textContent=no;$('#dlg').hidden=false;$('#dlgYes').onclick=()=>{$('#dlg').hidden=true;onYes&&onYes()};$('#dlgNo').onclick=()=>{$('#dlg').hidden=true;onNo&&onNo()};$('#dlgYes').focus()}
+/* x (không bắt buộc) = {sub: dòng giải thích, alt: chữ nút thứ ba, onAlt} */
+function dlg(msg,yes,no,onYes,onNo,x){x=x||{};const S=$('#dlgSub'),A=$('#dlgAlt');S.hidden=!x.sub;S.textContent=x.sub||'';A.hidden=!x.alt;A.textContent=x.alt||'';A.onclick=()=>{$('#dlg').hidden=true;x.onAlt&&x.onAlt()};$('#dlgMsg').textContent=msg;$('#dlgYes').textContent=yes;$('#dlgNo').textContent=no;$('#dlg').hidden=false;$('#dlgYes').onclick=()=>{$('#dlg').hidden=true;onYes&&onYes()};$('#dlgNo').onclick=()=>{$('#dlg').hidden=true;onNo&&onNo()};$('#dlgYes').focus()}
 
 /* ---------- Nghe từng đoạn trong một file tiếng: câu mẫu (ex.mp3), bài khóa (text.mp3) ---------- */
 let sgA=null,sgT=0,sgEnd=null;const SGB={};
@@ -2191,6 +2203,10 @@ const cmLi=(c,mine,w,many)=>{const s=splitName(c.name||t('cm_you'));return `<li 
 function cmBox(k,n,own,w,max){const cm=cmOf(k);cm.r[n]=[own,w,max];const O=cm.s==='ok'?cm.L.filter(c=>c.n===n):[],many=new Set(cm.L.map(x=>akey(splitName(x.name).c))).size>1,m=cm.open[n]?O.length:max,left=O.length-m;
   return `<h3>${esc(t('cm_h',{n:O.length+(own?1:0)}))}</h3>${own?'':`<p class="cm0">${esc(t('cm_blank'))}</p>`}<ol class="cml">${own?cmLi({name:whoTag(),x:own.x,t:own.t,fk:k+'|'+n},true,w):''}${O.slice(0,m).map(c=>cmLi(c,false,w,many)).join('')}</ol>${left>0?`<button class="lnk" type="button" data-cm="${n}" data-ck="${esc(k)}">${esc(t('cm_more',{n:left}))}</button>`:''}${cm.s==='ok'&&!O.length?`<p class="cm0">${esc(t(own?'cm_first':'cm_0'))}</p>`:''}`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cm]');if(!b)return;const cm=cmOf(b.dataset.ck),n=+b.dataset.cm,box=b.closest('.cml0');if(!box||!cm.r[n])return;cm.open[n]=1;const n0=box.querySelectorAll('.cm').length;box.innerHTML=cmBox(b.dataset.ck,n,...cm.r[n]);const f=box.querySelectorAll('.cm')[n0];if(f){f.tabIndex=-1;f.focus({preventScroll:true})}});
+function exBack(id){let f=null;try{f=JSON.parse(sessionStorage.getItem('hz:xf'))}catch(e){}
+  if(STACK.length<2&&f&&f[0]===id){SCR[parse(f[1]).key]=f[2];STACK.pop();location.hash=f[1]}else goBack();
+  /* về tới nơi: đề vừa làm nằm trong tầm mắt */
+  const go=()=>{removeEventListener('hashchange',go);requestAnimationFrame(()=>{const b=[...document.querySelectorAll('.xl1 a.btn')].find(a=>a.getAttribute('href')==='#'+id&&a.offsetParent);if(!b)return;const R=b.getBoundingClientRect();if(R.top<80||R.bottom>innerHeight-10)b.scrollIntoView({block:'center'});b.focus({preventScroll:true})})};addEventListener('hashchange',go)}
 function exStop(){if(xT){clearInterval(xT);xT=0}if(X&&X.st.st==='run'){X.keep();X=null}else X=null;document.body.classList.remove('on-exam')}
 const rub=(T,f)=>{let h='',cur=[],o=0;const xa=()=>{if(cur.length){h+=rubyHTML(cur)+'<wbr>';cur=[]}};
   T.forEach(x=>{if(x[0]==='（）'){xa();h+=`<span class="xrg">${f?f():''}`;o=1}else if(o&&x.length===1&&!/[“‘（《]/.test(x[0]))h+=esc(x[0]);else{if(o){h+='</span><wbr>';o=0}cur.push(x)}});
@@ -2265,12 +2281,12 @@ async function openExam(id,el){
   };
   const part=p=>{const q=p.g.flatMap(g=>g.q),a=q[0],b=q[q.length-1];return head(nm(p),t('xk_'+(p.nm||p.k)+'_d')+' '+t(a===b?'xe_rn1':'xe_rng',{a,b}))+(p.ex?exm(p.ex):'')+p.g.map(RUN[p.k]).join('')};
   function run(first){document.body.classList.add('on-exam','on-lesson');const s=st.sec,ix=XS.indexOf(s),rong=s==='d'||D.p[s].some(p=>PICK[p.k])?' rong':'';
-    el.innerHTML=`<div class="lbar xbar" id="xbar"><div class="lw${rong}"><div class="xrow"><div class="xst">${SX.map((k,i)=>`<span class="${i<ix?'ok':i===ix?'on':''}">${esc(t('xs_'+k))}</span>`).join('')}</div><span class="xct" id="xct"></span><b class="xtm" id="xtm" role="timer"></b><button class="btn" type="button" data-x="next">${esc(t(s===CUOI?'submit':s==='n'?'xe_to_d':'xe_to_v'))}</button></div>${s==='n'?`<div class="xau" id="xau"></div>`:''}</div></div>
+    el.innerHTML=`<div class="lbar xbar" id="xbar"><div class="lw${rong}"><div class="xrow"><button class="btn ghost xout" type="button" data-x="out">${esc(t('xo_out'))}</button><div class="xst">${SX.map((k,i)=>`<span class="${i<ix?'ok':i===ix?'on':''}">${esc(t('xs_'+k))}</span>`).join('')}</div><span class="xct" id="xct"></span><b class="xtm" id="xtm" role="timer"></b><button class="btn" type="button" data-x="next">${esc(t(s===CUOI?'submit':s==='n'?'xe_to_d':'xe_to_v'))}</button></div>${s==='n'?`<div class="xau" id="xau"></div>`:''}</div></div>
 <div class="lw xpg${rong}${D.rb?' rb':''}">${s==='v'&&WQ.length?`<p class="xwnt">${esc(t('xe_wnote'))}</p>`:''}${D.p[s].map(part).join('')}</div>`;
     count();dinh();if(s==='n')auBox();if(s==='v')WQ.forEach(wnote);
-    last=Date.now();clearInterval(xT);xT=setInterval(tick,500);tick();if(first)scrollTo(0,0)}
+    last=Date.now();hoi=false;clearInterval(xT);xT=setInterval(tick,500);tick();if(first)scrollTo(0,0)}
   /* cuộn trang thì cột ngắn hơn đứng yên trong tầm mắt */
-  let RO=null;
+  let RO=null,hoi=false,cho=false;
   function dinh(){if(RO)RO.disconnect();const C=$$e('.xdl,.xdr');if(!C.length)return;const go=()=>{const b=$e('#xbar');if(!b)return;const h=(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hh'))||0)+b.offsetHeight+18;C.forEach(c=>c.style.setProperty('--st',Math.min(h,innerHeight-c.offsetHeight-24)+'px'))};
     go();if('ResizeObserver' in window){RO=new ResizeObserver(go);C.forEach(c=>RO.observe(c));RO.observe($e('#xbar'))}}
   function count(){const c=$e('#xct');if(c)c.textContent=t('progress',{d:done(st.sec),n:secQ(st.sec).length})}
@@ -2279,13 +2295,18 @@ async function openExam(id,el){
     const L=st.left[st.sec];tm.textContent=mmss(L);tm.classList.toggle('low',L<60);if(++cur%10===0)save();if(L<=0)next()}
   /* phần nghe: các file nối nhau, phát liền từ đầu đến cuối */
   function auBox(){const b=$e('#xau');if(!b)return;const k=secQ('n').length;b.innerHTML=st.aud?`<span>${esc(t('xe_aud_done'))}</span>`:playing?`<span class="xwv" aria-hidden="true"><i></i><i></i><i></i></span><span>${esc(nowQ?t('xe_aud_on',{n:nowQ,m:k}):t('xe_aud_in'))}</span>`:`<button class="btn" type="button" data-x="play">${esc(t(pi||tl>1?'xe_aud_go':'xe_aud_start'))}</button><span>${esc(t('xe_aud_wait'))}</span>`}
-  function play(){const A=D.au[pi];playing=true;
+  function play(){if(hoi){cho=true;return}const A=D.au[pi];playing=true;
     sgPlay(m.dir+A.f,Math.min(tl,A.dur-1),A.dur,{tick:c=>{if(X!==me)return;tl=c;let n=pi?nowQ:0;for(const k of A.mk)if(c>=k[0]-.05)n=k[1];if(n!==nowQ){nowQ=n;mark();auBox()}if(Math.floor(c)%5===0&&Math.floor(c)!==me.s5){me.s5=Math.floor(c);st.au=[pi,c];save()}},
       end:()=>{playing=false;if(tl>=A.dur-.7){if(pi<D.au.length-1){pi++;tl=0;st.au=[pi,0];save();if(X===me)setTimeout(()=>{if(X===me)play()},60);return}
           st.aud=1;nowQ=0;last=Date.now();save();mark()}else{st.au=[pi,Math.max(0,tl-.4)];save()}
         if(X===me&&st.sec==='n')auBox()}});auBox()}
   function mark(){$$e('.xq.now').forEach(x=>x.classList.remove('now'));const q=nowQ&&$e('#x'+nowQ);if(!q)return;q.classList.add('now');
     const box=q.closest('[data-pic]')||q,R=box.getBoundingClientRect(),S=q.getBoundingClientRect(),top=$e('#xbar').getBoundingClientRect().bottom+12;if(R.top<top-1||S.bottom>innerHeight-24)scrollBy({top:R.top-top-(box===q?20:6),behavior:RM.matches?'auto':'smooth'})}
+  /* Thoát giữa chừng: dừng file nghe, hỏi có lưu bài không. Lưu: lần sau làm tiếp. Không lưu: đề trở lại như chưa làm */
+  function thoat(){const on=playing;hoi=true;cho=false;if(on)sgStop();
+    const ra=()=>{if(X!==me)return;hoi=false;clearTimeout(me.wt);exBack(id)};
+    dlg(t('xo_q'),t('xo_save'),t('keep_going'),()=>{me.keep();ra()},()=>{hoi=false;if(X===me&&st.st==='run'&&st.sec==='n'&&!st.aud&&(on||cho))play()},
+      {sub:t('xo_sub'),alt:t('xo_drop'),onAlt:()=>{Object.assign(st,exNew(id));save();ra()}})}
   function next(ask){const s=st.sec,go=()=>{if(X!==me)return;playing=false;if(s==='n'){st.aud=1;sgStop()}
       if(s===CUOI){finish();return}st.sec=s==='n'?'d':'v';save();run(true)};
     if(!ask){$('#dlg').hidden=true;go();return}
@@ -2375,6 +2396,7 @@ async function openExam(id,el){
       else if(k==='go'){Object.assign(st,exNew(id),{st:'run'});pi=0;tl=0;nowQ=0;save();run(true);play()}
       else if(k==='play')play();
       else if(k==='next')next(true);
+      else if(k==='out')thoat();
       else if(k==='redo')dlg(t('xe_redo'),t('xe_re'),t('cancel'),()=>{Object.assign(st,exNew(id));pi=0;tl=0;nowQ=0;save();intro();scrollTo(0,0)},()=>{});
       else if(k==='tow'){rvShow((RP.find(x=>x.w)||RP[RP.length-1]).k,2);animIn($e('#xrv'))}
       else if(k==='cmnm')openName(send);else if(k==='cmsend')send();else if(k==='cmre')loadCm(true);
